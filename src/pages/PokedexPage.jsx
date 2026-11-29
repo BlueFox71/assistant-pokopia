@@ -15,6 +15,8 @@ import {
   specialitesUtilisees,
   typesUtilises,
 } from '../data'
+import { VILLES, cleVilleValide } from '../data/villes'
+import { nomVille, pokemonParVille, useAttributions, useNomsVilles } from '../utils/villesStorage'
 
 /** Les Pokémon que Pokébip type : les autres n'entrent dans aucun filtre de type. */
 const nbTypes = pokemon.filter((p) => p.types?.length).length
@@ -32,7 +34,10 @@ const HABITATS = ['Bright', 'Dark', 'Humid', 'Dry', 'Warm', 'Cool']
 
 /**
  * Les 373 Pokémon de Pokopia, filtrables par Pokédex (principal, bassin DLC, événement),
- * habitat, type et spécialité.
+ * ville, habitat, type et spécialité.
+ *
+ * La ville suit le rattachement de la page Villes, réattributions du joueur comprises ;
+ * les Pokémon de l'Île-Nuage n'habitent aucune ville et sortent donc de ce filtre.
  *
  * Le tri « Préférences » remonte les Pokémon les plus faciles à contenter — ceux qui
  * apprécient le plus de préférences différentes, donc le plus d'objets.
@@ -48,6 +53,14 @@ export default function PokedexPage() {
   // `?specialite=` : la page Recettes y envoie qui chercher comme commis de cuisine.
   const [specialite, setSpecialite] = useState(() => params.get('specialite') || null)
   const [dex, setDex] = useState(null)
+  // `?ville=` : même entrée que la spécialité, pour qu'un lien puisse cibler une ville.
+  const [ville, setVille] = useState(() => {
+    const cle = params.get('ville')
+    return cleVilleValide(cle) ? cle : null
+  })
+  const attributions = useAttributions()
+  const nomsVilles = useNomsVilles()
+  const parVille = useMemo(() => pokemonParVille(attributions), [attributions])
 
   const saisieDifferee = useDeferredValue(saisie)
   const terme = normaliser(saisieDifferee.trim())
@@ -55,6 +68,10 @@ export default function PokedexPage() {
   const liste = useMemo(() => {
     let noms = pokemon.map((p) => p.en)
     if (dex) noms = noms.filter((n) => (pokemonParNom.get(n)?.dex || 'principal') === dex)
+    if (ville) {
+      const deLaVille = new Set(parVille[ville] || [])
+      noms = noms.filter((n) => deLaVille.has(n))
+    }
     if (habitat) noms = noms.filter((n) => pokemonParNom.get(n)?.habitat === habitat)
     if (type) noms = noms.filter((n) => pokemonParNom.get(n)?.types?.includes(type))
     if (specialite) noms = noms.filter((n) => pokemonParNom.get(n)?.specialites?.includes(specialite))
@@ -70,7 +87,7 @@ export default function PokedexPage() {
     else noms.sort(comparerParNumero)
 
     return noms
-  }, [terme, tri, habitat, type, specialite, dex])
+  }, [terme, tri, habitat, type, specialite, dex, ville, parVille])
 
   /** Combien de Pokémon dans chacun des trois Pokédex — affiché dans le sélecteur. */
   const repartitionDex = useMemo(() => {
@@ -92,8 +109,8 @@ export default function PokedexPage() {
           <p className="etiquette">Pokédex</p>
           <h1>{pokemon.length} Pokémon</h1>
           <p className="liste-chapeau">
-            Tous les Pokémon de l’île, des trois Pokédex. Filtrez par habitat, type ou
-            spécialité ; chaque fiche donne ses préférences, ses objets les plus utiles et
+            Tous les Pokémon de l’île, des trois Pokédex. Filtrez par ville, habitat, type
+            ou spécialité ; chaque fiche donne ses préférences, ses objets les plus utiles et
             ses meilleurs colocataires.
           </p>
         </div>
@@ -122,6 +139,19 @@ export default function PokedexPage() {
             options={Object.entries(FR_DEX).map(([valeur, libelle]) => ({
               value: valeur,
               label: `${libelle} (${repartitionDex[valeur] || 0})`,
+            }))}
+          />
+          <Select
+            allowClear
+            size="large"
+            value={ville}
+            onChange={setVille}
+            placeholder="Ville"
+            aria-label="Filtrer par ville"
+            style={{ minWidth: 170 }}
+            options={VILLES.map((v) => ({
+              value: v.cle,
+              label: `${nomVille(nomsVilles, v.cle)} (${parVille[v.cle]?.length || 0})`,
             }))}
           />
           <Select

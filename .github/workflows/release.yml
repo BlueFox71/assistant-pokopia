@@ -1,6 +1,7 @@
 name: Release desktop
 
-# Publier une version = pousser un tag :  git tag v1.0.0 && git push --tags
+# Publier une version = pousser un tag :  git tag v1.11 && git push --tags
+# Format 1.XX : package.json, tauri.conf.json et Cargo.toml portent 1.XX.0 (semver imposé).
 # Avant le tag : réécrire RELEASE_NOTES.md, le rapport de la version (affiché par Le Grenier).
 #
 # Le Grenier (BlueFox71/le-grenier) lit la dernière release de ce dépôt, compare son tag
@@ -70,7 +71,7 @@ jobs:
 
       # Le rapport de mise à jour devient les notes de la release : Le Grenier les affiche
       # dans la section « Actualités » de la fiche. Échoue VOLONTAIREMENT si le marqueur
-      # `<!-- version: X.Y.Z -->` de RELEASE_NOTES.md ne correspond pas à package.json :
+      # `<!-- version: 1.XX -->` de RELEASE_NOTES.md ne correspond pas à package.json :
       # un tag poussé sans rapport à jour se voit, au lieu de republier celui de la version
       # précédente. Corriger le fichier, puis en local : node scripts/publish-notes.mjs
       - name: Publish release notes

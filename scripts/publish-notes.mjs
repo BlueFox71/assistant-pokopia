@@ -4,9 +4,13 @@
 //
 //   GH_TOKEN=<jeton écriture> node scripts/publish-notes.mjs
 //
-// Le fichier doit commencer par `<!-- version: X.Y.Z -->`, égal à la version de
-// package.json : c'est le garde-fou contre un rapport oublié, resté celui de la
-// version précédente. Le marqueur est retiré du texte publié.
+// Le fichier doit commencer par `<!-- version: 1.XX -->`, égal à la version publique
+// tirée de package.json : c'est le garde-fou contre un rapport oublié, resté celui de
+// la version précédente. Le marqueur est retiré du texte publié.
+//
+// Version publique = `majeur.mineur` (tag `v1.11`, exe `Assistant-Pokopia-1.11.exe`).
+// package.json, tauri.conf.json et Cargo.toml exigent du semver à trois nombres : ils
+// portent `1.11.0`, le troisième nombre reste toujours à 0 et n'est jamais affiché.
 //
 // Fonctionne aussi sur une release encore en brouillon (electron-builder les crée
 // ainsi par défaut) : on la retrouve par son tag dans la liste complète.
@@ -23,7 +27,10 @@ function fail(message) {
 const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN
 if (!token) fail('GH_TOKEN absent : jeton GitHub en écriture requis.')
 
-const version = JSON.parse(readFileSync('package.json', 'utf8')).version
+const semver = JSON.parse(readFileSync('package.json', 'utf8')).version
+const [majeur, mineur, correctif] = semver.split('.')
+if (correctif !== '0') fail(`package.json porte ${semver} : le troisième nombre doit rester à 0.`)
+const version = `${majeur}.${mineur}`
 const tag = `v${version}`
 
 let raw

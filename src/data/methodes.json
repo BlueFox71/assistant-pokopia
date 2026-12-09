@@ -3852,6 +3852,34 @@
    ]
   },
   {
+   "en": "Smearguru's signature jam",
+   "fr": "Confiture façon Queulorior",
+   "famille": "misc",
+   "objet": "Smearguru's signature jam",
+   "sprite": "smearguru'ssignaturejam",
+   "produit": 5,
+   "sources": [
+    {
+     "type": "autre",
+     "texte": "Source pas encore documentée"
+    }
+   ],
+   "ingredients": [
+    [
+     "Honey",
+     5
+    ],
+    [
+     "Stardust",
+     5
+    ],
+    [
+     "Red paint",
+     1
+    ]
+   ]
+  },
+  {
    "en": "Game Boy system",
    "fr": "Console Game Boy",
    "famille": "misc",

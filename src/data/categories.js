@@ -34,6 +34,7 @@ export const TYPES_OBJET = [
   'fossile',
   'cd',
   'tresor',
+  'accessoire',
   // pour fabriquer
   'matiere',
   'peinture',
@@ -67,6 +68,7 @@ export const FR_TYPE_OBJET = {
   fossile: 'Fossile',
   cd: 'CD',
   tresor: 'Trésor',
+  accessoire: 'Accessoire',
   matiere: 'Matière première',
   peinture: 'Peinture',
   fleur: 'Fleur',
@@ -303,6 +305,9 @@ export function typeObjet(nom, categorieJeu, { cd = false, onglet = null } = {})
   // Avant les mots-clés : la souche d'un arbre à baies passerait pour un siège à venir, et
   // la Pomme Nectar pour un divers.
   if (FRUIT_LEGUME.test(n)) return 'fruitLegume'
+  // Les accessoires (DLC Déclic Déco) se portent, ils ne se posent pas : l'onglet du jeu
+  // les désigne, avant que « Top hat » ou « Medal » ne passent pour autre chose.
+  if (onglet === 'Accessoires') return 'accessoire'
 
   for (const [type, motif] of REGLES) {
     if (!motif.test(n)) continue

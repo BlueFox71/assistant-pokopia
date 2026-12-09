@@ -62,6 +62,21 @@
   "gout": "bitter"
  },
  {
+  "en": "Alcremie",
+  "fr": "Starmilly",
+  "numero": "019",
+  "sprite": "869-galcremie",
+  "types": [
+   "fee"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "sweet",
+  "specialites": [
+   "Tendances"
+  ]
+ },
+ {
   "en": "Alomomola",
   "fr": "Mamanbo",
   "numero": "030",
@@ -452,6 +467,22 @@
   "gout": "sour"
  },
  {
+  "en": "Braixen",
+  "fr": "Roussil",
+  "numero": "016",
+  "sprite": "654",
+  "types": [
+   "feu"
+  ],
+  "dex": "declic",
+  "habitat": "Warm",
+  "gout": "spicy",
+  "specialites": [
+   "Combustion",
+   "Troc"
+  ]
+ },
+ {
   "en": "Brionne",
   "fr": "Otarlette",
   "numero": "035",
@@ -505,6 +536,22 @@
   ],
   "dex": "principal",
   "gout": "sweet"
+ },
+ {
+  "en": "Butterfree",
+  "fr": "Papilusion",
+  "numero": "003",
+  "sprite": "012",
+  "types": [
+   "insecte",
+   "vol"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "sour",
+  "specialites": [
+   "Désordre"
+  ]
  },
  {
   "en": "Cacnea",
@@ -565,6 +612,21 @@
   "gout": "spicy",
   "specialites": [
    "Coupe de bois"
+  ]
+ },
+ {
+  "en": "Caterpie",
+  "fr": "Chenipan",
+  "numero": "001",
+  "sprite": "010",
+  "types": [
+   "insecte"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "dry",
+  "specialites": [
+   "Désordre"
   ]
  },
  {
@@ -1011,6 +1073,22 @@
   ]
  },
  {
+  "en": "Cresselia",
+  "fr": "Cresselia",
+  "numero": "020",
+  "sprite": "488",
+  "types": [
+   "psy"
+  ],
+  "dex": "declic",
+  "habitat": "Dark",
+  "gout": "dry",
+  "specialites": [
+   "Rangement",
+   "Animation"
+  ]
+ },
+ {
   "en": "Crobat",
   "fr": "Nostenfer",
   "numero": "083",
@@ -1138,6 +1216,33 @@
   "gout": "sweet"
  },
  {
+  "en": "Delcatty",
+  "fr": "Delcatty",
+  "numero": "009",
+  "sprite": "301",
+  "types": [
+   "normal"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "dry",
+  "specialites": [
+   "Animation",
+   "Recherche"
+  ]
+ },
+ {
+  "en": "Delphox",
+  "fr": "Goupelin",
+  "numero": "017",
+  "sprite": "655",
+  "types": [
+   "feu",
+   "psy"
+  ],
+  "dex": "declic"
+ },
+ {
   "en": "Dhelmise",
   "fr": "Sinistrail",
   "numero": "042",
@@ -1176,6 +1281,39 @@
   "specialites": [
    "Fertilisation",
    "Recyclage"
+  ]
+ },
+ {
+  "en": "Dodrio",
+  "fr": "Dodrio",
+  "numero": "005",
+  "sprite": "085",
+  "types": [
+   "normal",
+   "vol"
+  ],
+  "dex": "declic",
+  "habitat": "Warm",
+  "gout": "spicy",
+  "specialites": [
+   "Recherche",
+   "Vol"
+  ]
+ },
+ {
+  "en": "Doduo",
+  "fr": "Doduo",
+  "numero": "004",
+  "sprite": "084",
+  "types": [
+   "normal",
+   "vol"
+  ],
+  "dex": "declic",
+  "habitat": "Warm",
+  "gout": "sour",
+  "specialites": [
+   "Recherche"
   ]
  },
  {
@@ -1627,6 +1765,21 @@
   "gout": "sweet",
   "specialites": [
    "Arrosage"
+  ]
+ },
+ {
+  "en": "Fennekin",
+  "fr": "Feunnec",
+  "numero": "015",
+  "sprite": "653",
+  "types": [
+   "feu"
+  ],
+  "dex": "declic",
+  "habitat": "Warm",
+  "gout": "sweet",
+  "specialites": [
+   "Combustion"
   ]
  },
  {
@@ -2171,6 +2324,16 @@
   ]
  },
  {
+  "en": "Granbull",
+  "fr": "Granbull",
+  "numero": "007",
+  "sprite": "210",
+  "types": [
+   "fee"
+  ],
+  "dex": "declic"
+ },
+ {
   "en": "Graveler",
   "fr": "Gravalanch",
   "numero": "160",
@@ -2232,6 +2395,22 @@
   ],
   "dex": "principal",
   "gout": "bitter"
+ },
+ {
+  "en": "Grotle",
+  "fr": "Boskara",
+  "numero": "011",
+  "sprite": "388",
+  "types": [
+   "plante"
+  ],
+  "dex": "declic",
+  "habitat": "Humid",
+  "gout": "bitter",
+  "specialites": [
+   "Fertilisation",
+   "Broyage"
+  ]
  },
  {
   "en": "Growlithe",
@@ -2877,6 +3056,22 @@
   "gout": "sour"
  },
  {
+  "en": "Lilligant",
+  "fr": "Fragilady",
+  "numero": "014",
+  "sprite": "549",
+  "types": [
+   "plante"
+  ],
+  "dex": "declic",
+  "habitat": "Humid",
+  "gout": "sour",
+  "specialites": [
+   "Fertilisation",
+   "Troc"
+  ]
+ },
+ {
   "en": "Litwick",
   "fr": "Funécire",
   "numero": "068",
@@ -3350,6 +3545,21 @@
   "gout": "bitter"
  },
  {
+  "en": "Metapod",
+  "fr": "Chrysacier",
+  "numero": "002",
+  "sprite": "011",
+  "types": [
+   "insecte"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "bitter",
+  "specialites": [
+   "Désordre"
+  ]
+ },
+ {
   "en": "Mew",
   "fr": "Mew",
   "numero": "300",
@@ -3378,6 +3588,21 @@
   ],
   "dex": "principal",
   "gout": "dry"
+ },
+ {
+  "en": "Milcery",
+  "fr": "Crèmy",
+  "numero": "018",
+  "sprite": "868",
+  "types": [
+   "fee"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "sweet",
+  "specialites": [
+   "Désordre"
+  ]
  },
  {
   "en": "Milotic",
@@ -3831,6 +4056,21 @@
   ],
   "dex": "principal",
   "gout": "sour"
+ },
+ {
+  "en": "Petilil",
+  "fr": "Chlorobule",
+  "numero": "013",
+  "sprite": "548",
+  "types": [
+   "plante"
+  ],
+  "dex": "declic",
+  "habitat": "Humid",
+  "gout": "sweet",
+  "specialites": [
+   "Fertilisation"
+  ]
  },
  {
   "en": "Phione",
@@ -4527,6 +4767,21 @@
   ]
  },
  {
+  "en": "Skitty",
+  "fr": "Skitty",
+  "numero": "008",
+  "sprite": "300",
+  "types": [
+   "normal"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "sour",
+  "specialites": [
+   "Animation"
+  ]
+ },
+ {
   "en": "Skwovet",
   "fr": "Rongourmand",
   "numero": "191",
@@ -4654,6 +4909,21 @@
   ],
   "dex": "principal",
   "gout": "dry"
+ },
+ {
+  "en": "Snubbull",
+  "fr": "Snubbull",
+  "numero": "006",
+  "sprite": "209",
+  "types": [
+   "fee"
+  ],
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "spicy",
+  "specialites": [
+   "Recherche"
+  ]
  },
  {
   "en": "Spinarak",
@@ -5018,6 +5288,17 @@
   "gout": "dry"
  },
  {
+  "en": "Torterra",
+  "fr": "Torterra",
+  "numero": "012",
+  "sprite": "389",
+  "types": [
+   "plante",
+   "sol"
+  ],
+  "dex": "declic"
+ },
+ {
   "en": "Totodile",
   "fr": "Kaiminus",
   "numero": "008",
@@ -5118,6 +5399,21 @@
   ],
   "dex": "principal",
   "gout": "bitter"
+ },
+ {
+  "en": "Turtwig",
+  "fr": "Tortipouss",
+  "numero": "010",
+  "sprite": "387",
+  "types": [
+   "plante"
+  ],
+  "dex": "declic",
+  "habitat": "Humid",
+  "gout": "dry",
+  "specialites": [
+   "Fertilisation"
+  ]
  },
  {
   "en": "Typhlosion",

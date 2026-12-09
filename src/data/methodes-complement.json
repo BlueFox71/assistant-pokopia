@@ -1,0 +1,12 @@
+{
+ "_lisezMoi": "Méthodes de fabrication que Serebii (crafting.shtml) ne liste pas encore, relevées en jeu. scripts/importer-serebii-methodes.mjs les ajoute à methodes.json tant que Serebii ne les a pas ; dès qu'il les a, c'est sa version qui compte. `produit` : combien d'exemplaires une fabrication donne.",
+ "methodes": [
+  {
+   "en": "Smearguru's signature jam",
+   "famille": "misc",
+   "produit": 5,
+   "sources": [{ "type": "autre", "texte": "Source pas encore documentée" }],
+   "ingredients": [["Honey", 5], ["Stardust", 5], ["Red paint", 1]]
+  }
+ ]
+}

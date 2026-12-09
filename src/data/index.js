@@ -168,15 +168,21 @@ export const alimentsDe = (nom) => alimentsParGout.get(infosPokemon(nom).gout) |
 /** Nom français d'un aliment, avec repli sur l'anglais. */
 export const frAliment = (aliment) => aliment.fr || aliment.en
 /**
- * Pokopia tient trois Pokédex, et chacun repart de #001 : le principal (307 entrées), celui
- * du Bubbly Basin (52, DLC) et l'événementiel (7). Un numéro seul est donc ambigu — Onix est
+ * Pokopia tient quatre Pokédex, et chacun repart de #001 : le principal (307 entrées), celui
+ * du Bubbly Basin (52, DLC 1), celui de Déclic Déco (20, DLC 2) et l'événementiel (14). Un
+ * numéro seul est donc ambigu — Onix est
  * #030 du principal, Mamanbo #030 du bassin — d'où le préfixe à l'affichage et le tri par
  * Pokédex d'abord.
  */
-export const ORDRE_DEX = { principal: 0, bassin: 1, evenement: 2 }
-export const FR_DEX = { principal: 'Pokédex principal', bassin: 'Bassin (DLC)', evenement: 'Événement' }
+export const ORDRE_DEX = { principal: 0, bassin: 1, declic: 2, evenement: 3 }
+export const FR_DEX = {
+  principal: 'Pokédex principal',
+  bassin: 'Bassin (DLC)',
+  declic: 'Déclic Déco (DLC)',
+  evenement: 'Événement',
+}
 /** Préfixe court, vide pour le Pokédex principal : le cas courant n'a pas à être qualifié. */
-const PREFIXE_DEX = { principal: '', bassin: 'Bassin ', evenement: 'Événement ' }
+const PREFIXE_DEX = { principal: '', bassin: 'Bassin ', declic: 'Déclic ', evenement: 'Événement ' }
 
 /** Numéro brut, sur trois chiffres, sans son Pokédex — pour le tri et les comparaisons. */
 export const numeroDe = (nom) => infosPokemon(nom).numero || ''

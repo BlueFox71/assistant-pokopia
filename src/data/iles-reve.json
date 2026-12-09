@@ -177,7 +177,7 @@
     },
     {
      "en": "Fresh carrot",
-     "fr": "Carotte fraîche",
+     "fr": "Carotte mûre",
      "sprite": "freshcarrot"
     },
     {
@@ -442,7 +442,8 @@
      "sprite": "chestotree"
     },
     {
-     "en": "Dry chesto tree",
+     "en": "Dry Chesto tree",
+     "fr": "Arbre à Baies Maron desséché",
      "sprite": "drychestotree"
     },
     {
@@ -1008,6 +1009,7 @@
     },
     {
      "en": "Dry Leppa tree",
+     "fr": "Arbre à Baies Mepo desséché",
      "sprite": "dryleppatree"
     },
     {
@@ -1244,7 +1246,8 @@
      "sprite": "chestotree"
     },
     {
-     "en": "Dry chesto tree",
+     "en": "Dry Chesto tree",
+     "fr": "Arbre à Baies Maron desséché",
      "sprite": "drychestotree"
     },
     {
@@ -1334,22 +1337,27 @@
     },
     {
      "en": "Dry bean plant",
+     "fr": "Plant de haricot desséché",
      "sprite": "drybeanplant"
     },
     {
-     "en": "Ripe tomato plant",
+     "en": "Ripe Tomato plant",
+     "fr": "Plant de tomate mûr",
      "sprite": "ripetomatoplant"
     },
     {
-     "en": "Blooming tomato plant",
+     "en": "Blooming Tomato plant",
+     "fr": "Plant de tomate en fleur",
      "sprite": "bloomingtomatoplant"
     },
     {
      "en": "Small wheat plant",
+     "fr": "Jeune plant de blé",
      "sprite": "smallwheatplant"
     },
     {
      "en": "Tomato sprout",
+     "fr": "Pousse de tomate",
      "sprite": "tomatosprout"
     },
     {
@@ -1647,7 +1655,8 @@
      "sprite": "chestotree"
     },
     {
-     "en": "Dry chesto tree",
+     "en": "Dry Chesto tree",
+     "fr": "Arbre à Baies Maron desséché",
      "sprite": "drychestotree"
     },
     {
@@ -1772,22 +1781,27 @@
     },
     {
      "en": "Dry bean plant",
+     "fr": "Plant de haricot desséché",
      "sprite": "drybeanplant"
     },
     {
-     "en": "Ripe tomato plant",
+     "en": "Ripe Tomato plant",
+     "fr": "Plant de tomate mûr",
      "sprite": "ripetomatoplant"
     },
     {
-     "en": "Blooming tomato plant",
+     "en": "Blooming Tomato plant",
+     "fr": "Plant de tomate en fleur",
      "sprite": "bloomingtomatoplant"
     },
     {
      "en": "Small wheat plant",
+     "fr": "Jeune plant de blé",
      "sprite": "smallwheatplant"
     },
     {
      "en": "Tomato sprout",
+     "fr": "Pousse de tomate",
      "sprite": "tomatosprout"
     },
     {
@@ -2079,7 +2093,7 @@
     },
     {
      "en": "Fresh carrot",
-     "fr": "Carotte fraîche",
+     "fr": "Carotte mûre",
      "sprite": "freshcarrot"
     },
     {
@@ -2225,18 +2239,22 @@
     },
     {
      "en": "Ripe potato plant",
+     "fr": "Plant de pomme de terre mûr",
      "sprite": "ripepotatoplant"
     },
     {
      "en": "Blooming potato plant",
+     "fr": "Plant de pomme de terre en fleur",
      "sprite": "bloomingpotatoplant"
     },
     {
      "en": "Dry potato plant",
+     "fr": "Plant de pomme de terre desséché",
      "sprite": "drypotatoplant"
     },
     {
      "en": "Potato sprout",
+     "fr": "Pousse de pomme de terre",
      "sprite": "potatosprout"
     },
     {
@@ -3024,6 +3042,729 @@
      "en": "Glass pane (horizontal)",
      "fr": "Plaque de verre (horizontal)",
      "sprite": "glasspane(horizontal)"
+    }
+   ]
+  },
+  "papilusion": {
+   "materiaux": [
+    {
+     "en": "Leppa Berry",
+     "fr": "Baie Mepo",
+     "sprite": "leppaberry"
+    },
+    {
+     "en": "Watermelon",
+     "fr": "Pastèque",
+     "sprite": "watermelon"
+    },
+    {
+     "en": "Grubby pearl",
+     "fr": "Perle sale",
+     "sprite": "grubbypearl"
+    },
+    {
+     "en": "Twine",
+     "fr": "Fil de tissu",
+     "sprite": "twine"
+    },
+    {
+     "en": "Lumber",
+     "fr": "Bois",
+     "sprite": "lumber"
+    },
+    {
+     "en": "Sea grapes",
+     "fr": "Raisin de mer",
+     "sprite": "seagrapes"
+    },
+    {
+     "en": "Seashell",
+     "fr": "Coquillage",
+     "sprite": "seashell"
+    },
+    {
+     "en": "Sea glass fragments",
+     "fr": "Fragments de verre de mer",
+     "sprite": "seaglassfragments"
+    },
+    {
+     "en": "Seaweed",
+     "fr": "Algue",
+     "sprite": "seaweed"
+    },
+    {
+     "en": "Nonburnable garbage",
+     "fr": "Déchets non incinérables",
+     "sprite": "nonburnablegarbage"
+    },
+    {
+     "en": "Glowing mushrooms",
+     "fr": "Champignons luisants",
+     "sprite": "glowingmushrooms"
+    },
+    {
+     "en": "Leaf",
+     "fr": "Feuille",
+     "sprite": "leaf"
+    },
+    {
+     "en": "Fresh carrot",
+     "fr": "Carotte mûre",
+     "sprite": "freshcarrot"
+    }
+   ],
+   "blocs": [
+    {
+     "en": "Leppa tree",
+     "fr": "Arbre à Baies Mepo",
+     "sprite": "leppatree"
+    },
+    {
+     "en": "Square plant",
+     "fr": "Arbuste carré",
+     "sprite": "squareplant"
+    },
+    {
+     "en": "Adorable hedge",
+     "fr": "Buisson charmant",
+     "sprite": "adorablehedge"
+    },
+    {
+     "en": "Grubby rags",
+     "fr": "Tissus sales",
+     "sprite": "grubbyrags"
+    },
+    {
+     "en": "Limestone",
+     "fr": "Calcaire",
+     "sprite": "limestone"
+    },
+    {
+     "en": "Driftwood",
+     "fr": "Bois flotté",
+     "sprite": "driftwood"
+    },
+    {
+     "en": "White driftwood",
+     "fr": "Bois flotté blanc",
+     "sprite": "whitedriftwood"
+    },
+    {
+     "en": "Worn timber",
+     "sprite": "worntimber"
+    },
+    {
+     "en": "Metal fragments",
+     "fr": "Fragments métalliques",
+     "sprite": "metalfragments"
+    }
+   ],
+   "objets": [
+    {
+     "en": "Grass flooring",
+     "fr": "Sol herbu",
+     "sprite": "grassflooring"
+    },
+    {
+     "en": "Puffy-tree flooring",
+     "sprite": "puffy-treeflooring"
+    },
+    {
+     "en": "Felt mat",
+     "fr": "Tapis en feutre",
+     "sprite": "feltmat"
+    },
+    {
+     "en": "Confectionery wall (upper)",
+     "fr": "Mur confiserie (haut)",
+     "sprite": "confectionerywall(upper)"
+    },
+    {
+     "en": "Confectionery wall (middle)",
+     "fr": "Mur confiserie (milieu)",
+     "sprite": "confectionerywall(middle)"
+    },
+    {
+     "en": "Confectionery wall (lower)",
+     "fr": "Mur confiserie (bas)",
+     "sprite": "confectionerywall(lower)"
+    },
+    {
+     "en": "Cushy wall",
+     "fr": "Mur en cuir",
+     "sprite": "cushywall"
+    },
+    {
+     "en": "Red-spotted cliff rock",
+     "fr": "Conglomérat de falaise rouge",
+     "sprite": "red-spottedcliffrock"
+    },
+    {
+     "en": "Brick wall",
+     "fr": "Mur en brique",
+     "sprite": "brickwall"
+    },
+    {
+     "en": "Modern wall",
+     "fr": "Mur moderne",
+     "sprite": "modernwall"
+    },
+    {
+     "en": "Triangle-design flooring",
+     "fr": "Sol à motif triangulaire",
+     "sprite": "triangle-designflooring"
+    },
+    {
+     "en": "Wooden wall",
+     "fr": "Mur en bois",
+     "sprite": "woodenwall"
+    },
+    {
+     "en": "Pastel heart print",
+     "fr": "Motif cœurs pastel",
+     "sprite": "pastelheartprint"
+    },
+    {
+     "en": "Heart print",
+     "fr": "Motif cœurs",
+     "sprite": "heartprint"
+    },
+    {
+     "en": "Fairy-tale sky print",
+     "fr": "Motif ciel de conte de fées",
+     "sprite": "fairy-taleskyprint"
+    },
+    {
+     "en": "Liepard print",
+     "fr": "Motif Léopardus",
+     "sprite": "liepardprint"
+    },
+    {
+     "en": "Team Rocket print",
+     "fr": "Motif Team Rocket",
+     "sprite": "teamrocketprint"
+    },
+    {
+     "en": "Square Ditto print",
+     "fr": "Motif Métamorph carré",
+     "sprite": "squaredittoprint"
+    },
+    {
+     "en": "Iron plating",
+     "fr": "Plaque de fer",
+     "sprite": "ironplating"
+    },
+    {
+     "en": "Cube light",
+     "fr": "Cube lumineux",
+     "sprite": "cubelight"
+    },
+    {
+     "en": "Protruding wall",
+     "fr": "Saillie de mur",
+     "sprite": "protrudingwall"
+    },
+    {
+     "en": "Gradient wall (lower)",
+     "fr": "Mur dégradé de couleur (bas)",
+     "sprite": "gradientwall(lower)"
+    },
+    {
+     "en": "Antique wall (lower)",
+     "fr": "Mur antique (bas)",
+     "sprite": "antiquewall(lower)"
+    },
+    {
+     "en": "Antique wall (middle)",
+     "fr": "Mur antique (milieu)",
+     "sprite": "antiquewall(middle)"
+    },
+    {
+     "en": "Antique wall (upper)",
+     "fr": "Mur antique (haut)",
+     "sprite": "antiquewall(upper)"
+    },
+    {
+     "en": "Pop art wall (lower)",
+     "fr": "Mur pop art (bas)",
+     "sprite": "popartwall(lower)"
+    },
+    {
+     "en": "Iron tiling",
+     "fr": "Revêtement métal",
+     "sprite": "irontiling"
+    },
+    {
+     "en": "Stone brick wall",
+     "fr": "Mur en brique de pierre",
+     "sprite": "stonebrickwall"
+    },
+    {
+     "en": "Concrete wall",
+     "fr": "Mur en béton",
+     "sprite": "concretewall"
+    },
+    {
+     "en": "Striped wall",
+     "fr": "Mur à lamelles verticales",
+     "sprite": "stripedwall"
+    },
+    {
+     "en": "Marble",
+     "fr": "Marbre",
+     "sprite": "marble"
+    },
+    {
+     "en": "Stone-accent wall",
+     "fr": "Mur en pierre à moulures",
+     "sprite": "stone-accentwall"
+    },
+    {
+     "en": "Cloth wall",
+     "fr": "Mur en tissu",
+     "sprite": "clothwall"
+    },
+    {
+     "en": "Light antique wall (upper)",
+     "fr": "Mur antique clair (haut)",
+     "sprite": "lightantiquewall(upper)"
+    },
+    {
+     "en": "Starry-sky wall",
+     "fr": "Mur étoilé",
+     "sprite": "starry-skywall"
+    },
+    {
+     "en": "Wooden pillar (lower)",
+     "fr": "Pilier en bois (bas)",
+     "sprite": "woodenpillar(lower)"
+    },
+    {
+     "en": "Stylish wall (middle)",
+     "fr": "Mur élégant (milieu)",
+     "sprite": "stylishwall(middle)"
+    },
+    {
+     "en": "Stylish wall (upper)",
+     "fr": "Mur élégant (haut)",
+     "sprite": "stylishwall(upper)"
+    },
+    {
+     "en": "Plaster wall",
+     "fr": "Mur en plâtre",
+     "sprite": "plasterwall"
+    },
+    {
+     "en": "Damaged stone tiling",
+     "sprite": "damagedstonetiling"
+    },
+    {
+     "en": "Stone flooring",
+     "fr": "Sol en pierre",
+     "sprite": "stoneflooring"
+    },
+    {
+     "en": "Lined-stone flooring",
+     "fr": "Sol en pierre avec ligne",
+     "sprite": "lined-stoneflooring"
+    },
+    {
+     "en": "Light antique wall (middle)",
+     "fr": "Mur antique clair (milieu)",
+     "sprite": "lightantiquewall(middle)"
+    },
+    {
+     "en": "Stately flooring",
+     "fr": "Sol grandiose",
+     "sprite": "statelyflooring"
+    },
+    {
+     "en": "Light marble flooring",
+     "fr": "Sol en marbre clair",
+     "sprite": "lightmarbleflooring"
+    },
+    {
+     "en": "Light antique wall (lower)",
+     "fr": "Mur antique clair (bas)",
+     "sprite": "lightantiquewall(lower)"
+    },
+    {
+     "en": "Modern carpeting",
+     "fr": "Moquette moderne",
+     "sprite": "moderncarpeting"
+    },
+    {
+     "en": "Sweet table",
+     "fr": "Table gourmandise",
+     "sprite": "sweettable"
+    },
+    {
+     "en": "Sweet light",
+     "fr": "Lampe gourmandise",
+     "sprite": "sweetlight"
+    },
+    {
+     "en": "Sweet seat",
+     "fr": "Tabouret gourmandise",
+     "sprite": "sweetseat"
+    },
+    {
+     "en": "Sweet sofa",
+     "fr": "Canapé gourmandise",
+     "sprite": "sweetsofa"
+    },
+    {
+     "en": "Sweet bed",
+     "fr": "Lit gourmandise",
+     "sprite": "sweetbed"
+    },
+    {
+     "en": "Huge wall monitor",
+     "fr": "Écran mural gigantesque",
+     "sprite": "hugewallmonitor"
+    },
+    {
+     "en": "Log seesaw",
+     "fr": "Balançoire à bascule en rondins",
+     "sprite": "logseesaw"
+    },
+    {
+     "en": "Balloons",
+     "fr": "Ballons de baudruche",
+     "sprite": "balloons"
+    },
+    {
+     "en": "Town streetlight",
+     "fr": "Lampadaire urbain",
+     "sprite": "townstreetlight"
+    },
+    {
+     "en": "Scale awning",
+     "fr": "Auvent en écailles",
+     "sprite": "scaleawning"
+    },
+    {
+     "en": "Rustic door",
+     "fr": "Porte rustique en bois",
+     "sprite": "rusticdoor"
+    },
+    {
+     "en": "Luxury chair",
+     "fr": "Chaise luxueuse",
+     "sprite": "luxurychair"
+    },
+    {
+     "en": "Luxury table",
+     "fr": "Table luxueuse",
+     "sprite": "luxurytable"
+    },
+    {
+     "en": "Window pane",
+     "fr": "Carreau de verre",
+     "sprite": "windowpane"
+    },
+    {
+     "en": "Big curtain (left)",
+     "fr": "Grand rideau (gauche)",
+     "sprite": "bigcurtain(left)"
+    },
+    {
+     "en": "Big curtain (rod)",
+     "fr": "Tringle à grand rideau",
+     "sprite": "bigcurtain(rod)"
+    },
+    {
+     "en": "Big curtain (middle)",
+     "sprite": "bigcurtainmiddle"
+    },
+    {
+     "en": "Mysterious pedestal",
+     "fr": "Piédestal mystérieux",
+     "sprite": "mysteriouspedestal"
+    },
+    {
+     "en": "Firepit",
+     "fr": "Braséro",
+     "sprite": "firepit"
+    },
+    {
+     "en": "Industrial bench",
+     "fr": "Banc industriel",
+     "sprite": "industrialbench"
+    },
+    {
+     "en": "Studio light (lamp)",
+     "fr": "Tête de projecteur",
+     "sprite": "studiolight(lamp)"
+    },
+    {
+     "en": "Studio light (pole)",
+     "fr": "Barre de projecteur",
+     "sprite": "studiolight(pole)"
+    },
+    {
+     "en": "Studio light (tripod)",
+     "fr": "Trépied de projecteur",
+     "sprite": "studiolight(tripod)"
+    },
+    {
+     "en": "Balloon art",
+     "fr": "Ballon à sculpter",
+     "sprite": "balloonart"
+    },
+    {
+     "en": "Iron steps",
+     "fr": "Escalier en fer",
+     "sprite": "ironsteps"
+    },
+    {
+     "en": "Simple door",
+     "fr": "Porte ordinaire",
+     "sprite": "simpledoor"
+    },
+    {
+     "en": "Shirt stack",
+     "fr": "Pile de chemises",
+     "sprite": "shirtstack"
+    },
+    {
+     "en": "Fitting room",
+     "fr": "Cabine d'essayage",
+     "sprite": "fittingroom"
+    },
+    {
+     "en": "Clothing rack",
+     "fr": "Portant à vêtements",
+     "sprite": "clothingrack"
+    },
+    {
+     "en": "Iron rack",
+     "fr": "Rangement en fer",
+     "sprite": "ironrack"
+    },
+    {
+     "en": "Cardboard boxes",
+     "fr": "Boîtes en carton",
+     "sprite": "cardboardboxes"
+    },
+    {
+     "en": "Jumbled cords",
+     "fr": "Câbles emmêlés",
+     "sprite": "jumbledcords"
+    },
+    {
+     "en": "Folding chair",
+     "fr": "Chaise pliable",
+     "sprite": "foldingchair"
+    },
+    {
+     "en": "Tall potted plant",
+     "fr": "Arbuste élancé en pot",
+     "sprite": "tallpottedplant"
+    },
+    {
+     "en": "Spotlight",
+     "fr": "Projecteur",
+     "sprite": "spotlight"
+    },
+    {
+     "en": "Resort chair",
+     "fr": "Chaise balnéaire",
+     "sprite": "resortchair"
+    },
+    {
+     "en": "Resort sofa",
+     "fr": "Canapé balnéaire",
+     "sprite": "resortsofa"
+    },
+    {
+     "en": "Resort hammock",
+     "fr": "Hamac balnéaire",
+     "sprite": "resorthammock"
+    },
+    {
+     "en": "Laptop",
+     "fr": "Ordinateur portable",
+     "sprite": "laptop"
+    },
+    {
+     "en": "Simple curtain (left)",
+     "fr": "Rideau ordinaire (gauche)",
+     "sprite": "simplecurtain(left)"
+    },
+    {
+     "en": "Simple curtain (right)",
+     "fr": "Rideau ordinaire (droite)",
+     "sprite": "simplecurtain(right)"
+    },
+    {
+     "en": "Wavy-pattern planter",
+     "fr": "Jardinière à motif entrecroisé",
+     "sprite": "wavy-patternplanter"
+    },
+    {
+     "en": "Party bunting",
+     "fr": "Décoration murale festive",
+     "sprite": "partybunting"
+    },
+    {
+     "en": "Paper-chain wall decoration",
+     "fr": "Guirlande en papier",
+     "sprite": "paper-chainwalldecoration"
+    },
+    {
+     "en": "Stylish steps",
+     "fr": "Escalier élégant",
+     "sprite": "stylishsteps"
+    },
+    {
+     "en": "Large wooden door",
+     "fr": "Grande porte en bois",
+     "sprite": "largewoodendoor"
+    },
+    {
+     "en": "Toy train set",
+     "fr": "Train miniature",
+     "sprite": "toytrainset"
+    },
+    {
+     "en": "Squeezy horn",
+     "fr": "Klaxon à poire",
+     "sprite": "squeezyhorn"
+    },
+    {
+     "en": "Soft dice",
+     "fr": "Dé moelleux",
+     "sprite": "softdice"
+    },
+    {
+     "en": "Smoke machine",
+     "fr": "Canon à fumée",
+     "sprite": "smokemachine"
+    },
+    {
+     "en": "Crisscross wooden flooring",
+     "fr": "Sol en bois en mosaique",
+     "sprite": "crisscrosswoodenflooring"
+    },
+    {
+     "en": "Paper Party cups",
+     "fr": "Gobelets de fête",
+     "sprite": "paperpartycups"
+    },
+    {
+     "en": "School handbag",
+     "fr": "Sac scolaire",
+     "sprite": "schoolhandbag"
+    },
+    {
+     "en": "Industrial desk",
+     "fr": "Bureau industriel",
+     "sprite": "industrialdesk"
+    },
+    {
+     "en": "Industrial chair",
+     "fr": "Tabouret industriel",
+     "sprite": "industrialchair"
+    },
+    {
+     "en": "Garbage bags",
+     "fr": "Sacs-poubelle",
+     "sprite": "garbagebags"
+    },
+    {
+     "en": "Recycling bin",
+     "fr": "Poubelle pour canettes",
+     "sprite": "recyclingbin"
+    },
+    {
+     "en": "Tire toy",
+     "fr": "Pneu récréatif",
+     "sprite": "tiretoy"
+    },
+    {
+     "en": "Stylish stone flooring",
+     "fr": "Sol en pierre élégant",
+     "sprite": "stylishstoneflooring"
+    },
+    {
+     "en": "Iron frame",
+     "fr": "Structure en fer",
+     "sprite": "ironframe"
+    },
+    {
+     "en": "Food counter",
+     "fr": "Table de buffet",
+     "sprite": "foodcounter"
+    },
+    {
+     "en": "Menu board",
+     "fr": "Chevalet en ardoise",
+     "sprite": "menuboard"
+    },
+    {
+     "en": "Flat scale roof",
+     "fr": "Flat scale roof",
+     "sprite": "flatscaleroof"
+    },
+    {
+     "en": "Sloped scale roof",
+     "fr": "Toit en écailles incliné",
+     "sprite": "slopedscaleroof"
+    },
+    {
+     "en": "Scale hipped roof",
+     "fr": "Saillie de toit en écailles",
+     "sprite": "scalehippedroof"
+    },
+    {
+     "en": "Sticky web",
+     "fr": "Toile gluante",
+     "sprite": "stickyweb"
+    },
+    {
+     "en": "Antique closet",
+     "fr": "Armoire antique",
+     "sprite": "antiquecloset"
+    },
+    {
+     "en": "Antique clock",
+     "fr": "Pendule antique",
+     "sprite": "antiqueclock"
+    },
+    {
+     "en": "Broken window pane",
+     "sprite": "brokenwindowpane"
+    },
+    {
+     "en": "Study desk",
+     "fr": "Bureau à tiroirs",
+     "sprite": "studydesk"
+    },
+    {
+     "en": "Futon",
+     "fr": "Futon",
+     "sprite": "futon"
+    },
+    {
+     "en": "Book stack",
+     "fr": "Pile de livres",
+     "sprite": "bookstack"
+    },
+    {
+     "en": "Retro television",
+     "fr": "Télévision cathodique",
+     "sprite": "retrotelevision"
+    },
+    {
+     "en": "Wooden table",
+     "fr": "Table en bois",
+     "sprite": "woodentable"
+    },
+    {
+     "en": "Hanging scroll",
+     "fr": "Rouleau mural",
+     "sprite": "hangingscroll"
     }
    ]
   }

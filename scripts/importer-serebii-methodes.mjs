@@ -133,6 +133,23 @@ for (const section of sections) {
   }
 }
 
+// Ce que Serebii ne liste pas encore, relevé en jeu : sa version l'emporte dès qu'il l'a.
+const COMPLEMENT_METHODES = new URL('../src/data/methodes-complement.json', import.meta.url)
+for (const m of JSON.parse(fs.readFileSync(COMPLEMENT_METHODES, 'utf8')).methodes) {
+  if (parNom.has(cleNom(m.en))) {
+    console.log(`complément devenu inutile, Serebii l'a : ${m.en}`)
+    continue
+  }
+  const objet = objetParCle.get(cleNom(m.en)) || null
+  parNom.set(cleNom(m.en), {
+    ...m,
+    fr: objet?.fr || m.fr || m.en,
+    objet: objet ? objet.en : null,
+    sprite: objet ? objet.sprite : m.sprite,
+    _traduite: Boolean(objet?.fr || m.fr),
+  })
+}
+
 const methodes = [...parNom.values()].sort(
   (a, b) => ORDRE.indexOf(a.famille) - ORDRE.indexOf(b.famille) || a.fr.localeCompare(b.fr, 'fr'),
 )

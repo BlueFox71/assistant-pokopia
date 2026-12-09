@@ -29,6 +29,7 @@ export const RAYONS = [
   { cle: 'peinture', libelle: 'Peintures' },
   { cle: 'fleur', libelle: 'Fleurs' },
   { cle: 'fruitLegume', libelle: 'Fruits et légumes' },
+  { cle: 'accessoire', libelle: 'Accessoires' },
   { cle: 'cd', libelle: 'CD' },
   { cle: 'autre', libelle: 'Autres' },
 ]
@@ -36,7 +37,7 @@ export const RAYONS = [
 export const FR_RAYON = Object.fromEntries(RAYONS.map((r) => [r.cle, r.libelle]))
 
 /** Les types du catalogue qui sont aussi des rayons, sous la même clé. */
-const RAYONS_DIRECTS = new Set(['bloc', 'tapis', 'matiere', 'peinture', 'fleur', 'fruitLegume', 'cd'])
+const RAYONS_DIRECTS = new Set(['bloc', 'tapis', 'matiere', 'peinture', 'fleur', 'fruitLegume', 'accessoire', 'cd'])
 
 /**
  * Portes et fenêtres d'après le nom anglais, avant tout le reste : elles se rangent sinon

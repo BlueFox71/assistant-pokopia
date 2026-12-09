@@ -4,10 +4,12 @@
 //   node scripts/importer-serebii-dex.mjs --ecrire           applique à src/data/pokemon.json
 //   node scripts/importer-serebii-dex.mjs --local <dossier>  part de pages déjà téléchargées
 //
-// Pokopia tient TROIS Pokédex, et chacun repart de #001 :
+// Pokopia tient QUATRE Pokédex, et chacun repart de #001 :
 //
 //   principal   300 espèces (308 lignes avec les formes)  availablepokemon.shtml
 //   bassin       52 espèces, DLC Bubbly Basin             basinpokedex.shtml
+//   declic       20 espèces, DLC Dazzling Decorations     dazzlingpokedex.shtml
+//                (« Déclic Déco » en français, décembre 2026)
 //   evenement    14 espèces, obtenues en événement        eventpokedex.shtml
 //
 // Le numéro seul est donc ambigu : Onix est #030 du principal, Mamanbo #030 du bassin.
@@ -22,6 +24,7 @@ import path from 'node:path'
 const PAGES = {
   principal: 'availablepokemon.shtml',
   bassin: 'basinpokedex.shtml',
+  declic: 'dazzlingpokedex.shtml',
   evenement: 'eventpokedex.shtml',
 }
 

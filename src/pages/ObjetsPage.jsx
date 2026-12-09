@@ -22,6 +22,7 @@ import {
   repeignable,
 } from '../data/couleurs'
 import { methodes } from '../data/methodes'
+import { ORIGINES, origineDe } from '../data/origines'
 import { typeDe, typeDeMethode } from '../data/types'
 import { correspond, normaliser } from '../utils/recherche'
 import './ObjetsPage.css'
@@ -99,6 +100,11 @@ export default function ObjetsPage() {
     () => params.get('personnalisation') || null,
   )
   const [evenement, setEvenement] = useState(null)
+  // `?origine=` : jeu de base, DLC 1, DLC 2 ou événement — pour qu'un lien cible une partie.
+  const [origine, setOrigine] = useState(() => {
+    const cle = params.get('origine')
+    return ORIGINES.some((o) => o.cle === cle) ? cle : null
+  })
 
   const saisieDifferee = useDeferredValue(saisie)
   const terme = normaliser(saisieDifferee.trim())
@@ -169,6 +175,7 @@ export default function ObjetsPage() {
           ? evenementParObjet.has(n)
           : evenementParObjet.get(n)?.slug === evenement,
       )
+    if (origine) noms = noms.filter((n) => origineDe(n) === origine)
     if (terme) noms = noms.filter((n) => correspond(terme, n, frObjet(n)))
 
     // Ce qui se fabrique hors catalogue n'a ni confort, ni personnalisation documentée, ni
@@ -183,6 +190,7 @@ export default function ObjetsPage() {
           (m) =>
             (!type || INFOS_FABRIQUES.get(m).type === type) &&
             (!murSeul || INFOS_FABRIQUES.get(m).mural) &&
+            (!origine || origineDe(m.en) === origine) &&
             (!terme || correspond(terme, m.en, m.fr || m.en)),
         )
       : []
@@ -197,7 +205,15 @@ export default function ObjetsPage() {
     else entrees.sort(parNom)
 
     return entrees
-  }, [terme, tri, type, murSeul, confort, personnalisation, evenement, infos])
+  }, [terme, tri, type, murSeul, confort, personnalisation, evenement, origine, infos])
+
+  /** Combien d'objets — fabriqués hors catalogue compris — viennent de chaque origine. */
+  const parOrigine = useMemo(() => {
+    const compte = {}
+    for (const nom of [...objets.map((o) => o.en), ...FABRIQUES.map((m) => m.en)])
+      compte[origineDe(nom)] = (compte[origineDe(nom)] || 0) + 1
+    return compte
+  }, [])
 
   /** Combien d'objets répondent à chaque filtre de personnalisation — mis dans son libellé. */
   const comptePersonnalisation = (valeur) => {
@@ -238,6 +254,25 @@ export default function ObjetsPage() {
           <Select
             allowClear
             size="large"
+            value={origine}
+            onChange={(cle) => {
+              setOrigine(cle)
+              // Le jeu de base et les DLC n'ont pas d'objet d'événement : le filtre
+              // d'événement ne pourrait que vider la liste.
+              if (cle && cle !== 'evenement') setEvenement(null)
+            }}
+            placeholder="Origine"
+            aria-label="Filtrer par origine : jeu de base, DLC ou événement"
+            style={{ minWidth: 160 }}
+            popupMatchSelectWidth={false}
+            options={ORIGINES.map((o) => ({
+              value: o.cle,
+              label: `${o.libelle} (${parOrigine[o.cle] || 0})`,
+            }))}
+          />
+          <Select
+            allowClear
+            size="large"
             value={confort}
             onChange={setConfort}
             placeholder="Confort"
@@ -271,6 +306,7 @@ export default function ObjetsPage() {
             size="large"
             value={evenement}
             onChange={setEvenement}
+            disabled={!!origine && origine !== 'evenement'}
             placeholder="Événement"
             aria-label="Filtrer par événement"
             style={{ minWidth: 230 }}

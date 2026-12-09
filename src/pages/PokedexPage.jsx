@@ -9,6 +9,7 @@ import {
   FR_TYPE,
   comparerParNumero,
   frPokemon,
+  ileNuageUniquement,
   pokemon,
   pokemonParNom,
   prefsParPokemon,
@@ -16,7 +17,14 @@ import {
   typesUtilises,
 } from '../data'
 import { VILLES, cleVilleValide } from '../data/villes'
-import { nomVille, pokemonParVille, useAttributions, useNomsVilles } from '../utils/villesStorage'
+import {
+  attribuerVille,
+  nomVille,
+  pokemonParVille,
+  reinitialiserVille,
+  useAttributions,
+  useNomsVilles,
+} from '../utils/villesStorage'
 
 /** Les Pokémon que Pokébip type : les autres n'entrent dans aucun filtre de type. */
 const nbTypes = pokemon.filter((p) => p.types?.length).length
@@ -33,11 +41,16 @@ const TRIS = [
 const HABITATS = ['Bright', 'Dark', 'Humid', 'Dry', 'Warm', 'Cool']
 
 /**
- * Les 373 Pokémon de Pokopia, filtrables par Pokédex (principal, bassin DLC, événement),
+ * Les Pokémon de Pokopia, filtrables par Pokédex (principal, bassin, Déclic Déco, événement),
  * ville, habitat, type et spécialité.
  *
  * La ville suit le rattachement de la page Villes, réattributions du joueur comprises ;
  * les Pokémon de l'Île-Nuage n'habitent aucune ville et sortent donc de ce filtre.
+ *
+ * « Attribuer à une ville » fait de la grille une sélection, comme la réattribution de la
+ * page Villes : on filtre (un habitat, un type, une recherche…), on coche, puis on envoie
+ * la sélection dans une ville en une fois. Les filtres servent justement à trouver d'un
+ * coup tous ceux qui vont ensemble.
  *
  * Le tri « Préférences » remonte les Pokémon les plus faciles à contenter — ceux qui
  * apprécient le plus de préférences différentes, donc le plus d'objets.
@@ -61,6 +74,13 @@ export default function PokedexPage() {
   const attributions = useAttributions()
   const nomsVilles = useNomsVilles()
   const parVille = useMemo(() => pokemonParVille(attributions), [attributions])
+
+  const [attribution, setAttribution] = useState(false)
+  const [selection, setSelection] = useState(() => new Set())
+  const [message, setMessage] = useState('')
+  // Comme sur la page Villes : le sélecteur de destination est un ordre, pas un état, et
+  // doit se refermer une fois la sélection envoyée.
+  const [destinationOuverte, setDestinationOuverte] = useState(false)
 
   const saisieDifferee = useDeferredValue(saisie)
   const terme = normaliser(saisieDifferee.trim())
@@ -89,7 +109,39 @@ export default function PokedexPage() {
     return noms
   }, [terme, tri, habitat, type, specialite, dex, ville, parVille])
 
-  /** Combien de Pokémon dans chacun des trois Pokédex — affiché dans le sélecteur. */
+  /** Ce que la sélection peut prendre : l'Île-Nuage n'est pas une ville. */
+  const selectionnables = useMemo(() => liste.filter((n) => !ileNuageUniquement(n)), [liste])
+
+  const basculer = (nom) =>
+    setSelection((precedent) => {
+      const suivant = new Set(precedent)
+      if (suivant.has(nom)) suivant.delete(nom)
+      else suivant.add(nom)
+      return suivant
+    })
+
+  const envoyer = (cle) => {
+    const bouges = attribuerVille([...selection], cle)
+    setMessage(
+      bouges
+        ? `${bouges} Pokémon attribué${bouges > 1 ? 's' : ''} à ${nomVille(nomsVilles, cle)}.`
+        : `Rien à changer : cette sélection est déjà à ${nomVille(nomsVilles, cle)}.`,
+    )
+    setSelection(new Set())
+    setDestinationOuverte(false)
+  }
+
+  const rendreDefaut = () => {
+    const effaces = reinitialiserVille([...selection])
+    setMessage(
+      effaces
+        ? `${effaces} réattribution${effaces > 1 ? 's' : ''} annulée${effaces > 1 ? 's' : ''}.`
+        : 'Aucun de ces Pokémon n’avait été réattribué.',
+    )
+    setSelection(new Set())
+  }
+
+  /** Combien de Pokémon dans chacun des Pokédex — affiché dans le sélecteur. */
   const repartitionDex = useMemo(() => {
     const compte = {}
     for (const p of pokemon) compte[p.dex || 'principal'] = (compte[p.dex || 'principal'] || 0) + 1
@@ -109,7 +161,7 @@ export default function PokedexPage() {
           <p className="etiquette">Pokédex</p>
           <h1>{pokemon.length} Pokémon</h1>
           <p className="liste-chapeau">
-            Tous les Pokémon de l’île, des trois Pokédex. Filtrez par ville, habitat, type
+            Tous les Pokémon de l’île, des quatre Pokédex. Filtrez par ville, habitat, type
             ou spécialité ; chaque fiche donne ses préférences, ses objets les plus utiles et
             ses meilleurs colocataires.
           </p>
@@ -118,7 +170,7 @@ export default function PokedexPage() {
 
       <div className="controls">
         <div className="wrap controls-inner">
-          <div className="field">
+          <div className="field field-etroit">
             <Input
               allowClear
               size="large"
@@ -135,7 +187,8 @@ export default function PokedexPage() {
             onChange={setDex}
             placeholder="Pokédex"
             aria-label="Filtrer par Pokédex"
-            style={{ minWidth: 160 }}
+            style={{ minWidth: 250 }}
+            popupMatchSelectWidth={false}
             options={Object.entries(FR_DEX).map(([valeur, libelle]) => ({
               value: valeur,
               label: `${libelle} (${repartitionDex[valeur] || 0})`,
@@ -183,6 +236,18 @@ export default function PokedexPage() {
             }))}
           />
           <Segmented options={TRIS} value={tri} onChange={setTri} size="large" />
+          <button
+            type="button"
+            className={'ghost-btn' + (attribution ? ' primaire' : '')}
+            aria-pressed={attribution}
+            onClick={() => {
+              setAttribution((v) => !v)
+              setSelection(new Set())
+              setMessage('')
+            }}
+          >
+            {attribution ? 'Terminer l’attribution' : 'Attribuer à une ville'}
+          </button>
           <span className="statut">{liste.length} Pokémon</span>
         </div>
       </div>
@@ -227,16 +292,73 @@ export default function PokedexPage() {
           </p>
         )}
 
+        {/* Hors de ce mode, la barre promettrait une action que le clic sur une vignette ne
+            déclenche pas : il ouvre la fiche. */}
+        {attribution && (
+          <div className="barre-selection">
+            <span className="barre-selection-compte">
+              {selection.size
+                ? `${selection.size} Pokémon sélectionné${selection.size > 1 ? 's' : ''}`
+                : 'Cliquez les Pokémon à attribuer'}
+            </span>
+            <Select
+              value={null}
+              placeholder="Attribuer à…"
+              aria-label="Ville de destination"
+              disabled={!selection.size}
+              style={{ minWidth: 210 }}
+              open={destinationOuverte}
+              onDropdownVisibleChange={setDestinationOuverte}
+              onChange={envoyer}
+              options={VILLES.map((v) => ({ value: v.cle, label: nomVille(nomsVilles, v.cle) }))}
+            />
+            <button
+              type="button"
+              className="mini-btn"
+              disabled={!selectionnables.length}
+              onClick={() => setSelection((precedent) => new Set([...precedent, ...selectionnables]))}
+              title="Ajoute à la sélection tous les Pokémon affichés"
+            >
+              Sélectionner l’affichage ({selectionnables.length})
+            </button>
+            <button
+              type="button"
+              className="mini-btn"
+              disabled={!selection.size}
+              onClick={() => setSelection(new Set())}
+            >
+              Tout désélectionner
+            </button>
+            <button
+              type="button"
+              className="mini-btn"
+              disabled={!selection.size}
+              onClick={rendreDefaut}
+              title="Rend à la sélection sa ville déduite, et efface vos réattributions"
+            >
+              Rendre la ville par défaut
+            </button>
+            {message && <span className="message-sauvegarde">{message}</span>}
+          </div>
+        )}
+
         {liste.length ? (
           <div className="chips">
-            {liste.map((nom) => (
-              <VignettePokemon
-                key={nom}
-                nom={nom}
-                trouve={!!terme}
-                onClick={() => navigate(`/pokedex/${encodeURIComponent(nom)}`)}
-              />
-            ))}
+            {liste.map((nom) => {
+              // L'Île-Nuage n'est pas une ville : rien à y attribuer.
+              const choisissable = attribution && !ileNuageUniquement(nom)
+              return (
+                <VignettePokemon
+                  key={nom}
+                  nom={nom}
+                  trouve={!!terme}
+                  selectionne={choisissable && selection.has(nom)}
+                  onClick={() =>
+                    choisissable ? basculer(nom) : navigate(`/pokedex/${encodeURIComponent(nom)}`)
+                  }
+                />
+              )
+            })}
           </div>
         ) : (
           <div className="vide">

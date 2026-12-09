@@ -489,6 +489,14 @@ export const IconePomme = (p) => (
   </Svg>
 )
 
+/** Nœud papillon : les accessoires qu'on fait porter aux Pokémon. */
+export const IconeNoeud = (p) => (
+  <Svg {...p}>
+    <path d="M12 12 4 7v10zM12 12l8-5v10z" />
+    <rect x="10.5" y="10.5" width="3" height="3" rx="1" />
+  </Svg>
+)
+
 /** Rouleau qui se déroule : les papiers peints. */
 export const IconeRouleau = (p) => (
   <Svg {...p}>
@@ -636,6 +644,7 @@ export const ICONE_CATEGORIE = {
   fossile: IconeOs,
   cd: IconeDisque,
   tresor: IconeGemme,
+  accessoire: IconeNoeud,
   matiere: IconeRondin,
   peinture: IconePeinture,
   fleur: IconeFleur,

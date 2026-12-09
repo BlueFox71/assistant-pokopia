@@ -80,10 +80,10 @@ const TYPES_VISIBLES_PAR_DEFAUT = new Set(TYPES_PAR_DEFAUT)
 
 /**
  * Ce qui n'a rien à faire dans un enclos, pas même à un clic : on ne pose ni un minerai, ni
- * un pot de peinture, ni un CD, ni un fossile pour contenter un Pokémon. Leurs bascules ne
+ * un pot de peinture, ni un CD, ni un fossile, ni un accessoire pour contenter un Pokémon. Leurs bascules ne
  * s'affichent pas, et « Tout sélectionner » les laisse dehors.
  */
-const TYPES_MASQUES = new Set(['fossile', 'cd', 'matiere', 'peinture'])
+const TYPES_MASQUES = new Set(['fossile', 'cd', 'accessoire', 'matiere', 'peinture'])
 const TYPES_PROPOSES = TYPES_OBJET.filter((t) => !TYPES_MASQUES.has(t))
 
 /**

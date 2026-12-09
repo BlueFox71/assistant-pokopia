@@ -243,6 +243,7 @@
   --c-peinture: hsl(340 55% var(--lum));
   --c-fleur: hsl(300 45% var(--lum));
   --c-fruitLegume: hsl(8 60% var(--lum));
+  --c-accessoire: hsl(320 50% var(--lum));
   --c-bloc: hsl(16 40% var(--lum));
   --c-construction: hsl(32 45% var(--lum));
   --c-papier: hsl(240 30% var(--lum));
@@ -268,6 +269,7 @@
   --c-peinture-fond: hsl(340 var(--sat-fond) var(--lum-fond));
   --c-fleur-fond: hsl(300 var(--sat-fond) var(--lum-fond));
   --c-fruitLegume-fond: hsl(8 var(--sat-fond) var(--lum-fond));
+  --c-accessoire-fond: hsl(320 var(--sat-fond) var(--lum-fond));
   --c-tapis-fond: hsl(0 var(--sat-fond) var(--lum-fond));
   --c-affiche-fond: hsl(200 var(--sat-fond) var(--lum-fond));
   --c-exterieur-fond: hsl(95 var(--sat-fond) var(--lum-fond));
@@ -540,6 +542,8 @@ h1, h2, h3 { text-wrap: balance; }
 .controls { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
 .controls-inner { padding: 14px 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .controls .field { flex: 1 1 320px; min-width: 240px; }
+/* Une page aux filtres nombreux leur cède de la place : la recherche se contente du reste. */
+.controls .field.field-etroit { flex: 0 1 240px; min-width: 180px; }
 .statut { font-family: var(--mono); font-size: 12px; color: var(--ink-3); margin-left: auto; }
 
 .vide { padding: 60px 0; text-align: center; color: var(--ink-3); }
@@ -609,6 +613,7 @@ h1, h2, h3 { text-wrap: balance; }
 .meuble-peinture { color: var(--c-peinture); }
 .meuble-fleur { color: var(--c-fleur); }
 .meuble-fruitLegume { color: var(--c-fruitLegume); }
+.meuble-accessoire { color: var(--c-accessoire); }
 .meuble-tapis { color: var(--c-tapis); }
 .meuble-affiche { color: var(--c-affiche); }
 .meuble-exterieur { color: var(--c-exterieur); }
@@ -687,3 +692,32 @@ button.bascule svg.icone-jeu { font-size: 19px; margin: -3px 0; align-self: cent
   border: 1px solid color-mix(in srgb, var(--teinte) 40%, transparent);
 }
 .pastille svg { font-size: 12px; }
+
+/* ---- barre de sélection (réattribution de ville : Villes, Pokédex) ---- */
+
+/* Collante, comme le panier du sélecteur d'habitat : on sélectionne en parcourant des
+   centaines de vignettes, et la destination doit rester à portée de clic tout du long. */
+.barre-selection {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+.barre-selection-compte {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 620px) {
+  .barre-selection { position: static; }
+}

@@ -39,6 +39,8 @@ const POKEMON_FR = {
   copycatchallenge: 'Simularbre',
   moresporesforhoppip: 'Granivol',
   applestoapplin: 'Verpom',
+  "delibird'sgiftswap": 'Cadoizo',
+  "delibird'sgiftswappart2": 'Cadoizo',
 }
 
 const MOIS = [

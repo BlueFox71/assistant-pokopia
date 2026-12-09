@@ -11,7 +11,7 @@
 // hasard l'un des Pokémon qu'elle liste, selon sa rareté, l'heure et la météo.
 //
 // Serebii tient une page par habitat (`habitatdex/<slug>.shtml`), listées sur
-// `habitats.shtml` en trois sections : principal, bassin, événement — chacune repart de
+// `habitats.shtml` en quatre sections : principal, bassin, Déclic Déco, événement — chacune repart de
 // #001, comme les Pokédex. Chaque page porte :
 //   • « Requirements » : objet par objet, avec la quantité. Certains sont génériques
 //     (« Tree ») et ne renvoient vers aucune fiche ;
@@ -43,7 +43,7 @@ const ecrire = args.includes('--ecrire')
 const dossierLocal = args.includes('--local') ? args[args.indexOf('--local') + 1] : null
 
 /** Les ancres de habitats.shtml, dans l'ordre de la page. */
-const SECTIONS = { main: 'principal', basin: 'bassin', event: 'evenement' }
+const SECTIONS = { main: 'principal', basin: 'bassin', dazzling: 'declic', event: 'evenement' }
 
 const RARETES = { common: 'commun', rare: 'rare', 'very rare': 'tres-rare' }
 const MOMENTS = { morning: 'matin', day: 'jour', evening: 'soir', night: 'nuit' }
@@ -80,7 +80,7 @@ const chargerSerebii = (page) =>
 const index = await chargerSerebii('habitats.shtml')
 const entrees = []
 let section = null
-for (const morceau of index.split(/(<a name="(?:main|basin|event)")/)) {
+for (const morceau of index.split(/(<a name="(?:main|basin|dazzling|event)")/)) {
   const ancre = morceau.match(/^<a name="(\w+)"/)
   if (ancre) {
     section = SECTIONS[ancre[1]]
@@ -101,13 +101,18 @@ const kalosHabitats = dossierLocal
   ? fs.readFileSync(path.join(dossierLocal, 'kalos-habitats.html'), 'utf8')
   : await telecharger(KALOS_HABITATS)
 /**
- * Pokékalos range ses habitats dans les trois mêmes sections, numérotées comme chez
+ * Pokékalos range ses habitats dans les quatre mêmes sections, numérotées comme chez
  * Serebii : on apparie sur (section, numéro). Son `data-en` ne s'y prête pas — coquilles
  * (« Topsy-turby », « Crazy log handicrafts ») et étiquettes décalées (le Spécimen de
  * Fossile Aile y porte le nom anglais du Malicious knight's shrine). On s'en sert seulement
  * pour signaler les paires dont les deux noms anglais n'ont rien de commun.
  */
-const SECTIONS_KALOS = { 'section-jeu': 'principal', 'section-dlc1': 'bassin', 'section-evenement': 'evenement' }
+const SECTIONS_KALOS = {
+  'section-jeu': 'principal',
+  'section-dlc1': 'bassin',
+  'section-dlc2': 'declic',
+  'section-evenement': 'evenement',
+}
 const decoder = (s) => s.replace(/&amp;/g, '&').replace(/&#0?39;/g, "'")
 const kalosParCle = new Map()
 for (const partie of kalosHabitats.split(/<details[^>]*id="/).slice(1)) {
@@ -236,7 +241,7 @@ const restantsParHabitat = new Map()
 const habitats = []
 for (const e of entrees) {
   const html = await chargerSerebii(`habitatdex/${e.slug}.shtml`)
-  const image = html.match(/habitatdex\/(e?b?\d+)\.png/)?.[1] || null
+  const image = html.match(/habitatdex\/([ebd]?\d+)\.png/)?.[1] || null
 
   const kalos = kalosParCle.get(`${e.dex}#${e.numero}`)
   const recette = kalos ? await recetteKalos(kalos.page) : []

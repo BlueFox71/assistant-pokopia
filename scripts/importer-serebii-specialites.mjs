@@ -1,4 +1,4 @@
-// Complète les spécialités de src/data/pokemon.json depuis les trois Pokédex de Serebii.
+// Complète les spécialités de src/data/pokemon.json depuis les quatre Pokédex de Serebii.
 //
 //   node scripts/importer-serebii-specialites.mjs                    télécharge, compare, n'écrit rien
 //   node scripts/importer-serebii-specialites.mjs --ecrire           applique à src/data/pokemon.json
@@ -14,7 +14,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const PAGES = ['availablepokemon.shtml', 'basinpokedex.shtml', 'eventpokedex.shtml']
+const PAGES = ['availablepokemon.shtml', 'basinpokedex.shtml', 'dazzlingpokedex.shtml', 'eventpokedex.shtml']
 
 const FICHIER = new URL('../src/data/pokemon.json', import.meta.url)
 
@@ -48,6 +48,7 @@ const FR = {
   search: 'Recherche',
   storage: 'Stockage',
   teleport: 'Téléportation',
+  trendsetting: 'Tendances',
   trade: 'Troc',
   transform: 'Transformation',
   water: 'Arrosage',

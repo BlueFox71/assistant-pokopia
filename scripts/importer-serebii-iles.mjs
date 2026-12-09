@@ -38,6 +38,7 @@ const ILES = [
   { cle: 'arcanin', page: 'arcaninedoll.shtml', base: true },
   { cle: 'dracolosse', page: 'dragonitedoll.shtml', base: true },
   { cle: 'staross', page: 'starmiedoll.shtml', base: false },
+  { cle: 'papilusion', page: 'butterfreedoll.shtml', base: false },
 ]
 
 const SECTIONS = [

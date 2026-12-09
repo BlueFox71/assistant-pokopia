@@ -8068,6 +8068,481 @@
   },
   {
    "numero": "001",
+   "dex": "declic",
+   "slug": "stylishflowerbed",
+   "en": "Stylish flower bed",
+   "fr": "Parterre de fleurs stylées",
+   "image": "d1",
+   "requis": [
+    {
+     "objet": "Lovely flowers",
+     "quantite": 4
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Turtwig",
+     "rarete": "commun"
+    },
+    {
+     "nom": "Caterpie",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "002",
+   "dex": "declic",
+   "slug": "tree-shadedstylishflowerbed",
+   "en": "Tree-shaded stylish flower bed",
+   "fr": "Parterre de fleurs stylées sous un arbre",
+   "image": "d2",
+   "requis": [
+    {
+     "en": "Tree",
+     "fr": "Grand arbre (au choix)",
+     "quantite": 1
+    },
+    {
+     "objet": "Lovely flowers",
+     "quantite": 4
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Metapod",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "003",
+   "dex": "declic",
+   "slug": "hydratedstylishflowers",
+   "en": "Hydrated stylish flowers",
+   "fr": "Parterre de fleurs stylées riveraines",
+   "image": "d3",
+   "requis": [
+    {
+     "objet": "Lovely flowers",
+     "quantite": 4
+    },
+    {
+     "en": "Water",
+     "fr": "Étendue d'eau",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Grotle",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "004",
+   "dex": "declic",
+   "slug": "floweryconcert",
+   "en": "Flowery concert",
+   "fr": "Salle de concert fleurie",
+   "image": "d4",
+   "requis": [
+    {
+     "objet": "Lovely flowers",
+     "quantite": 4
+    },
+    {
+     "objet": "Standing mic",
+     "quantite": 1
+    },
+    {
+     "objet": "Grand piano",
+     "quantite": 1
+    },
+    {
+     "en": "Seat (wide)",
+     "fr": "Banc ou Canapé (au choix)",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Butterfree",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "005",
+   "dex": "declic",
+   "slug": "readyfornight-night",
+   "en": "Ready for night-night",
+   "fr": "Futon de personne bien préparée",
+   "image": "d5",
+   "requis": [
+    {
+     "objet": "Futon",
+     "quantite": 1
+    },
+    {
+     "objet": "Shirt stack",
+     "quantite": 1
+    },
+    {
+     "objet": "Alarm Clock",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Snubbull",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "006",
+   "dex": "declic",
+   "slug": "breezyrelaxationzone",
+   "en": "Breezy relaxation zone",
+   "fr": "Espace de détente bien ventilé",
+   "image": "d6",
+   "requis": [
+    {
+     "objet": "Futon",
+     "quantite": 1
+    },
+    {
+     "objet": "Retro television",
+     "quantite": 1
+    },
+    {
+     "objet": "Fan",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Granbull",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "007",
+   "dex": "declic",
+   "slug": "accessoryshop",
+   "en": "Accessory shop",
+   "fr": "Boutique d'accessoires",
+   "image": "d7",
+   "requis": [
+    {
+     "objet": "School handbag",
+     "quantite": 1
+    },
+    {
+     "en": "Table (any)",
+     "fr": "Table (au choix)",
+     "quantite": 4
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Alcremie",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "008",
+   "dex": "declic",
+   "slug": "all-grown-upmakeupstand",
+   "en": "All-grown-up makeup stand",
+   "fr": "Coin beauté pour grande personne",
+   "image": "d8",
+   "requis": [
+    {
+     "objet": "School handbag",
+     "quantite": 1
+    },
+    {
+     "en": "Dresser (any)",
+     "fr": "Coiffeuse (au choix)",
+     "quantite": 1
+    },
+    {
+     "en": "Seat (any)",
+     "fr": "Siège (au choix)",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Fennekin",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "009",
+   "dex": "declic",
+   "slug": "fittingroomandclothes",
+   "en": "Fitting room and clothes",
+   "fr": "Cabine d'essayage avec portant",
+   "image": "d9",
+   "requis": [
+    {
+     "objet": "Fitting room",
+     "quantite": 1
+    },
+    {
+     "objet": "Clothing rack",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Braixen",
+     "rarete": "commun"
+    },
+    {
+     "nom": "Lilligant",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "010",
+   "dex": "declic",
+   "slug": "heartphotospot",
+   "en": "Heart photo spot",
+   "fr": "Décor de photo doté d'un cœur",
+   "image": "d10",
+   "requis": [
+    {
+     "objet": "Luminous heart",
+     "quantite": 1
+    },
+    {
+     "en": "Seat (wide)",
+     "fr": "Banc ou Canapé (au choix)",
+     "quantite": 1
+    },
+    {
+     "objet": "Seashore flowers",
+     "quantite": 2
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Skitty",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "011",
+   "dex": "declic",
+   "slug": "squeezy-horntraintracks",
+   "en": "Squeezy-horn train tracks",
+   "fr": "Train miniature et klaxon à poire",
+   "image": "d11",
+   "requis": [
+    {
+     "objet": "Toy train set",
+     "quantite": 1
+    },
+    {
+     "objet": "Squeezy horn",
+     "quantite": 1
+    },
+    {
+     "objet": "Toy blocks",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Petilil",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "012",
+   "dex": "declic",
+   "slug": "fluffyplaytime",
+   "en": "Fluffy playtime",
+   "fr": "Espace de jeux tout doux",
+   "image": "d12",
+   "requis": [
+    {
+     "objet": "Cushion bed",
+     "quantite": 1
+    },
+    {
+     "objet": "Soft dice",
+     "quantite": 1
+    },
+    {
+     "en": "Doll (any)",
+     "fr": "Peluche (au choix)",
+     "quantite": 1
+    },
+    {
+     "objet": "Poke Toy",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Delcatty",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "013",
+   "dex": "declic",
+   "slug": "balloonartdisplay",
+   "en": "Balloon art display",
+   "fr": "Exposition de sculptures sur ballon",
+   "image": "d13",
+   "requis": [
+    {
+     "objet": "Balloons",
+     "quantite": 2
+    },
+    {
+     "en": "Table (any)",
+     "fr": "Table (au choix)",
+     "quantite": 1
+    },
+    {
+     "objet": "Balloon art",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Doduo",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "014",
+   "dex": "declic",
+   "slug": "accessoryexhibition",
+   "en": "Accessory exhibition",
+   "fr": "Présentoirs à accessoires",
+   "image": "d14",
+   "requis": [
+    {
+     "en": "Pedestal",
+     "fr": "Piédestal (au choix)",
+     "quantite": 3
+    },
+    {
+     "objet": "Accessory display",
+     "quantite": 3
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Dodrio",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "015",
+   "dex": "declic",
+   "slug": "mysteriousmagicshow",
+   "en": "Mysterious magic show",
+   "fr": "Spectacle de magie mystérieux",
+   "image": "d15",
+   "requis": [
+    {
+     "objet": "Magic box",
+     "quantite": 1
+    },
+    {
+     "objet": "Smoke machine",
+     "quantite": 2
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Delphox",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "016",
+   "dex": "declic",
+   "slug": "wabi-sabizone",
+   "en": "Wabi-sabi zone",
+   "fr": "Espace de réflexion",
+   "image": "d16",
+   "requis": [
+    {
+     "en": "Pedestal",
+     "fr": "Piédestal (au choix)",
+     "quantite": 1
+    },
+    {
+     "objet": "Torterra Bonsai",
+     "quantite": 1
+    },
+    {
+     "objet": "Simple cushion",
+     "quantite": 1
+    },
+    {
+     "objet": "Hanging scroll",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Torterra",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "017",
+   "dex": "declic",
+   "slug": "sweetsoverload",
+   "en": "Sweets overload",
+   "fr": "Assortiment de meubles gourmands",
+   "image": "d17",
+   "requis": [
+    {
+     "objet": "Sweet bed",
+     "quantite": 1
+    },
+    {
+     "objet": "Sweet table",
+     "quantite": 1
+    },
+    {
+     "objet": "Sweet seat",
+     "quantite": 1
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Milcery",
+     "rarete": "rare"
+    }
+   ]
+  },
+  {
+   "numero": "001",
    "dex": "evenement",
    "slug": "yellowcarpet",
    "en": "Yellow carpet",

@@ -3,6 +3,22 @@
  "_source": "https://www.serebii.net/pokemonpokopia/events.shtml",
  "evenements": [
   {
+   "slug": "delibird'sgiftswappart2",
+   "en": "Delibird's Gift Swap Part 2",
+   "pokemon": "Cadoizo",
+   "debut": "2026-12-26",
+   "objets": [],
+   "absents": []
+  },
+  {
+   "slug": "delibird'sgiftswap",
+   "en": "Delibird's Gift Swap",
+   "pokemon": "Cadoizo",
+   "debut": "2026-12-11",
+   "objets": [],
+   "absents": []
+  },
+  {
    "slug": "applestoapplin",
    "en": "Apples to Applin",
    "pokemon": "Verpom",

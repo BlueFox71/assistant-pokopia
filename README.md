@@ -277,15 +277,16 @@ node scripts/importer-serebii-personnalisation.mjs            # télécharge, co
 node scripts/importer-serebii-personnalisation.mjs --ecrire   # applique
 ```
 
-### Les trois Pokédex, et pourquoi le numéro seul ne suffit pas
+### Les quatre Pokédex, et pourquoi le numéro seul ne suffit pas
 
-Pokopia tient **trois Pokédex, chacun numéroté à partir de #001** :
+Pokopia tient **quatre Pokédex, chacun numéroté à partir de #001** :
 
 | Pokédex | Entrées | Source |
 | --- | --- | --- |
 | principal | 307 (300 espèces + formes) | `availablepokemon.shtml` |
 | bassin — DLC Bubbly Basin | 52 | `basinpokedex.shtml` |
-| événement | 7 | `eventpokedex.shtml` |
+| declic — DLC Dazzling Decorations (« Déclic Déco ») | 20 | `dazzlingpokedex.shtml` |
+| événement | 14 | `eventpokedex.shtml` |
 
 Un numéro seul est donc ambigu : **Onix est #030 du principal, Mamanbo #030 du bassin**. Les
 données d'origine fusionnaient les trois en une table unique, ce qui produisait 56 numéros
@@ -293,7 +294,7 @@ portés par deux Pokémon sans rapport, et un tri qui intercalait les uns entre 
 
 `scripts/importer-serebii-dex.mjs` rétablit le champ `dex` et fait autorité sur les
 numéros ; l'affichage préfixe ceux qui ne sont pas du principal (« Bassin #030 »,
-« Événement #001 ») et le tri passe par le Pokédex avant le numéro.
+« Déclic #004 », « Événement #001 ») et le tri passe par le Pokédex avant le numéro.
 
 ```sh
 node scripts/importer-serebii-dex.mjs            # télécharge, compare, n'écrit rien
@@ -325,11 +326,11 @@ bassin, les 7 événementiels et 19 formes ou surnoms (Professeur Bouldeneu, Mot
 Ronflex moussu…) restent sans type, et l'affichage saute la mention. Le script imprime la
 liste des non-appariés.
 
-**Les spécialités manquantes viennent de Serebii**, dont les trois Pokédex portent une
+**Les spécialités manquantes viennent de Serebii**, dont les quatre Pokédex portent une
 colonne « Specialty ». Les noms anglais sont traduits d'après la
 [liste de Pokékalos](https://www.pokekalos.fr/jeux/switch2/pokopia/specialites.html), qui
 donne les deux côte à côte — d'où Nettoyage (*Scrub*, propre au bassin), Gloutonnerie
-(Ronflex moussu), DJ (Motisma Enceinte) ou Luminescence (Peakychu).
+(Ronflex moussu), DJ (Motisma Enceinte), Luminescence (Peakychu) ou Tendances (Starmilly).
 
 ```sh
 node scripts/importer-serebii-specialites.mjs            # télécharge, compare, n'écrit rien

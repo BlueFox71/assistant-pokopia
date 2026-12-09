@@ -115,7 +115,8 @@
    "Stereo Rotom",
    "Porygon",
    "Tinkaton",
-   "Stunfisk"
+   "Stunfisk",
+   "Metapod"
   ]
  },
  {
@@ -187,7 +188,9 @@
    "Floatzel",
    "Alomomola",
    "Brionne",
-   "Primarina"
+   "Primarina",
+   "Delcatty",
+   "Lilligant"
   ]
  },
  {
@@ -356,7 +359,9 @@
    "Malamar",
    "Mareanie",
    "Toxapex",
-   "Bruxish"
+   "Bruxish",
+   "Butterfree",
+   "Snubbull"
   ]
  },
  {
@@ -615,7 +620,9 @@
    "Pumpkaboo",
    "Applin",
    "Dipplin",
-   "Hydrapple"
+   "Hydrapple",
+   "Snubbull",
+   "Braixen"
   ]
  },
  {
@@ -775,7 +782,14 @@
    "Popplio",
    "Primarina",
    "Phione",
-   "Manaphy"
+   "Manaphy",
+   "Butterfree",
+   "Snubbull",
+   "Skitty",
+   "Delcatty",
+   "Fennekin",
+   "Milcery",
+   "Alcremie"
   ]
  },
  {
@@ -1130,7 +1144,8 @@
    "Finneon",
    "Frillish Male Form",
    "Frillish Female Form",
-   "Chewtle"
+   "Chewtle",
+   "Snubbull"
   ]
  },
  {
@@ -1261,7 +1276,8 @@
    "Wiglett",
    "Wugtrio",
    "Dipplin",
-   "Hydrapple"
+   "Hydrapple",
+   "Dodrio"
   ]
  },
  {
@@ -1404,7 +1420,9 @@
    "Lanturn",
    "Corsola",
    "Finneon",
-   "Lumineon"
+   "Lumineon",
+   "Milcery",
+   "Cresselia"
   ]
  },
  {
@@ -1565,7 +1583,10 @@
    "Wimpod",
    "Wiglett",
    "Wugtrio",
-   "Feebas"
+   "Feebas",
+   "Doduo",
+   "Dodrio",
+   "Alcremie"
   ]
  },
  {
@@ -1833,7 +1854,8 @@
    "Eevee",
    "Umbreon",
    "Mewtwo",
-   "Malamar"
+   "Malamar",
+   "Cresselia"
   ]
  },
  {
@@ -1897,7 +1919,10 @@
    "Applin",
    "Flapple",
    "Appletun",
-   "Dipplin"
+   "Dipplin",
+   "Caterpie",
+   "Delcatty",
+   "Milcery"
   ]
  },
  {
@@ -1979,7 +2004,12 @@
    "Barboach",
    "Whiscash",
    "Stunfisk",
-   "Wiglett"
+   "Wiglett",
+   "Caterpie",
+   "Turtwig",
+   "Grotle",
+   "Petilil",
+   "Lilligant"
   ]
  },
  {
@@ -2060,7 +2090,9 @@
    "Entei",
    "Volcanion",
    "Moltres",
-   "Ho-Oh"
+   "Ho-Oh",
+   "Fennekin",
+   "Braixen"
   ]
  },
  {
@@ -2181,7 +2213,14 @@
    "Flapple",
    "Appletun",
    "Dipplin",
-   "Hydrapple"
+   "Hydrapple",
+   "Caterpie",
+   "Metapod",
+   "Butterfree",
+   "Turtwig",
+   "Grotle",
+   "Petilil",
+   "Lilligant"
   ]
  },
  {
@@ -2327,7 +2366,10 @@
    "Veluza",
    "Phione",
    "Manaphy",
-   "Horsea"
+   "Horsea",
+   "Turtwig",
+   "Grotle",
+   "Petilil"
   ]
  },
  {
@@ -2452,7 +2494,9 @@
    "Crawdaunt",
    "Jellicent Male Form",
    "Jellicent Female Form",
-   "Golisopod"
+   "Golisopod",
+   "Lilligant",
+   "Alcremie"
   ]
  },
  {
@@ -2742,7 +2786,9 @@
    "Skiploom",
    "Jumpluff",
    "Kingdra",
-   "Feraligatr"
+   "Feraligatr",
+   "Doduo",
+   "Dodrio"
   ]
  },
  {
@@ -2803,7 +2849,8 @@
    "Brionne",
    "Primarina",
    "Manaphy",
-   "Gourgeist"
+   "Gourgeist",
+   "Skitty"
   ]
  },
  {
@@ -2952,7 +2999,9 @@
    "Buizel",
    "Popplio",
    "Brionne",
-   "Primarina"
+   "Primarina",
+   "Snubbull",
+   "Fennekin"
   ]
  },
  {
@@ -3052,7 +3101,10 @@
    "Pumpkaboo",
    "Gourgeist",
    "Applin",
-   "Appletun"
+   "Appletun",
+   "Butterfree",
+   "Petilil",
+   "Lilligant"
   ]
  },
  {
@@ -3102,7 +3154,8 @@
    "Flareon",
    "Jellicent Male Form",
    "Jellicent Female Form",
-   "Veluza"
+   "Veluza",
+   "Doduo"
   ]
  },
  {
@@ -3316,7 +3369,10 @@
    "Chewtle",
    "Drednaw",
    "Pincurchin",
-   "Phione"
+   "Phione",
+   "Doduo",
+   "Dodrio",
+   "Petilil"
   ]
  },
  {
@@ -3508,7 +3564,10 @@
    "Finneon",
    "Lumineon",
    "Popplio",
-   "Mareanie"
+   "Mareanie",
+   "Milcery",
+   "Alcremie",
+   "Cresselia"
   ]
  },
  {
@@ -3607,7 +3666,9 @@
    "Wiglett",
    "Wugtrio",
    "Tatsugiri Curly Form",
-   "Hydrapple"
+   "Hydrapple",
+   "Fennekin",
+   "Braixen"
   ]
  },
  {
@@ -3754,7 +3815,12 @@
    "Floatzel",
    "Stunfisk",
    "Veluza",
-   "Phione"
+   "Phione",
+   "Doduo",
+   "Dodrio",
+   "Skitty",
+   "Delcatty",
+   "Milcery"
   ]
  },
  {
@@ -3800,7 +3866,8 @@
    "Starmie",
    "Buizel",
    "Floatzel",
-   "Inkay"
+   "Inkay",
+   "Skitty"
   ]
  },
  {
@@ -4036,7 +4103,9 @@
    "Corsola",
    "Mudkip",
    "Drednaw",
-   "Wugtrio"
+   "Wugtrio",
+   "Turtwig",
+   "Grotle"
   ]
  },
  {
@@ -4227,7 +4296,9 @@
    "Starmie",
    "Inkay",
    "Malamar",
-   "Bruxish"
+   "Bruxish",
+   "Braixen",
+   "Cresselia"
   ]
  },
  {
@@ -4299,7 +4370,9 @@
    "Lugia",
    "Ho-Oh",
    "Sharpedo",
-   "Dhelmise"
+   "Dhelmise",
+   "Alcremie",
+   "Cresselia"
   ]
  },
  {
@@ -4486,7 +4559,10 @@
    "Stunfisk",
    "Bruxish",
    "Pincurchin",
-   "Appletun"
+   "Appletun",
+   "Caterpie",
+   "Metapod",
+   "Delcatty"
   ]
  },
  {
@@ -4547,7 +4623,9 @@
    "Chinchou",
    "Lanturn",
    "Whiscash",
-   "Dhelmise"
+   "Dhelmise",
+   "Metapod",
+   "Skitty"
   ]
  },
  {
@@ -4666,7 +4744,14 @@
    "Flapple",
    "Appletun",
    "Dipplin",
-   "Hydrapple"
+   "Hydrapple",
+   "Caterpie",
+   "Metapod",
+   "Butterfree",
+   "Turtwig",
+   "Grotle",
+   "Fennekin",
+   "Braixen"
   ]
  }
 ]

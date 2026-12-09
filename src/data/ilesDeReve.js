@@ -96,6 +96,19 @@ export const PELUCHES = [
     ],
   },
   {
+    cle: 'papilusion',
+    objet: 'Butterfree doll',
+    // Nom de notre fait : aucune source française ne nomme encore cette île (déc. 2026).
+    ile: 'Île Rêve de Papilusion',
+    dlc: true,
+    legendaire: 'Cresselia',
+    ressources: [
+      { en: 'Lovely flowers', fr: 'Fleurs adorables', sprite: { objet: 'lovelyflowers' } },
+      { en: 'Ribbon', fr: 'Ruban', sprite: { ile: 'ribbon' } },
+      { en: 'Large lost stylish relic', fr: 'Objet perdu de grande taille stylé', sprite: { objet: 'largeloststylishrelic' } },
+    ],
+  },
+  {
     cle: 'metamorph',
     objet: 'Ditto doll',
     ile: 'Une Île Rêve au hasard',

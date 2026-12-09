@@ -633,6 +633,14 @@ h1, h2, h3 { text-wrap: balance; }
 .hab-Warm { color: var(--h-warm); }
 .hab-Cool { color: var(--h-cool); }
 
+/* Taille d'un Pokémon : le grand se voit, le normal s'efface. */
+.marque-taille { display: inline-flex; align-items: center; gap: 3px; }
+.taille-grand { color: var(--accent-ink); font-weight: 600; }
+.taille-normal { color: var(--ink-2); }
+.taille-inconnue { color: var(--ink-2); font-style: italic; }
+.besoins-grands { font-size: 13px; margin: 6px 0 0; max-width: 72ch; white-space: normal; }
+.besoins-grands a { text-decoration: underline; }
+
 /* Goût préféré, sous un Pokémon : même gabarit que la marque d'habitat. */
 .marque-gout { display: inline-flex; align-items: center; gap: 3px; }
 .marque-gout svg { font-size: 10px; }

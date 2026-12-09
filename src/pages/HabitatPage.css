@@ -352,7 +352,8 @@
 /* L'habitat idéal et le goût préféré, juste sous le numéro : même gabarit mono que la
    ligne qu'ils suivent, chacun dans sa couleur. */
 .colocataire-habitat,
-.colocataire-gout {
+.colocataire-gout,
+.colocataire-taille {
   font-family: var(--mono);
   font-size: 10px;
   letter-spacing: .04em;

@@ -16,6 +16,7 @@ import {
   specialitesUtilisees,
   typesUtilises,
 } from '../data'
+import { TAILLES, tailleDe } from '../data/tailles'
 import { VILLES, cleVilleValide } from '../data/villes'
 import {
   attribuerVille,
@@ -66,6 +67,7 @@ export default function PokedexPage() {
   // `?specialite=` : la page Recettes y envoie qui chercher comme commis de cuisine.
   const [specialite, setSpecialite] = useState(() => params.get('specialite') || null)
   const [dex, setDex] = useState(null)
+  const [taille, setTaille] = useState(null)
   // `?ville=` : même entrée que la spécialité, pour qu'un lien puisse cibler une ville.
   const [ville, setVille] = useState(() => {
     const cle = params.get('ville')
@@ -95,6 +97,7 @@ export default function PokedexPage() {
     if (habitat) noms = noms.filter((n) => pokemonParNom.get(n)?.habitat === habitat)
     if (type) noms = noms.filter((n) => pokemonParNom.get(n)?.types?.includes(type))
     if (specialite) noms = noms.filter((n) => pokemonParNom.get(n)?.specialites?.includes(specialite))
+    if (taille) noms = noms.filter((n) => tailleDe(n) === taille)
     if (terme) noms = noms.filter((n) => correspond(terme, n, frPokemon(n)))
 
     if (tri === 'nom') noms.sort((a, b) => frPokemon(a).localeCompare(frPokemon(b), 'fr'))
@@ -107,7 +110,7 @@ export default function PokedexPage() {
     else noms.sort(comparerParNumero)
 
     return noms
-  }, [terme, tri, habitat, type, specialite, dex, ville, parVille])
+  }, [terme, tri, habitat, type, specialite, taille, dex, ville, parVille])
 
   /** Ce que la sélection peut prendre : l'Île-Nuage n'est pas une ville. */
   const selectionnables = useMemo(() => liste.filter((n) => !ileNuageUniquement(n)), [liste])
@@ -145,6 +148,13 @@ export default function PokedexPage() {
   const repartitionDex = useMemo(() => {
     const compte = {}
     for (const p of pokemon) compte[p.dex || 'principal'] = (compte[p.dex || 'principal'] || 0) + 1
+    return compte
+  }, [])
+
+  /** Combien de Pokémon de chaque taille — affiché dans le sélecteur. */
+  const repartitionTaille = useMemo(() => {
+    const compte = {}
+    for (const p of pokemon) compte[tailleDe(p.en)] = (compte[tailleDe(p.en)] || 0) + 1
     return compte
   }, [])
 
@@ -233,6 +243,20 @@ export default function PokedexPage() {
                   {s}
                 </span>
               ),
+            }))}
+          />
+          <Select
+            allowClear
+            size="large"
+            value={taille}
+            onChange={setTaille}
+            placeholder="Taille"
+            aria-label="Filtrer par taille : grand (2×2 cases) ou normal"
+            style={{ minWidth: 120 }}
+            popupMatchSelectWidth={false}
+            options={TAILLES.map((t) => ({
+              value: t.cle,
+              label: `${t.libelle} (${repartitionTaille[t.cle] || 0})`,
             }))}
           />
           <Segmented options={TRIS} value={tri} onChange={setTri} size="large" />

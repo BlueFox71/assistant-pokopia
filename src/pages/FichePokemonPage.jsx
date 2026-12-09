@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Image, Modal, Select } from 'antd'
 import { ZoomInOutlined } from '@ant-design/icons'
 import BoutonPlans from '../components/BoutonPlans'
+import { BesoinsGrands, MarqueTaille } from '../components/Taille'
 import { ICONE_HABITAT, ICONE_VILLE, IconeNuage, IconeSpecialite } from '../components/Icones'
 import { VignetteObjet, VignettePokemon } from '../components/Vignette'
 import { urlSpriteObjet, urlSpritePokemon } from '../data/images'
@@ -33,6 +34,7 @@ import {
   numeroHabitat,
   vignetteHabitat,
 } from '../data/habitatsJeu'
+import { estGrand } from '../data/tailles'
 import { FR_SOURCE_VILLE, VILLES, habitatsDeVille } from '../data/villes'
 import { habitatDuPokemon, useHabitats } from '../utils/habitatsStorage'
 import {
@@ -225,6 +227,8 @@ export default function FichePokemonPage() {
               </>
             )}
             {' · '}
+            <MarqueTaille nom={nom} />
+            {' · '}
             {/* Bouldeneu n'habite aucune ville : à sa place, l'Île-Nuage. */}
             {nuage ? (
               <span className="marque-ville ile-nuage" title="Ne vit que sur une Île-Nuage">
@@ -283,6 +287,7 @@ export default function FichePokemonPage() {
               )}
             </p>
           )}
+          {estGrand(nom) && <BesoinsGrands noms={[nom]} nommer={false} />}
         </div>
         <div className="fiche-actions">
           {!nuage && (

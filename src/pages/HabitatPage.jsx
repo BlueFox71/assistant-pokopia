@@ -15,6 +15,7 @@ import {
   IconeSpecialite,
 } from '../components/Icones'
 import ProgressionVilles from '../components/ProgressionVilles'
+import { BesoinsGrands, MarqueTaille } from '../components/Taille'
 import { VignetteObjet, VignettePokemon } from '../components/Vignette'
 import { urlSpriteAliment, urlSpritePokemon } from '../data/images'
 import {
@@ -47,6 +48,7 @@ import {
   spritePokemon,
 } from '../data'
 import { FR_TYPE_OBJET, TYPES_OBJET, TYPES_PAR_DEFAUT, estMural } from '../data/categories'
+import { estGrand } from '../data/tailles'
 import { typeDe } from '../data/types'
 import { VILLES, cleVilleValide } from '../data/villes'
 import {
@@ -1228,6 +1230,7 @@ function VueHabitat({
 
   const taux = compatibilite(groupe)
   const zones = [...new Set(groupe.map(habitatDe).filter(Boolean))]
+  const grands = groupe.filter(estGrand)
   const portee = commun
     ? `communs aux ${groupe.length} colocataires`
     : retenues.length
@@ -1273,6 +1276,8 @@ function VueHabitat({
                           du confort, à côté des objets qu'on pose. Les aliments eux-mêmes
                           sont dans l'infobulle de la fiche. */}
                       {goutDe(nom) && <MarqueGout nom={nom} />}
+                      {/* Un grand Pokémon change la maison : porte, passages, lit. */}
+                      <MarqueTaille nom={nom} className="colocataire-taille" />
                       {specialitesDe(nom).length > 0 && (
                         <span className="colocataire-specialite">
                           {specialitesDe(nom).map((s) => (
@@ -1348,7 +1353,7 @@ function VueHabitat({
         {/* Le bilan du groupe tient dans sa carte : compatibilité et ambiance décrivent les
             colocataires, pas la grille, et deux bandeaux séparés repoussaient d'autant la
             réponse qu'on vient chercher. */}
-        {(taux !== null || zones.length > 0) && (
+        {(taux !== null || zones.length > 0 || grands.length > 0) && (
           <div className="entete-bilan">
             {taux !== null && (
               <p className={'bilan-compat ' + (taux >= 40 ? 'fort' : taux >= 15 ? 'moyen' : 'faible')}>
@@ -1361,6 +1366,7 @@ function VueHabitat({
               </p>
             )}
             {zones.length > 0 && <BandeauAmbiance groupe={groupe} />}
+            <BesoinsGrands noms={grands} />
           </div>
         )}
       </div>

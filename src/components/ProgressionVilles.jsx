@@ -54,6 +54,7 @@ export default function ProgressionVilles({ habitats, resume = true }) {
         {resume && (
           <p className="progression-total">
             <b>{totalLoges}</b> Pokémon logés sur {total}
+            <span className="progression-part">{total ? Math.round((totalLoges / total) * 100) : 0} %</span>
           </p>
         )}
       </header>
@@ -85,6 +86,7 @@ export default function ProgressionVilles({ habitats, resume = true }) {
               </span>
               <span className="progression-compte">
                 {v.loges}/{v.total} logés
+                <span className="progression-part">{part} %</span>
               </span>
               <span className="progression-piste" aria-hidden="true">
                 <span className="progression-jauge" style={{ width: `${part}%` }} />

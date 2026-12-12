@@ -1,0 +1,55 @@
+{
+  "_lisezMoi": "Les descriptions des événements, rédigées à partir des annonces et des guides francophones (sources par événement). Écrites à la main : l'importeur Serebii ne touche pas à ce fichier. Les titres français, eux, sont dans scripts/importer-serebii-evenements.mjs (NOM_FR).",
+  "evenements": {
+    "moresporesforhoppip": {
+      "description": "Granivol s'installe devant chaque Centre Pokémon. Ramassez des aigrettes sur les Îles Rêve et échangez-les auprès de lui contre du mobilier de pique-nique fleuri : table et service fleur, coussins, couverture, gourde Granivol, boîtes-repas… Floravol et Cotovol, ses évolutions, arrivent avec lui.",
+      "conditions": [],
+      "sources": ["https://www.pokebip.com/page/jeux-video/pokemon-pokopia/evenements"]
+    },
+    "copycatchallenge": {
+      "description": "L'événement du poisson d'avril, le temps d'une seule journée. Des Pokémon de votre ville se font passer pour d'autres : démasquez trois imitations, puis récupérez au PC du Centre Pokémon votre récompense, une décoration gonflable de Simularbre — le Pokémon imitateur par excellence.",
+      "conditions": ["Centre Pokémon reconstruit"],
+      "sources": ["https://www.pokebip.com/page/jeux-video/pokemon-pokopia/evenements", "https://pokedexia.com/fr/actualites/simularbre-gonflable-pokopia-evenement-1er-avril"]
+    },
+    "bulbasaur'sjumpropecontest": {
+      "description": "Bulbizarre vous attend devant le Centre Pokémon, corde en main. Enchaînez les sauts sans faute : chaque palier rapporte des récompenses (Baies, Morceaux d'Étoile, Poké Métal) et, à partir de 50 sauts d'affilée, le trophée de corde à sauter, exclusif à l'événement. Les essais sont illimités. Organisé en avril, il est revenu en septembre.",
+      "conditions": ["Requête importante « Un bâillement pour de la pluie » terminée, à Terrassec"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-pokemon-pokopia-evenement-de-saut-a-la-corde-2715.html", "https://www.pokekalos.fr/news/actualites-l-evenement-de-saut-a-la-corde-de-retour-sur-pokemon-pokopia-2840.html"]
+    },
+    "sableye'sgemhunt": {
+      "description": "Ténéfix part à la chasse au trésor. Récoltez des fragments de cristal rouge, notamment sur les Îles Rêve, et échangez-les contre du matériel de camping : tente, sac de couchage, lampe à huile, marmite… Il en faut 64 pour tout obtenir. La carte et sa boussole, le trésor et le sac d'exploration servent à bâtir l'habitat de Ténéfix, qui peut ensuite s'installer en ville.",
+      "conditions": ["Centre Pokémon de Terrassec reconstruit", "Indisponible sur les Îles-Nuages"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-pokemon-pokopia-troisieme-evenement-annonce-avec-tenefix-2703.html", "https://www.breakflip.com/guides/194307.html"]
+    },
+    "wishuponajirachi": {
+      "description": "Fabriquez à l'atelier un papier à vœu avec deux lianes, offrez-le à un Pokémon en peine et rendez-lui service : le papier devient brillant. Ces papiers à vœu brillants s'échangent contre du mobilier étoilé — lit ciel étoilé, table nuage, lampe Jirachi… À la fin de l'événement, Jirachi rejoint le Pokédex et reste en ville.",
+      "conditions": ["Centre Pokémon reconstruit", "Indisponible sur les Îles-Nuages"],
+      "sources": ["https://pokedexia.com/fr/actualites/voeux-de-jirachi-pokemon-pokopia", "https://www.playnews.gg/guides/les-voeux-de-jirachi-pokemon-pokopia-guide-de-l-evenement"]
+    },
+    "zorua'shide-and-sneakcontest": {
+      "description": "Zorua vous défie à cache-cache devant le Centre Pokémon. Liez-vous d'amitié avec lui pour apprendre la capacité Camouflage, indispensable, puis battez votre record pour gagner des récompenses. Seul le trophée de cache-cache est exclusif à l'événement ; il se joue aussi à plusieurs.",
+      "conditions": ["Centre Pokémon reconstruit", "Version 1.1.1 du jeu"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-pokemon-pokopia-5eme-evenement-annonce-avec-zorua-2774.html", "https://gamewave.fr/pokemon-pokopia/pokemon-pokopia-vous-propose-de-jouer-a-cache-cache-avec-zorua/"]
+    },
+    "fetchingscalesforfeebas": {
+      "description": "Ramassez des Bel'Écailles sur les plages des Îles Rêve et apportez-les à Barpau, devant le Centre Pokémon. Il les échange contre du mobilier de plage : glacière, lit de sable, bouées, kit de volley-ball, lanterne flottante… De quoi bâtir des habitats de plage — et Milobellus, son évolution, vient en visite.",
+      "conditions": ["Centre Pokémon reconstruit", "Indisponible sur les Îles-Nuages et à Fonds-Bulleux"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-pokemon-pokopia-evenement-des-ecailles-pour-barpau-2783.html"]
+    },
+    "pumpkaboo'ssweetsurprises": {
+      "description": "Pitrouille réclame des Sucettes Citrouille : surprenez des Pokémon avec la capacité Copie de Zorua pour en obtenir. Il les échange contre des décorations d'Halloween — lanternes citrouilles, casier Tutankafer, lampadaire Desseliande, diffuseur de fumée spectrale… Neuf échanges valent en prime le cadre photo « Des bonbons ou un sort ». Banshitrouye vient en visite, et les deux Pokémon restent disponibles après l'événement.",
+      "conditions": ["Centre Pokémon reconstruit", "Indisponible sur les Îles-Nuages"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-pokemon-pokopia-evenement-les-surprises-sucrees-de-pitrouille-2855.html"]
+    },
+    "applestoapplin": {
+      "description": "Détruisez les arbres à Pommes Nectar des Îles Rêve pour en récolter les fruits, puis portez-les à Verpom, devant le Centre Pokémon. Il les échange contre des objets de cuisine : extracteur de jus, saladier Pomdramour, balance, tartes aux pommes, panier de cueillette… Pomdrapi, Dratatin, Pomdramour et Pomdorochi arrivent à mesure que vous leur construisez un habitat.",
+      "conditions": ["Centre Pokémon reconstruit", "Version 2.0.1 du jeu", "Indisponible sur les Îles-Nuages"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-evenement-des-pommes-pour-verpom-sur-pokemon-pokopia-2892.html", "https://www.gameblog.fr/jeu-video/ed/astuces/pokemon-pokopia-evenement-verpom-habitat-soluce-726759"]
+    },
+    "delibird'sgiftswap": {
+      "description": "Liez-vous d'amitié avec Cadoizo près du Centre Pokémon, puis montrez la poupée Baudrive pour rejoindre une Île Rêve et y ramasser des boîtes cadeaux. Jusqu'au 26 décembre, les boîtes blanches s'échangent contre du mobilier de Noël : traîneau, jukebox, horloge Cadoizo, marmite de fête hivernale… Ensuite et jusqu'au 10 janvier, place aux boîtes rouges : matériel de fête (platine de DJ, lance-confettis…), et de quoi garnir la marmite pour un gâteau et un feu d'artifice du Nouvel An. Cadoizo reste en ville après l'événement.",
+      "conditions": ["Centre Pokémon reconstruit et requêtes importantes terminées", "Version 3.0.0 du jeu", "Indisponible sur les Îles-Nuages et à Fonds-Bulleux"],
+      "sources": ["https://www.pokekalos.fr/news/actualites-evenement-des-cadeaux-de-cadoizo-sur-pokemon-pokopia-2935.html"]
+    }
+  }
+}

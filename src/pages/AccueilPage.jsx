@@ -7,6 +7,7 @@ import {
   IconeAmpoule,
   IconeBriques,
   IconeCaisse,
+  IconeEtoile,
   IconeFeuille,
   IconeListe,
   IconeMaison,
@@ -14,7 +15,6 @@ import {
   IconeParchemin,
   IconePokeball,
   IconeTasse,
-  IconeTerrasse,
 } from '../components/Icones'
 import ProgressionVilles from '../components/ProgressionVilles'
 import { urlSpriteObjet, urlSpritePokemon } from '../data/images'
@@ -45,13 +45,13 @@ const meubleDe = (nom) => FR_TYPE_OBJET[typeDe(nom)]
  */
 const entrees = (habitats) => [
   { to: habitats.length ? '/habitat' : '/habitat?nouveau=1', Icone: IconeMaison, teinte: 'var(--second)', titre: 'Habitat' },
-  { to: '/villes', Icone: IconeTerrasse, teinte: 'var(--second)', titre: 'Villes' },
   { to: '/objets', Icone: IconeCaisse, teinte: 'var(--c-table)', titre: 'Objets' },
   { to: '/methodes', Icone: IconeParchemin, teinte: 'var(--c-table)', titre: 'Méthodes' },
   { to: '/recettes', Icone: IconeTasse, teinte: 'var(--c-table)', titre: 'Recettes' },
   { to: '/preferences', Icone: IconeListe, teinte: 'var(--c-table)', titre: 'Préférences' },
   { to: '/iles-de-reve', Icone: IconeNuage, teinte: 'var(--c-table)', titre: 'Îles' },
   { to: '/pokedex', Icone: IconePokeball, teinte: 'var(--second)', titre: 'Pokédex' },
+  { to: '/evenements', Icone: IconeEtoile, teinte: 'var(--second)', titre: 'Événements' },
   { to: '/construction', Icone: IconeBriques, teinte: 'var(--accent-ink)', titre: 'Construction' },
   { to: '/inspirations', Icone: IconeAmpoule, teinte: 'var(--accent-ink)', titre: 'Inspirations' },
 ]

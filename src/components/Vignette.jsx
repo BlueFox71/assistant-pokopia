@@ -2,9 +2,13 @@ import { memo } from 'react'
 import { Tooltip } from 'antd'
 import { ICONE_HABITAT, ICONE_VILLE, IconeNuage, IconePinceau } from './Icones'
 import { PanierVignette } from './BoutonsCourses'
+import { MarqueSousLEau } from './SousLEau'
+import { PastilleType } from './PastilleType'
+import { vaSousLEau } from '../data/sousLEau'
 import { FR_TYPE_OBJET } from '../data/categories'
 import { typeDe } from '../data/types'
 import { urlSpriteMethode, urlSpriteObjet, urlSpritePokemon } from '../data/images'
+import { cleVilleDe, nomVille as libelleVille, useAttributions, useNomsVilles } from '../utils/villesStorage'
 import {
   frObjet,
   frPokemon,
@@ -15,6 +19,7 @@ import {
   specialitesDe,
   spriteObjet,
   spritePokemon,
+  typesDe,
 } from '../data'
 
 /**
@@ -189,6 +194,84 @@ export const VignetteFabrique = memo(function VignetteFabrique({ methode, libell
 })
 
 /**
+ * L'infobulle d'une vignette Pokémon : ses types, son habitat, sa ville. Un composant à
+ * part pour que les abonnements aux villes ne coûtent qu'à la bulle ouverte — antd ne rend
+ * le contenu qu'au premier survol — et non aux centaines de vignettes d'une grille.
+ */
+function BullePokemon({ nom, note }) {
+  const attributions = useAttributions()
+  const nomsVilles = useNomsVilles()
+  const fr = frPokemon(nom)
+  const types = typesDe(nom)
+  const habitat = habitatDe(nom)
+  const brutHabitat = pokemonParNom.get(nom)?.habitat
+  const IconeHab = ICONE_HABITAT[brutHabitat]
+  const nuage = ileNuageUniquement(nom)
+  const ville = nuage ? null : cleVilleDe(attributions, nom)
+  const IconeVil = ville ? ICONE_VILLE[ville] : null
+  const specialites = specialitesDe(nom)
+  return (
+    <div className="bulle-pokemon">
+      <span className="bulle-tete">
+        <strong>{fr}</strong>
+        <span className="bulle-en">
+          {fr !== nom ? `${nom} · ` : ''}
+          {numeroAffiche(nom)}
+        </span>
+      </span>
+      <dl>
+        {types.length > 0 && (
+          <>
+            <dt>Type{types.length > 1 ? 's' : ''}</dt>
+            <dd>
+              {types.map((t) => (
+                <PastilleType key={t} type={t} />
+              ))}
+            </dd>
+          </>
+        )}
+        {habitat && (
+          <>
+            <dt>Environnement</dt>
+            <dd className={'marque-habitat hab-' + brutHabitat}>
+              {IconeHab && <IconeHab />}
+              {habitat}
+            </dd>
+          </>
+        )}
+        <dt>Ville</dt>
+        {nuage ? (
+          <dd className="marque-ville ile-nuage">
+            <IconeNuage />
+            Île-Nuage uniquement
+          </dd>
+        ) : (
+          <dd className={'marque-ville ville-' + ville}>
+            {IconeVil && <IconeVil />}
+            {libelleVille(nomsVilles, ville)}
+          </dd>
+        )}
+        {vaSousLEau(nom) && (
+          <>
+            <dt>Sous l’eau</dt>
+            <dd>
+              <MarqueSousLEau nom={nom} />
+            </dd>
+          </>
+        )}
+        {specialites.length > 0 && (
+          <>
+            <dt>Spécialité{specialites.length > 1 ? 's' : ''}</dt>
+            <dd>{specialites.join(', ')}</dd>
+          </>
+        )}
+      </dl>
+      {note && <span className="bulle-note">{note}</span>}
+    </div>
+  )
+}
+
+/**
  * @param nom            nom anglais du Pokémon
  * @param trouve         surligné : correspond à la recherche
  * @param selectionne    déjà présent dans le groupe de colocataires
@@ -198,6 +281,9 @@ export const VignetteFabrique = memo(function VignetteFabrique({ methode, libell
  * @param ville          clé de ville, affichée sous le numéro (vue Villes, sélecteur)
  * @param nomVille       son libellé — passé plutôt que résolu ici, à cause du renommage
  * @param suggere        mis en avant : la suggestion de colocataire du moment
+ * @param iconeVille     clé de ville, montrée par sa seule icône dans le coin (Pokédex) :
+ *                       une ligne de plus sous chaque vignette alourdirait la grille, et
+ *                       le nom est dans l'infobulle
  */
 export const VignettePokemon = memo(function VignettePokemon({
   nom,
@@ -209,66 +295,63 @@ export const VignettePokemon = memo(function VignettePokemon({
   ville = '',
   nomVille = '',
   suggere = false,
+  iconeVille = '',
   onClick,
 }) {
-  const habitat = habitatDe(nom)
-  const brutHabitat = pokemonParNom.get(nom)?.habitat
-  const IconeHab = ICONE_HABITAT[brutHabitat]
   const IconeVil = ville ? ICONE_VILLE[ville] : null
+  const IconeCoin = iconeVille ? ICONE_VILLE[iconeVille] : null
   const numero = numeroAffiche(nom)
 
+  // L'infobulle remplace le `title` natif : types, habitat et ville s'y lisent d'un coup
+  // d'œil, là où la ligne du navigateur les aurait mis bout à bout.
   return (
-    <button
-      type="button"
-      className={
-        'chip mon' +
-        (trouve ? ' hit' : '') +
-        (selectionne ? ' sel' : '') +
-        (desactive ? ' off' : '') +
-        (suggere ? ' sug' : '')
-      }
-      title={
-        `${frPokemon(nom)} (${nom})` +
-        (nomVille ? ` — ${nomVille}` : '') +
-        (specialitesDe(nom).length ? ` — ${specialitesDe(nom).join(', ')}` : '') +
-        (note ? ` — ${note}` : '')
-      }
-      disabled={desactive}
-      onClick={onClick}
+    <Tooltip
+      title={<BullePokemon nom={nom} note={note} />}
+      mouseEnterDelay={0.25}
+      placement="top"
+      classNames={{ root: 'bulle-objet' }}
     >
-      <Image src={urlSpritePokemon(spritePokemon(nom))} />
-      <span className="chip-name">{frPokemon(nom)}</span>
-      <span className="chip-sub">
-        {numero}
-        {habitat && (
-          <>
-            {' '}
-            <span className={'marque-habitat hab-' + brutHabitat}>
-              {IconeHab && <IconeHab />}
-              {habitat}
-            </span>
-          </>
+      <button
+        type="button"
+        className={
+          'chip mon' +
+          (trouve ? ' hit' : '') +
+          (selectionne ? ' sel' : '') +
+          (desactive ? ' off' : '') +
+          (suggere ? ' sug' : '')
+        }
+        disabled={desactive}
+        onClick={onClick}
+      >
+        {IconeCoin && (
+          <span className={'chip-ville-coin ville-' + iconeVille} aria-hidden="true">
+            <IconeCoin />
+          </span>
         )}
-      </span>
-      {ileNuageUniquement(nom) && (
-        <span className="chip-sub chip-ville ile-nuage" title="Ne vit que sur une Île-Nuage">
-          <IconeNuage />
-          Île-Nuage uniquement
-        </span>
-      )}
-      {ville && (
-        <span className={'chip-sub chip-ville ville-' + ville}>
-          {IconeVil && <IconeVil />}
-          {nomVille}
-        </span>
-      )}
-      {/* Trois paliers plutôt qu'un dégradé : on choisit un colocataire, pas une nuance. */}
-      {score !== null && (
-        <span className={'chip-badge compat ' + (score >= 40 ? 'fort' : score >= 15 ? 'moyen' : 'faible')}>
-          {score} % compat.
-        </span>
-      )}
-      {note && <span className="chip-badge loge">{note}</span>}
-    </button>
+        <Image src={urlSpritePokemon(spritePokemon(nom))} />
+        <span className="chip-name">{frPokemon(nom)}</span>
+        {/* L'environnement est dans l'infobulle : sous chaque vignette, il chargeait la grille. */}
+        <span className="chip-sub">{numero}</span>
+        {ileNuageUniquement(nom) && (
+          <span className="chip-sub chip-ville ile-nuage">
+            <IconeNuage />
+            Île-Nuage uniquement
+          </span>
+        )}
+        {ville && (
+          <span className={'chip-sub chip-ville ville-' + ville}>
+            {IconeVil && <IconeVil />}
+            {nomVille}
+          </span>
+        )}
+        {/* Trois paliers plutôt qu'un dégradé : on choisit un colocataire, pas une nuance. */}
+        {score !== null && (
+          <span className={'chip-badge compat ' + (score >= 40 ? 'fort' : score >= 15 ? 'moyen' : 'faible')}>
+            {score} % compat.
+          </span>
+        )}
+        {note && <span className="chip-badge loge">{note}</span>}
+      </button>
+    </Tooltip>
   )
 })

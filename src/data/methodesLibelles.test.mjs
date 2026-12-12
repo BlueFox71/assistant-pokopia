@@ -29,6 +29,8 @@ test('autre : objet trouvé dans une zone, traductions connues, sinon le texte',
   assert.equal(lib({ type: 'autre', zone: 'collinangle', texte: 'Rocky Ridges (Item)' }), 'Trouvée à Collinangle')
   assert.equal(lib({ type: 'autre', texte: 'After first getting paint' }), 'Après la première peinture')
   assert.equal(lib({ type: 'autre', texte: 'Talk to Slowpoke' }), 'Talk to Slowpoke')
+  assert.equal(lib({ type: 'autre', texte: 'Sweet Dream Island' }), 'Île Rêve de friandises')
+  assert.equal(lib({ type: 'autre', texte: 'Obtain 15 Pokémon in Pokédex (Dazzling)' }), 'Pokédex Déclic : 15 enregistrés')
 })
 
 test('clé de filtre : la boutique se range par zone', () => {

@@ -82,6 +82,16 @@ for (const m of kalos.matchAll(/data-name-en="([^"]*)"[\s\S]{0,700}?habitat-area
 }
 if (!frParCle.size) throw new Error('Pokékalos : aucune entrée lue, le listing a changé de forme')
 
+/**
+ * Les noms français du dernier import, en dernier recours : Pokékalos retire parfois des
+ * entrées de son listing (les papiers peints, en décembre 2026), et un nom déjà relevé ne
+ * doit pas redevenir anglais pour autant.
+ */
+const frPrecedent = new Map()
+if (fs.existsSync(FICHIER))
+  for (const m of JSON.parse(fs.readFileSync(FICHIER, 'utf8')).methodes)
+    if (m.fr && m.fr !== m.en) frPrecedent.set(cleNom(m.en), m.fr)
+
 /** Pokékalos donne le même nom au sol et au mur : le suffixe les distingue, comme au catalogue. */
 const suffixeMur = (en, fr) => (/\(wallpaper\)$/i.test(en) && !/papier peint/i.test(fr) ? `${fr} (papier peint)` : fr)
 
@@ -119,7 +129,16 @@ for (const section of sections) {
       continue
     }
     const objet = objetParCle.get(cleNom(en)) || null
-    const fr = objet?.fr || (frParCle.has(cleNom(en)) ? suffixeMur(en, frParCle.get(cleNom(en))) : null)
+    const fr =
+      objet?.fr ||
+      (frParCle.has(cleNom(en)) ? suffixeMur(en, frParCle.get(cleNom(en))) : null) ||
+      // Un papier peint que Pokékalos ne liste pas encore : le nom de son motif au sol.
+      (/\(wallpaper\)$/i.test(en) && frParCle.has(cleNom(en.replace(/\s*\(wallpaper\)$/i, '')))
+        ? suffixeMur(en, frParCle.get(cleNom(en.replace(/\s*\(wallpaper\)$/i, ''))))
+        : null) ||
+      // En dernier recours, le nom du dernier import.
+      frPrecedent.get(cleNom(en)) ||
+      null
     parNom.set(cleNom(en), {
       en,
       fr: fr || en,

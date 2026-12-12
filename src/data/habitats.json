@@ -8374,7 +8374,7 @@
    "dex": "declic",
    "slug": "fluffyplaytime",
    "en": "Fluffy playtime",
-   "fr": "Espace de jeux tout doux",
+   "fr": "Espace de jeu tout doux",
    "image": "d12",
    "requis": [
     {
@@ -8407,7 +8407,7 @@
    "dex": "declic",
    "slug": "balloonartdisplay",
    "en": "Balloon art display",
-   "fr": "Exposition de sculptures sur ballon",
+   "fr": "Exposition de sculpture sur ballon",
    "image": "d13",
    "requis": [
     {
@@ -8461,7 +8461,7 @@
    "dex": "declic",
    "slug": "mysteriousmagicshow",
    "en": "Mysterious magic show",
-   "fr": "Spectacle de magie mystérieux",
+   "fr": "Spectacle de magie intrigant",
    "image": "d15",
    "requis": [
     {
@@ -8896,6 +8896,30 @@
     },
     {
      "nom": "Flapple",
+     "rarete": "commun"
+    }
+   ]
+  },
+  {
+   "numero": "013",
+   "dex": "evenement",
+   "slug": "presentdelivery",
+   "en": "Present delivery",
+   "fr": "Traîneau rempli de cadeaux",
+   "image": "e13",
+   "requis": [
+    {
+     "objet": "Sleigh",
+     "quantite": 1
+    },
+    {
+     "objet": "Ornamental stantler",
+     "quantite": 2
+    }
+   ],
+   "pokemon": [
+    {
+     "nom": "Delibird",
      "rarete": "commun"
     }
    ]

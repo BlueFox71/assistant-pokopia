@@ -16,7 +16,11 @@
   letter-spacing: -.015em;
   margin: 6px 0 0;
 }
-.chapeau { margin: 10px 0 0; max-width: 62ch; color: var(--ink-2); font-size: 14.5px; }
+.chapeau { margin: 10px 0 0; color: var(--ink-2); font-size: 14.5px; }
+/* Le texte prend la largeur que lui laissent les totaux, qui restent à droite : pleine
+   largeur, il les renvoyait seuls sur une ligne en dessous. */
+.intro-inner > :first-child { flex: 1 1 480px; min-width: 0; }
+.totaux { flex: 0 0 auto; }
 
 .totaux { display: flex; gap: 22px; font-family: var(--mono); font-size: 12px; color: var(--ink-2); }
 .totaux b {
@@ -47,13 +51,27 @@
 .inverse-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .inverse-reste { margin: 14px 0 0; font-size: 13px; color: var(--ink-3); }
 
-/* ---- grille des 43 préférences ---- */
-.grille {
+/* ---- grille des 43 préférences ----
+   Pas « .grille » : la grille du plan de Construction porte ce nom, et sa feuille, une fois
+   chargée, reste dans la page — elle bridait la largeur de celle-ci et la centrait. */
+.grille-preferences {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
   gap: 14px;
   padding: 22px 0 60px;
   align-items: start;
+  /* Une carte dépliée passe sur sa propre rangée (ci-dessous) : les cartes suivantes
+     comblent le trou qu'elle laisse dans la sienne au lieu de le laisser vide. */
+  grid-auto-flow: row dense;
+}
+/* Dépliée, une préférence prend toute la largeur : dans sa colonne, ses dizaines d'objets
+   s'empilaient en une bande étroite, à côté d'un grand vide. Quand plusieurs sont ouvertes
+   (recherche, « Tout déplier »), elles vont deux par rangée — toute la largeur chacune, et
+   la page devenait une seule colonne. Sous trois colonnes, deux cartes ne tiennent plus
+   côte à côte : chacune garde toute la largeur. */
+.grille-preferences .carte.est-ouverte { grid-column: 1 / -1; }
+@media (min-width: 1100px) {
+  .grille-preferences.plusieurs-ouvertes .carte.est-ouverte { grid-column: span 2; }
 }
 
 .carte {
@@ -111,5 +129,5 @@
 
 @media (max-width: 620px) {
   .intro-inner { padding: 24px 20px 20px; }
-  .grille { grid-template-columns: 1fr; }
+  .grille-preferences { grid-template-columns: 1fr; }
 }

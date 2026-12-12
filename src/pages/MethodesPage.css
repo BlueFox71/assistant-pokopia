@@ -14,7 +14,7 @@
    et « Boutique – Flotîles-Millefeux niv. 4 » doit tenir sur deux lignes au plus. */
 .methodes-grille { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
 
-.methode-tuile { cursor: default; gap: 6px; padding: 0 0 7px; justify-content: flex-start; }
+.methode-tuile { cursor: default; gap: 7px; padding: 0 0 7px; justify-content: flex-start; }
 .methode-tuile:hover { border-color: var(--line-strong); }
 
 /* Le bouton prend le haut de la vignette : image et nom, la surface qu'on clique. */
@@ -27,24 +27,48 @@
 .methode-bouton:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
 .methode-tuile:has(.methode-bouton:hover) { border-color: var(--accent-ink); }
 .methode-bouton img, .methode-sans-image { width: 56px; height: 56px; object-fit: contain; margin-bottom: 3px; }
+/* Deux lignes au plus pour le nom : au-delà, toute la rangée s'étirait pour une vignette. */
+.methode-bouton .chip-name {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
 
 /* À trouver : la vignette reste nette ; connue, l'image s'efface derrière la coche. */
 .methode-tuile.sel img { opacity: .5; }
 
-.methode-sources { list-style: none; margin: 0; padding: 0 6px; display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; }
+/* Les sources, une par ligne, au pied de la vignette : d'une vignette à l'autre de la
+   rangée, la première tombe à la même hauteur, quel que soit le nom au-dessus. */
+.methode-sources {
+  list-style: none; margin: auto 0 0; padding: 0 6px; width: 100%;
+  display: flex; flex-direction: column; gap: 3px;
+}
 .source {
-  font-size: 10.5px;
-  line-height: 1.3;
-  padding: 1px 6px;
+  display: flex; align-items: center; gap: 5px;
+  min-width: 0;
+  font-size: 10.5px; line-height: 1.25; text-align: left;
+  padding: 3px 6px;
   border-radius: var(--radius);
-  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--teinte, var(--line-strong));
   color: var(--ink-2);
   background: var(--paper);
 }
-.source-boutique { border-color: var(--accent-ink); color: var(--accent-ink); }
-.source-expansion { border-style: dashed; }
+.source-icone { flex: 0 0 auto; font-size: 13px; color: var(--teinte, var(--ink-3)); }
+.source-texte { flex: 1 1 auto; min-width: 0; }
+.source-niveau {
+  flex: 0 0 auto; margin-left: auto;
+  font-family: var(--mono); font-size: 10px; color: var(--ink);
+}
+/* La boutique d'une ville : son liseré et son nom à la couleur de la ville. */
+.source-boutique[style] .source-texte { color: var(--ink); font-weight: 600; }
+/* Une condition, pas un lieu : en retrait, sans fond. */
+.source-expansion { background: none; border-left-style: dashed; color: var(--ink-3); }
 
-/* Poussé au pied de la vignette : d'une vignette à l'autre de la rangée, il tombe à la même
-   hauteur, quel que soit le nombre de sources au-dessus. */
-.methode-fiche { margin-top: auto; font-size: 11px; color: var(--ink-3); text-decoration: none; border-bottom: 1px dotted var(--line-strong); }
-.methode-fiche:hover { color: var(--accent-ink); border-bottom-color: var(--accent-ink); }
+/* La fiche de l'objet : une icône discrète dans le coin, la coche de « connue » tenant l'autre. */
+.methode-fiche {
+  position: absolute; top: 4px; left: 4px;
+  display: grid; place-items: center; width: 22px; height: 22px;
+  border-radius: var(--radius); font-size: 13px;
+  color: var(--ink-3); opacity: .55; text-decoration: none;
+  transition: opacity .15s, color .15s, background .15s;
+}
+.methode-tuile:hover .methode-fiche, .methode-fiche:focus-visible { opacity: 1; }
+.methode-fiche:hover { color: var(--accent-ink); background: var(--paper); }

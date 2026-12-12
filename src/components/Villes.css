@@ -1,0 +1,50 @@
+/* Les sections de ville du Pokédex groupé par ville (cf. Villes.jsx). */
+
+/* ---- une ville ---- */
+
+.ville-section {
+  margin: 0 0 30px;
+  padding: 14px 0 0;
+  border-top: 2px solid var(--teinte);
+}
+.ville-tete { margin: 0 0 12px; }
+
+.ville-nom {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(19px, 2.4vw, 23px);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.2;
+  color: var(--teinte);
+}
+.ville-nom svg { font-size: 20px; flex: 0 0 auto; }
+
+/* Ville-Nouvelle porte le nom que le joueur lui a donné en jeu : le champ ressemble au
+   titre qu'il remplace, sinon la ligne se lit comme un formulaire au milieu d'une page. */
+.champ-ville { max-width: 320px; }
+/* antd pose la classe sur l'`<input>` lui-même quand il n'a ni préfixe ni bouton d'effacement. */
+input.champ-ville,
+.champ-ville input {
+  font-family: var(--display);
+  font-size: clamp(19px, 2.4vw, 23px);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: var(--teinte);
+}
+
+.ville-resume { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-2); }
+.ville-compte {
+  margin: 4px 0 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.ville-vide { padding: 14px 0 4px; font-size: 13px; color: var(--ink-3); }
+
+.note-source b { color: var(--ink-2); font-weight: 600; }

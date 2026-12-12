@@ -17,6 +17,7 @@ import complementObjets from './objets-complement.json'
 import pokemonBruts from './pokemon.json'
 import alimentsBruts from './aliments.json'
 import evenementsBruts from './evenements.json'
+import evenementsTextes from './evenements-textes.json'
 
 /** Nombre maximum de colocataires d'un même habitat. */
 export const MAX_COLOCATAIRES = 4
@@ -105,7 +106,12 @@ export const objets = [
  * introduits (cf. scripts/importer-serebii-evenements.mjs). Seuls ceux du catalogue y
  * figurent : un événement peut donc n'en compter aucun, le temps qu'on les relève.
  */
-export const evenements = evenementsBruts.evenements
+// Chaque événement reçoit sa description et ses conditions (evenements-textes.json, écrit à
+// la main) : l'importeur Serebii réécrit evenements.json, pas ces textes.
+export const evenements = evenementsBruts.evenements.map((e) => ({
+  ...e,
+  ...evenementsTextes.evenements[e.slug],
+}))
 /** nom anglais d'objet -> l'événement qui l'a introduit. */
 export const evenementParObjet = new Map(
   evenements.flatMap((e) => e.objets.map((nom) => [nom, e])),
@@ -195,10 +201,11 @@ export const numeroAffiche = (nom) => {
 }
 
 /**
- * Types et spécialité viennent de Pokébip, dont le Pokédex s'arrête à 303 espèces : 78 de
- * nos entrées — les Pokémon aquatiques, pour l'essentiel — n'en ont pas encore. Les deux
- * accesseurs renvoient donc un tableau vide plutôt que d'échouer, et l'affichage se
- * contente de sauter la ligne.
+ * Types et spécialité viennent de Pokébip, dont le Pokédex s'arrête à 303 espèces ; les
+ * types du reste — Bassin, événements, formes — viennent des fiches Serebii
+ * (scripts/importer-serebii-types.mjs). Tout le monde a désormais un type, mais les deux
+ * accesseurs renvoient un tableau vide plutôt que d'échouer, au cas où une entrée nouvelle
+ * arriverait sans : l'affichage se contente alors de sauter la ligne.
  */
 export const typesDe = (nom) => infosPokemon(nom).types || VIDE
 /** La spécialité est le travail que le Pokémon accomplit sur l'île. Certains en ont deux. */

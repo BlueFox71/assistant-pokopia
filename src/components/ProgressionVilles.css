@@ -63,8 +63,19 @@
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+/* La part logée, à droite du compte : plus appuyée, c'est elle qu'on compare d'une ville à
+   l'autre ; largeur fixe, pour que les pourcentages s'alignent en colonne. */
+.progression-part {
+  display: inline-block;
+  min-width: 4.5ch;
+  margin-left: 8px;
+  text-align: right;
+  font-weight: 600;
+  color: var(--ink);
+}
 /* Une ville entièrement logée : le compte prend sa teinte, comme la jauge pleine. */
-.progression-ville.complet .progression-compte { color: var(--teinte); }
+.progression-ville.complet .progression-compte,
+.progression-ville.complet .progression-part { color: var(--teinte); }
 
 /* La piste reste neutre, dans les deux thèmes : teintée, elle passait en sombre pour une
    jauge pleine — l'aplat d'une ville y est plus soutenu que son encre. Seule la part logée
@@ -84,3 +95,36 @@
   transition: width .35s ease;
 }
 @media (prefers-reduced-motion: reduce) { .progression-jauge { transition: none; } }
+
+/* Une ville entièrement logée : la jauge brille — un halo à sa couleur, et un reflet qui la
+   traverse de temps en temps. Discret : il récompense, il ne doit pas clignoter. */
+.progression-ville.complet .progression-piste {
+  overflow: visible;
+  box-shadow: 0 0 8px 1px color-mix(in srgb, var(--teinte) 55%, transparent);
+}
+.progression-ville.complet .progression-jauge {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(90deg, var(--teinte), color-mix(in srgb, var(--teinte) 70%, white), var(--teinte));
+  animation: progression-halo 2.4s ease-in-out infinite;
+}
+.progression-ville.complet .progression-jauge::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / .75) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: progression-reflet 3s ease-in-out infinite;
+}
+@keyframes progression-reflet {
+  0%, 40% { transform: translateX(-100%); }
+  80%, 100% { transform: translateX(100%); }
+}
+@keyframes progression-halo {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.25); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progression-ville.complet .progression-jauge,
+  .progression-ville.complet .progression-jauge::after { animation: none; }
+}

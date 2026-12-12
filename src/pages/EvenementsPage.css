@@ -1,0 +1,301 @@
+/* Événements : une vignette par événement — image phare et nom —, le détail au survol. */
+
+/* Le cadre : la liste seule, puis la liste et le volet de détails côte à côte. */
+.evenements-cadre { padding-block: 8px 60px; }
+/* Fiche ouverte : la vue prend la hauteur de l'écran, et la liste comme la fiche défilent
+   chacune dans sa colonne — la page ne dépend plus de la longueur de la fiche. */
+.evenements-cadre.avec-details {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 420px);
+  gap: 18px;
+  /* La hauteur qui reste sous le titre, calculée par la page (cf. EvenementsPage.jsx). */
+  height: var(--hauteur-cadre, calc(100vh - 24px));
+  margin-block: 8px 16px;
+  padding-block: 0;
+}
+.avec-details .evenements {
+  position: relative;
+  overflow-y: auto;
+  align-content: start;
+  padding: 2px 6px 12px 2px;
+}
+
+.evenements {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Le volet de détails : sa propre barre de défilement quand la fiche dépasse. */
+.volet-details {
+  position: relative;
+  overflow-y: auto;
+  padding: 16px 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent-ink);
+  border-radius: var(--radius);
+}
+.volet-fermer {
+  position: sticky;
+  top: 0;
+  float: right;
+  margin: -8px -8px 0 0;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-3);
+  cursor: pointer;
+}
+.volet-fermer:hover { color: var(--accent-ink); border-color: var(--accent-ink); }
+/* Le volet est étroit : les vignettes s'y resserrent. */
+.volet-details .chips { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+
+/* Écran étroit : plus de place pour deux colonnes, le volet passe au-dessus de la liste. */
+@media (max-width: 860px) {
+  .evenements-cadre.avec-details { grid-template-columns: 1fr; height: auto; }
+  .avec-details .evenements { overflow-y: visible; }
+  .volet-details { order: -1; }
+}
+
+.evenement {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-bottom: 3px solid var(--ink-3);
+  border-radius: var(--radius);
+}
+/* Le liseré dit l'état d'un coup d'œil : vert en cours, bleu à venir, gris terminé. */
+.evenement.en-cours { border-bottom-color: var(--second); }
+.evenement.a-venir { border-bottom-color: var(--accent-ink); }
+.evenement:hover { border-color: var(--accent-ink); }
+
+/* Toute la vignette est un bouton : il ouvre le volet de détail. */
+.evenement-bouton {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.evenement-bouton:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+.evenement.ouvert { border-color: var(--accent-ink); }
+
+/* L'image phare, au format 16:9 ; recadrée au centre, l'image entière est dans le volet. */
+.evenement-image { display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; }
+.evenement-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+.evenement-image.sans-image { display: grid; place-items: center; background: var(--second-soft); }
+.evenement-image.sans-image img { width: 45%; height: 80%; object-fit: contain; }
+
+.evenement-legende { display: block; padding: 9px 12px 11px; }
+.evenement-mois {
+  display: block;
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.evenement-nom {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* ---- la fiche, dans le volet ---- */
+.detail-galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 22px 0 14px; }
+.detail-galerie .ant-image { display: block; overflow: hidden; border-radius: var(--radius); }
+.detail-galerie .detail-image-phare { grid-column: 1 / -1; }
+.detail-galerie .ant-image .ant-image-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.detail-titre {
+  margin: 2px 0 0;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+.detail-en { margin: 1px 0 0; font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+.detail-dates { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 8px 0 0; font-size: 13px; }
+.detail-bloc { margin-top: 18px; }
+.detail-bloc > h3 { display: block; margin: 0 0 8px; }
+.detail-note { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+/* Dans le volet, le fond est celui de la page : les teintes de statut reprennent les siennes. */
+.detail-dates .evenement-statut.en-cours { color: var(--second); }
+.detail-dates .evenement-statut.a-venir { color: var(--accent-ink); }
+
+/* ---- la bulle ---- */
+.bulle-evenement { min-width: 280px; }
+.bulle-evenement-dates { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 8px; font-size: 12px; }
+.bulle-evenement-titre {
+  margin: 8px 0 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  opacity: .7;
+}
+.evenement-statut {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  opacity: .85;
+}
+.evenement-statut.en-cours, .evenement-statut.a-venir { opacity: 1; }
+/* La bulle est sombre dans les deux thèmes : des teintes qui suivent son `--lum` plutôt
+   que le vert et le bleu de la page, trop foncés en thème clair. */
+.evenement-statut.en-cours { color: var(--t-plante); }
+.evenement-statut.a-venir { color: var(--t-eau); }
+
+/* La description, puis les conditions pour participer. */
+.detail-description { margin: 0 0 14px; line-height: 1.55; color: var(--ink-2); }
+.detail-conditions { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 13px; }
+.detail-conditions li + li { margin-top: 2px; }
+
+/* ---- la frise de l'année ---- */
+.frise { margin-bottom: 10px; }
+.frise-piste {
+  position: relative;
+  height: 118px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+/* Les mois : une bande sur deux un peu teintée, le nom en bas. */
+.frise-mois {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--line);
+}
+.frise-mois:first-child { border-left: 0; }
+.frise-mois.impair { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+.frise-mois-nom {
+  position: absolute;
+  left: 6px;
+  bottom: 4px;
+  font-family: var(--mono, monospace);
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.frise-mois-nom b { color: var(--accent-ink); font-weight: 600; }
+
+/* Le jour : un trait vertical. */
+.frise-jour {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 2px dashed var(--accent-ink);
+  z-index: 1;
+  pointer-events: none;
+}
+.frise-jour span {
+  position: absolute;
+  top: 3px;
+  left: 4px;
+  font-size: 10px;
+  color: var(--accent-ink);
+  white-space: nowrap;
+}
+
+/* Un événement : la barre de sa durée sur l'axe ; au-dessus, la pastille du Pokémon au
+   bout d'une tige, d'autant plus haute que son voisin est proche (--cran). Le bouton est
+   la pastille elle-même : le survol et l'infobulle s'y accrochent. */
+.frise-piste { --axe: 26px; }
+.frise-barre, .frise-point { --couleur: var(--ink-3); }
+.frise-barre.en-cours, .frise-point.en-cours { --couleur: var(--second); }
+.frise-barre.a-venir, .frise-point.a-venir { --couleur: var(--accent-ink); }
+.frise-barre {
+  position: absolute;
+  left: var(--gauche);
+  width: var(--largeur);
+  min-width: 4px;
+  bottom: var(--axe);
+  height: 6px;
+  border-radius: 3px;
+  background: var(--couleur);
+  z-index: 2;
+}
+.frise-barre.ouvert { background: var(--accent-ink); }
+.frise-point {
+  position: absolute;
+  left: var(--milieu);
+  bottom: calc(var(--axe) + 6px);
+  width: 30px;
+  height: calc(8px + var(--cran) * 30px + 30px);
+  margin-left: -15px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  z-index: 2;
+}
+.frise-tige {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: calc(8px + var(--cran) * 30px);
+  border-left: 1px solid var(--couleur);
+}
+.frise-pastille {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--couleur);
+  border-radius: 999px;
+  background: var(--surface);
+  transition: transform .12s;
+}
+.frise-pastille img { width: 26px; height: 26px; }
+.frise-point.termine .frise-pastille img { opacity: .7; }
+.frise-point:hover .frise-pastille,
+.frise-point:focus-visible .frise-pastille { transform: scale(1.15); }
+.frise-point.ouvert { z-index: 3; }
+.frise-point.ouvert .frise-pastille {
+  transform: scale(1.2);
+  border-color: var(--accent-ink);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-ink) 30%, transparent);
+}
+.frise-point.ouvert .frise-pastille img { opacity: 1; }

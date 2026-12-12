@@ -27,7 +27,34 @@
 .objets .bascule:not(.teintee)[aria-pressed='true'] b { color: var(--on-actif); opacity: .8; }
 .objets .bascule.reset[aria-pressed='true'] { background: var(--ink-2); border-color: var(--ink-2); }
 .objets .bascule svg { font-size: 14px; }
-/* Entre les types et « Mur », qui les recoupe au lieu de s'y ajouter. */
-.objets .separateur-bascules { width: 1px; align-self: stretch; margin: 2px 4px; background: var(--line-strong); }
+/* Les quatre groupes de types, chacun sa couleur : elle remplace les traits qui les
+   séparaient. Sur les réglages de luminosité du thème, comme les couleurs des catégories. */
+.objets .types {
+  --g-meubles: hsl(265 50% var(--lum));
+  --g-meubles-fond: hsl(265 var(--sat-fond) var(--lum-fond));
+  --g-collection: hsl(42 70% var(--lum));
+  --g-collection-fond: hsl(42 var(--sat-fond) var(--lum-fond));
+  --g-fabrication: hsl(140 45% var(--lum));
+  --g-fabrication-fond: hsl(140 var(--sat-fond) var(--lum-fond));
+  --g-construction: hsl(200 60% var(--lum));
+  --g-construction-fond: hsl(200 var(--sat-fond) var(--lum-fond));
+}
 
-.objets .note-source { font-size: 12.5px; color: var(--ink-3); margin: 0 0 16px; max-width: 82ch; }
+/* Les types, à la couleur de leur groupe dès l'état éteint : fond teinté, liseré et
+   icône. Redéclaré ici parce que `.objets .bascule`, plus haut, remet fond et bordure à
+   zéro. Allumé, le type passe au fond plein de sa catégorie et les autres s'estompent. */
+.objets .bascule.teintee {
+  background: color-mix(in srgb, var(--teinte-fond) 60%, var(--surface));
+  border-color: color-mix(in srgb, var(--teinte) 55%, var(--line-strong));
+}
+.objets .bascule.teintee:hover { border-color: var(--teinte); }
+.objets .bascule.teintee[aria-pressed='true'] {
+  background: var(--teinte-fond);
+  border-color: var(--teinte);
+  box-shadow: inset 0 0 0 1px var(--teinte);
+  font-weight: 600;
+}
+.objets .types:has(.teintee[aria-pressed='true']) .bascule.teintee:not([aria-pressed='true']) { opacity: .6; }
+.objets .types:has(.teintee[aria-pressed='true']) .bascule.teintee:not([aria-pressed='true']):hover { opacity: 1; }
+
+.objets .note-source { font-size: 12.5px; color: var(--ink-3); margin: 0 0 16px; }

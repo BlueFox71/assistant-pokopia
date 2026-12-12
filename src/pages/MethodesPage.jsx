@@ -5,6 +5,17 @@ import { urlSpriteMethode } from '../data/images'
 import { filtrerMethodes } from '../data/filtreMethodes'
 import { FAMILLES, FR_SOURCE, cleFiltre, libelleSource, methodes, nomsMethodes } from '../data/methodes'
 import { VILLES } from '../data/villes'
+import {
+  ICONE_VILLE,
+  IconeBulles,
+  IconeCadeau,
+  IconeEtoile,
+  IconeListe,
+  IconeLoupe,
+  IconePanier,
+  IconeParchemin,
+  IconePokeball,
+} from '../components/Icones'
 import { basculer, exporterMethodes, importerMethodes, useConnues } from '../utils/methodesStorage'
 import { normaliser } from '../utils/recherche'
 import { nomVille, useNomsVilles } from '../utils/villesStorage'
@@ -304,10 +315,55 @@ export default function MethodesPage() {
   )
 }
 
+/** L'icône de chaque type de source ; la boutique d'une ville prend celle de la ville. */
+const ICONE_SOURCE = {
+  boutique: IconePanier,
+  'offre-du-jour': IconeEtoile,
+  remous: IconeBulles,
+  pokedex: IconePokeball,
+  histoire: IconeParchemin,
+  expansion: IconeCadeau,
+  autre: IconeLoupe,
+}
+
+/**
+ * Une source, en ligne : icône, lieu, puis le niveau à part. « Boutique – Flotîles-Millefeux
+ * niv. 7 » coupait en deux lignes au milieu du nom ; l'icône de la ville dit « boutique »,
+ * et le niveau, aligné à droite, se compare d'un coup d'œil d'une vignette à l'autre.
+ */
+function Source({ s, ville }) {
+  const boutiqueDeVille = s.type === 'boutique' && s.zone && !s.lot
+  const libelle = libelleSource(s, ville)
+  // Le palier du Pokédex de Déclic Déco arrive en « autre » : il prend l'icône du Pokédex.
+  const Icone =
+    (boutiqueDeVille && ICONE_VILLE[s.zone]) ||
+    (libelle.startsWith('Pokédex') && IconePokeball) ||
+    ICONE_SOURCE[s.type] ||
+    IconeLoupe
+  return (
+    <li
+      className={`source source-${s.type}`}
+      title={libelle + (s.texte ? ` — ${s.texte}` : '')}
+      style={s.zone ? { '--teinte': `var(--v-${s.zone})` } : undefined}
+    >
+      <Icone className="source-icone" />
+      {boutiqueDeVille ? (
+        <>
+          <span className="source-texte">{ville(s.zone)}</span>
+          {s.niveau && <span className="source-niveau">niv. {s.niveau}</span>}
+        </>
+      ) : (
+        <span className="source-texte">{libelle}</span>
+      )}
+    </li>
+  )
+}
+
 /**
  * Une méthode, en vignette : un clic la coche ou la décoche — c'est le geste qu'on répète,
  * il prend toute la surface. Connue, elle porte le liseré et la coche de la sélection
- * d'habitat. La fiche de l'objet, quand il en a une, est un lien à part, sous les sources.
+ * d'habitat. La fiche de l'objet, quand il en a une, est un lien à part, dans le coin haut gauche
+ * (la coche occupe l'autre).
  */
 function Tuile({ m, connue, ville, cocher, avecSources }) {
   const url = urlSpriteMethode(m)
@@ -331,15 +387,18 @@ function Tuile({ m, connue, ville, cocher, avecSources }) {
       {avecSources && (
         <ul className="methode-sources">
           {m.sources.map((s, i) => (
-            <li key={i} className={`source source-${s.type}`} title={s.texte}>
-              {libelleSource(s, ville)}
-            </li>
+            <Source key={i} s={s} ville={ville} />
           ))}
         </ul>
       )}
       {m.objet && (
-        <Link className="methode-fiche" to={`/objet/${encodeURIComponent(m.objet)}`}>
-          fiche
+        <Link
+          className="methode-fiche"
+          to={`/objet/${encodeURIComponent(m.objet)}`}
+          title="Voir la fiche de l’objet"
+          aria-label={`Fiche de ${m.fr}`}
+        >
+          <IconeListe />
         </Link>
       )}
     </div>

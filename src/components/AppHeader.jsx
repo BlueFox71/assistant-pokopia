@@ -7,16 +7,8 @@ import { SIMULATIONS, urlSimulation } from '../pages/simulations'
 import './AppHeader.css'
 
 const ONGLETS = [
-  // Habitat et Villes partagent un onglet : l'habitat d'abord, les villes au survol.
-  {
-    to: '/habitat',
-    libelle: 'Habitat',
-    Icone: IconeMaison,
-    sousMenu: [
-      { cle: '/habitat', libelle: 'Habitat', to: '/habitat' },
-      { cle: '/villes', libelle: 'Villes', to: '/villes' },
-    ],
-  },
+  // Les villes se consultent dans le Pokédex, groupé par ville (cf. PokedexPage).
+  { to: '/habitat', libelle: 'Habitat', Icone: IconeMaison },
   // Objets, Méthodes, Recettes, Préférences et Îles partagent un onglet : le catalogue d'abord, le
   // reste au survol.
   {
@@ -32,7 +24,18 @@ const ONGLETS = [
       { cle: '/iles-de-reve', libelle: 'Îles', to: '/iles-de-reve' },
     ],
   },
-  { to: '/pokedex', libelle: 'Pokédex', Icone: IconePokeball },
+  // Les événements font arriver des Pokémon : ils se rangent sous le Pokédex.
+  {
+    to: '/pokedex',
+    libelle: 'Pokédex',
+    Icone: IconePokeball,
+    sousMenu: [
+      { cle: '/pokedex', libelle: 'Pokédex', to: '/pokedex' },
+      // L'ancienne page Villes : le Pokédex, une section par ville.
+      { cle: '/pokedex?grouper=ville', libelle: 'Villes', to: '/pokedex?grouper=ville' },
+      { cle: '/evenements', libelle: 'Événements', to: '/evenements' },
+    ],
+  },
   // Construction déroule ses simulations au survol : on va droit à celle qu'on veut.
   {
     to: '/construction',

@@ -1,28 +1,64 @@
 {
- "_lisezMoi": "Les objets introduits par chaque événement, d'après la section « New Items in Event » des pages de Serebii. `objets` ne retient que ceux de notre catalogue ; `absents` dit ce qui manque. Produit par scripts/importer-serebii-evenements.mjs — ne pas éditer à la main.",
+ "_lisezMoi": "Chaque événement d'après sa page Serebii : `periodes` (dates de début et de fin, un événement peut revenir), `nouveaux` (section « New Pokémon in Event », noms anglais de pokemon.json), `objets` (section « New Items in Event », ceux de notre catalogue seulement ; `absents` dit ce qui manque). `debut` reprend le premier jour. Produit par scripts/importer-serebii-evenements.mjs — ne pas éditer à la main.",
  "_source": "https://www.serebii.net/pokemonpokopia/events.shtml",
  "evenements": [
   {
-   "slug": "delibird'sgiftswappart2",
-   "en": "Delibird's Gift Swap Part 2",
-   "pokemon": "Cadoizo",
-   "debut": "2026-12-26",
-   "objets": [],
-   "absents": []
-  },
-  {
    "slug": "delibird'sgiftswap",
    "en": "Delibird's Gift Swap",
+   "fr": "Les cadeaux de Cadoizo",
    "pokemon": "Cadoizo",
+   "nouveaux": [
+    "Delibird"
+   ],
    "debut": "2026-12-11",
-   "objets": [],
+   "periodes": [
+    {
+     "debut": "2026-12-11",
+     "fin": "2026-12-26"
+    },
+    {
+     "debut": "2026-12-26",
+     "fin": "2027-01-10"
+    }
+   ],
+   "objets": [
+    "White gift box",
+    "Red gift box",
+    "Special platter",
+    "Decorated tree",
+    "Presents",
+    "Jukebox",
+    "Stocking",
+    "Delibird clock",
+    "Festive wall decoration",
+    "Ornamental stantler",
+    "Sleigh",
+    "Festive awning",
+    "Snowflake party cooking pot",
+    "Party cake",
+    "Countdown fireworks launcher"
+   ],
    "absents": []
   },
   {
    "slug": "applestoapplin",
    "en": "Apples to Applin",
+   "fr": "Des pommes pour Verpom",
    "pokemon": "Verpom",
+   "nouveaux": [
+    "Applin",
+    "Flapple",
+    "Appletun",
+    "Dipplin",
+    "Hydrapple"
+   ],
    "debut": "2026-11-16",
+   "periodes": [
+    {
+     "debut": "2026-11-16",
+     "fin": "2026-12-01"
+    }
+   ],
    "objets": [
     "Syrupy Apple",
     "Syrupy Apple seeds",
@@ -42,8 +78,19 @@
   {
    "slug": "pumpkaboo'ssweetsurprises",
    "en": "Pumpkaboo's Sweet Surprises",
+   "fr": "Les surprises sucrées de Pitrouille",
    "pokemon": "Pitrouille",
+   "nouveaux": [
+    "Pumpkaboo",
+    "Gourgeist"
+   ],
    "debut": "2026-10-17",
+   "periodes": [
+    {
+     "debut": "2026-10-17",
+     "fin": "2026-11-01"
+    }
+   ],
    "objets": [
     "Pumpkin candy",
     "Cofagrigus locker",
@@ -61,8 +108,19 @@
   {
    "slug": "fetchingscalesforfeebas",
    "en": "Fetching Scales for Feebas",
+   "fr": "Des écailles pour Barpau",
    "pokemon": "Barpau",
+   "nouveaux": [
+    "Feebas",
+    "Milotic"
+   ],
    "debut": "2026-08-13",
+   "periodes": [
+    {
+     "debut": "2026-08-13",
+     "fin": "2026-08-28"
+    }
+   ],
    "objets": [
     "Prism scale",
     "Cooler",
@@ -77,8 +135,16 @@
   {
    "slug": "zorua'shide-and-sneakcontest",
    "en": "Zorua's Hide-and-Sneak Contest",
+   "fr": "Concours de cache-cache de Zorua",
    "pokemon": "Zorua",
+   "nouveaux": [],
    "debut": "2026-07-19",
+   "periodes": [
+    {
+     "debut": "2026-07-19",
+     "fin": "2026-07-27"
+    }
+   ],
    "objets": [
     "Hide-and-sneak trophy"
    ],
@@ -87,8 +153,18 @@
   {
    "slug": "wishuponajirachi",
    "en": "Wish Upon a Jirachi",
+   "fr": "Les vœux de Jirachi",
    "pokemon": "Jirachi",
+   "nouveaux": [
+    "Jirachi"
+   ],
    "debut": "2026-06-23",
+   "periodes": [
+    {
+     "debut": "2026-06-23",
+     "fin": "2026-07-08"
+    }
+   ],
    "objets": [
     "Wish note",
     "Shining wish note",
@@ -108,8 +184,18 @@
   {
    "slug": "sableye'sgemhunt",
    "en": "Sableye's Gem Hunt",
+   "fr": "Chasse aux gemmes de Ténéfix",
    "pokemon": "Ténéfix",
+   "nouveaux": [
+    "Sableye"
+   ],
    "debut": "2026-04-29",
+   "periodes": [
+    {
+     "debut": "2026-04-29",
+     "fin": "2026-05-14"
+    }
+   ],
    "objets": [
     "Red crystal fragment",
     "Red crystal cluster",
@@ -129,8 +215,20 @@
   {
    "slug": "bulbasaur'sjumpropecontest",
    "en": "Bulbasaur's Jump Rope Contest",
+   "fr": "Concours de saut à la corde",
    "pokemon": "Bulbizarre",
+   "nouveaux": [],
    "debut": "2026-04-19",
+   "periodes": [
+    {
+     "debut": "2026-04-19",
+     "fin": "2026-04-26"
+    },
+    {
+     "debut": "2026-09-20",
+     "fin": "2026-09-28"
+    }
+   ],
    "objets": [
     "Jump rope trophy"
    ],
@@ -139,8 +237,16 @@
   {
    "slug": "copycatchallenge",
    "en": "Copycat Challenge",
+   "fr": "Quiz avec les Pokémon",
    "pokemon": "Simularbre",
+   "nouveaux": [],
    "debut": "2026-04-01",
+   "periodes": [
+    {
+     "debut": "2026-04-01",
+     "fin": "2026-04-01"
+    }
+   ],
    "objets": [
     "Inflatable Sudowoodo"
    ],
@@ -149,8 +255,20 @@
   {
    "slug": "moresporesforhoppip",
    "en": "More Spores for Hoppip",
+   "fr": "Des aigrettes pour Granivol",
    "pokemon": "Granivol",
+   "nouveaux": [
+    "Hoppip",
+    "Skiploom",
+    "Jumpluff"
+   ],
    "debut": "2026-03-10",
+   "periodes": [
+    {
+     "debut": "2026-03-10",
+     "fin": "2026-03-25"
+    }
+   ],
    "objets": [
     "Cotton Spores",
     "Dandy flower seeds",

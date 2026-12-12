@@ -51,8 +51,19 @@ export const TYPES_OBJET = [
   'divers',
 ]
 
-/** La première clé de chaque groupe hors meubles : la barre de filtres les sépare d'un trait. */
-export const DEBUTS_GROUPE = new Set(['fossile', 'matiere', 'bloc'])
+/**
+ * Les quatre groupes de TYPES_OBJET, dans l'ordre : les meubles, ce qui se collectionne, ce
+ * qui sert à fabriquer, ce qui sert à construire. La barre de filtres donne une couleur à
+ * chacun.
+ */
+export const GROUPE_TYPE_OBJET = Object.fromEntries(
+  TYPES_OBJET.map((t, i, tous) => {
+    const debut = (cle) => tous.indexOf(cle)
+    const groupe =
+      i < debut('fossile') ? 'meubles' : i < debut('matiere') ? 'collection' : i < debut('bloc') ? 'fabrication' : 'construction'
+    return [t, groupe]
+  }),
+)
 
 export const FR_TYPE_OBJET = {
   lit: 'Lit',
@@ -115,6 +126,23 @@ const EXCEPTIONS = {
   'strength rock': 'decoration',
   'red crystal cluster': 'decoration',
   'push cart': 'table',
+  // Les cadeaux de Cadoizo (déc. 2026) : ni catégorie de confort ni onglet chez Pokékalos,
+  // ils tombaient en matière première, et les boîtes cadeaux en commode à cause de « box ».
+  // D'après l'onglet que leur donne Serebii (items/<sprite>.shtml) et leurs semblables.
+  'white gift box': 'divers', // la monnaie de l'événement, comme les aigrettes
+  'red gift box': 'divers',
+  'special platter': 'decoration', // comme le « party platter »
+  'decorated tree': 'decoration',
+  stocking: 'decoration',
+  'delibird clock': 'decoration', // comme les autres horloges
+  'festive wall decoration': 'decoration',
+  jukebox: 'meuble', // un appareil
+  'snowflake party cooking pot': 'utilitaire', // comme les autres marmites
+  'party cake': 'divers', // à manger : onglet Nourriture
+  sleigh: 'exterieur',
+  'ornamental stantler': 'exterieur',
+  'countdown fireworks launcher': 'exterieur',
+  'festive awning': 'construction', // comme les autres auvents
   // des appareils qui ont pourtant une catégorie de confort
   'mini generator': 'utilitaire',
   blender: 'utilitaire',
@@ -122,6 +150,7 @@ const EXCEPTIONS = {
   stardust: 'divers',
   'cotton spores': 'divers',
   'prism scale': 'divers',
+  'red crystal fragment': 'divers', // la monnaie de Ténéfix
   // des rangements que rien dans le nom ne désigne comme tels
   safe: 'commode',
   'portal pod': 'commode',

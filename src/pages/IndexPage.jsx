@@ -316,7 +316,19 @@ export default function IndexPage() {
           onPokemon={allerPokemon}
         />
 
-        <div className="grille">
+        {/* Une seule carte ouverte prend toute la largeur ; plusieurs (recherche, « Tout
+            déplier ») se partagent la rangée deux par deux, sans quoi elles s'empileraient
+            en une seule colonne. */}
+        <div
+          className={
+            'grille-preferences' +
+            (toutDeplie ||
+            resultats.visibles.filter(({ pref, ouvertureForcee }) => depliees.has(pref.slug) || ouvertureForcee)
+              .length > 1
+              ? ' plusieurs-ouvertes'
+              : '')
+          }
+        >
           {resultats.visibles.map(({ pref, ouvertureForcee }) => (
             <CartePreference
               key={pref.slug}

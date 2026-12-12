@@ -271,6 +271,15 @@ export const IconeNuage = (p) => (
   </Svg>
 )
 
+/** Vagues : les Pokémon qui vous suivent sous l'eau. La goutte sert déjà à l'habitat humide. */
+export const IconeVague = (p) => (
+  <Svg {...p}>
+    <path d="M3 8c2-1.5 3.5-1.5 4.5 0s2.5 1.5 4.5 0 3.5-1.5 4.5 0 2.5 1.5 4.5 0" />
+    <path d="M3 13c2-1.5 3.5-1.5 4.5 0s2.5 1.5 4.5 0 3.5-1.5 4.5 0 2.5 1.5 4.5 0" />
+    <path d="M3 18c2-1.5 3.5-1.5 4.5 0s2.5 1.5 4.5 0 3.5-1.5 4.5 0 2.5 1.5 4.5 0" />
+  </Svg>
+)
+
 export const IconeGoutte = (p) => (
   <Svg {...p}>
     <path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z" />
@@ -608,6 +617,52 @@ export const ICONE_HABITAT = {
   Dry: IconeDune,
   Warm: IconeFlamme,
   Cool: IconeFlocon,
+}
+
+/* ---------- Pokédex ---------- */
+
+/** Poké Ball : le Pokédex principal. */
+export const IconePokeBall = (p) => (
+  <Svg {...p}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M3 12h6M15 12h6" />
+    <circle cx="12" cy="12" r="3" />
+  </Svg>
+)
+
+/** Bulles : le Pokédex du Bassin, la ville sous l'eau. */
+export const IconeBulles = (p) => (
+  <Svg {...p}>
+    <circle cx="9" cy="14.5" r="5" />
+    <circle cx="17" cy="7.5" r="3" />
+    <circle cx="18" cy="16" r="1.6" />
+    <path d="M6.8 12.3a2.6 2.6 0 0 1 2.2-1.1" />
+  </Svg>
+)
+
+/** Étincelle : le Pokédex de Déclic Déco. */
+export const IconeEtincelle = (p) => (
+  <Svg {...p}>
+    <path d="M10 3c.6 4.2 2.3 5.9 6.5 6.5-4.2.6-5.9 2.3-6.5 6.5-.6-4.2-2.3-5.9-6.5-6.5C7.7 8.9 9.4 7.2 10 3z" />
+    <path d="M18 14c.3 1.9 1.1 2.7 3 3-1.9.3-2.7 1.1-3 3-.3-1.9-1.1-2.7-3-3 1.9-.3 2.7-1.1 3-3z" />
+  </Svg>
+)
+
+/** Cadeau : le Pokédex des événements. */
+export const IconeCadeau = (p) => (
+  <Svg {...p}>
+    <rect x="3.5" y="8" width="17" height="4" rx="1" />
+    <path d="M5 12v8h14v-8M12 8v12" />
+    <path d="M12 8C10.5 4.5 6.5 4.5 7 6.5 7.4 8 12 8 12 8zM12 8c1.5-3.5 5.5-3.5 5-1.5-.4 1.5-5 1.5-5 1.5z" />
+  </Svg>
+)
+
+/** Pokédex d'origine : les clés sont celles de FR_DEX, dans src/data/index.js. */
+export const ICONE_DEX = {
+  principal: IconePokeBall,
+  bassin: IconeBulles,
+  declic: IconeEtincelle,
+  evenement: IconeCadeau,
 }
 
 /** Goût préféré : les clés sont celles de GOUTS, dans src/data/index.js. */

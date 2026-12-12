@@ -104,7 +104,26 @@
    "Gift shop sign",
    "Standing frame",
    "Cooler",
-   "Cofagrigus locker"
+   "Cofagrigus locker",
+   "Industrial shelf",
+   "Accessory case",
+   "Wall-mounted shelf",
+   "Accessory display",
+   "Futon",
+   "Shirt stack",
+   "Huge wall monitor",
+   "Tall wall monitor",
+   "Retro television",
+   "Soft dice",
+   "Toy train set",
+   "Magic box",
+   "School handbag",
+   "Partition",
+   "Partition shelves",
+   "White gift box",
+   "Red gift box",
+   "Presents",
+   "Delibird clock"
   ],
   "pokemon": [
    "Onix",
@@ -137,7 +156,8 @@
    "Bathtub",
    "Bouncy blue bathtub",
    "Water basin",
-   "Cooler"
+   "Cooler",
+   "Shirt stack"
   ],
   "pokemon": [
    "Squirtle",
@@ -323,7 +343,16 @@
    "Floating lantern",
    "Fun balloons",
    "Harvest basket",
-   "Cooking utensils"
+   "Cooking utensils",
+   "Squeezy horn",
+   "Toy train set",
+   "Decorated tree",
+   "Presents",
+   "Stocking",
+   "Delibird clock",
+   "Festive wall decoration",
+   "Sleigh",
+   "Festive awning"
   ],
   "pokemon": [
    "Ivysaur",
@@ -361,7 +390,8 @@
    "Toxapex",
    "Bruxish",
    "Butterfree",
-   "Snubbull"
+   "Snubbull",
+   "Granbull"
   ]
  },
  {
@@ -438,7 +468,8 @@
    "Mew",
    "Starmie",
    "Inkay",
-   "Malamar"
+   "Malamar",
+   "Delphox"
   ]
  },
  {
@@ -482,7 +513,8 @@
    "Marshtomp",
    "Swampert",
    "Corphish",
-   "Crawdaunt"
+   "Crawdaunt",
+   "Torterra"
   ]
  },
  {
@@ -573,7 +605,12 @@
    "Blender",
    "Cofagrigus locker",
    "Candy bucket",
-   "Harvest basket"
+   "Harvest basket",
+   "Accessory case",
+   "School handbag",
+   "Presents",
+   "Jukebox",
+   "Stocking"
   ],
   "pokemon": [
    "Noctowl",
@@ -622,7 +659,8 @@
    "Dipplin",
    "Hydrapple",
    "Snubbull",
-   "Braixen"
+   "Braixen",
+   "Granbull"
   ]
  },
  {
@@ -711,7 +749,21 @@
    "Gift shop sign",
    "Cursola light",
    "Candy bucket",
-   "Fun balloons"
+   "Fun balloons",
+   "Accessory case",
+   "Sweet table",
+   "Sweet seat",
+   "Sweet sofa",
+   "Sweet bed",
+   "Shirt stack",
+   "Poke Toy",
+   "Balloon art",
+   "Butterfree doll",
+   "Heart sticker",
+   "Festive wall decoration",
+   "Sleigh",
+   "Festive awning",
+   "Decorated tree"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -789,7 +841,8 @@
    "Delcatty",
    "Fennekin",
    "Milcery",
-   "Alcremie"
+   "Alcremie",
+   "Granbull"
   ]
  },
  {
@@ -885,7 +938,11 @@
    "Bubble machine",
    "Dangling streetlight",
    "Chain lamp",
-   "Floating lantern"
+   "Floating lantern",
+   "Jukebox",
+   "Festive wall decoration",
+   "Ornamental stantler",
+   "Festive awning"
   ],
   "pokemon": [
    "Magnemite",
@@ -1107,7 +1164,16 @@
    "Running shoes",
    "Starmie doll",
    "Decorative cloth",
-   "Sand bed"
+   "Sand bed",
+   "Futon",
+   "Fitting room",
+   "Shirt stack",
+   "Clothing rack",
+   "Soft dice",
+   "Poke Toy",
+   "School handbag",
+   "Butterfree doll",
+   "Sleigh"
   ],
   "pokemon": [
    "Tyrogue",
@@ -1145,7 +1211,8 @@
    "Frillish Male Form",
    "Frillish Female Form",
    "Chewtle",
-   "Snubbull"
+   "Snubbull",
+   "Granbull"
   ]
  },
  {
@@ -1250,7 +1317,9 @@
    "Wall plant",
    "Candy bucket",
    "Fun balloons",
-   "Harvest basket"
+   "Harvest basket",
+   "Presents",
+   "Jukebox"
   ],
   "pokemon": [
    "Magneton",
@@ -1382,7 +1451,15 @@
    "Chimecho wind chime",
    "Blender",
    "Chain lamp",
-   "Appley blender"
+   "Appley blender",
+   "Huge wall monitor",
+   "Tall wall monitor",
+   "Retro television",
+   "Dippy Cramorant",
+   "Luminous heart",
+   "Sweet light",
+   "Decorated tree",
+   "Ornamental stantler"
   ],
   "pokemon": [
    "Pichu",
@@ -1497,7 +1574,22 @@
    "Cushion bed",
    "Cooler",
    "Big swim ring",
-   "Beach volleyball set"
+   "Beach volleyball set",
+   "Sweet sofa",
+   "Sweet bed",
+   "Wall photo display",
+   "Huge wall monitor",
+   "Tall wall monitor",
+   "Retro television",
+   "Toy train set",
+   "Balloon art",
+   "Magic box",
+   "School handbag",
+   "Log seesaw",
+   "Super spectacular balloons",
+   "Big photo cutout board",
+   "Jukebox",
+   "Sleigh"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -1894,7 +1986,13 @@
    "Pumpkin lantern tower",
    "Apple pie",
    "Harvest basket",
-   "Appley blender"
+   "Appley blender",
+   "Sweet table",
+   "Sweet seat",
+   "Sweet sofa",
+   "Sweet bed",
+   "Sweet light",
+   "Special platter"
   ],
   "pokemon": [
    "Pidgeotto",
@@ -1922,7 +2020,9 @@
    "Dipplin",
    "Caterpie",
    "Delcatty",
-   "Milcery"
+   "Milcery",
+   "Delibird",
+   "Granbull"
   ]
  },
  {
@@ -1967,7 +2067,8 @@
    "Tundra Fossil (tail)",
    "Running shoes",
    "Sand bed",
-   "Beach volleyball set"
+   "Beach volleyball set",
+   "Stocking"
   ],
   "pokemon": [
    "Oddish",
@@ -2009,7 +2110,8 @@
    "Turtwig",
    "Grotle",
    "Petilil",
-   "Lilligant"
+   "Lilligant",
+   "Torterra"
   ]
  },
  {
@@ -2033,7 +2135,11 @@
    "Metallic smelting furnace",
    "Charcoal",
    "Flame Orb",
-   "Oil lantern"
+   "Oil lantern",
+   "Torterra Bonsai",
+   "Magic box",
+   "Smoke machine",
+   "Jukebox"
   ],
   "pokemon": [
    "Charmander",
@@ -2092,7 +2198,8 @@
    "Moltres",
    "Ho-Oh",
    "Fennekin",
-   "Braixen"
+   "Braixen",
+   "Delphox"
   ]
  },
  {
@@ -2128,7 +2235,9 @@
    "Silver Powder",
    "Big Root",
    "Berry print",
-   "Harvest basket"
+   "Harvest basket",
+   "Torterra Bonsai",
+   "Festive wall decoration"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -2220,7 +2329,8 @@
    "Turtwig",
    "Grotle",
    "Petilil",
-   "Lilligant"
+   "Lilligant",
+   "Torterra"
   ]
  },
  {
@@ -2257,7 +2367,11 @@
    "Teaware set",
    "Bottled ship",
    "Gyarados fountain",
-   "Bubble machine"
+   "Bubble machine",
+   "Torterra Bonsai",
+   "Poliwag incense",
+   "Dippy Cramorant",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -2369,7 +2483,9 @@
    "Horsea",
    "Turtwig",
    "Grotle",
-   "Petilil"
+   "Petilil",
+   "Delibird",
+   "Torterra"
   ]
  },
  {
@@ -2439,7 +2555,16 @@
    "Primarina statue",
    "Lampion",
    "Cofagrigus locker",
-   "Apple pie"
+   "Apple pie",
+   "Accessory case",
+   "Grand piano",
+   "Luminous heart",
+   "Special platter",
+   "Decorated tree",
+   "Presents",
+   "Festive wall decoration",
+   "Sleigh",
+   "Festive awning"
   ],
   "pokemon": [
    "Venusaur",
@@ -2675,7 +2800,12 @@
    "Slim information board",
    "Dangling streetlight",
    "Chain lamp",
-   "Cofagrigus locker"
+   "Cofagrigus locker",
+   "Industrial shelf",
+   "Accessory display",
+   "Poliwag incense",
+   "Countdown fireworks launcher",
+   "Jukebox"
   ],
   "pokemon": [
    "Magnemite",
@@ -2788,7 +2918,8 @@
    "Kingdra",
    "Feraligatr",
    "Doduo",
-   "Dodrio"
+   "Dodrio",
+   "Delibird"
   ]
  },
  {
@@ -2822,7 +2953,13 @@
    "Harp",
    "Windup Inkay",
    "Chimecho wind chime",
-   "Blender"
+   "Blender",
+   "Squeezy horn",
+   "Grand piano",
+   "Jukebox",
+   "Delibird clock",
+   "Countdown fireworks launcher",
+   "Ornamental stantler"
   ],
   "pokemon": [
    "Bellossom",
@@ -2892,7 +3029,9 @@
    "Sand bed",
    "Swim ring",
    "Big swim ring",
-   "Beach volleyball set"
+   "Beach volleyball set",
+   "Psyduck sticker",
+   "Slowpoke sticker"
   ],
   "pokemon": [
    "Magikarp",
@@ -2967,7 +3106,14 @@
    "Gyarados fountain",
    "Sand bed",
    "Beach volleyball set",
-   "Fun balloons"
+   "Fun balloons",
+   "Squeezy horn",
+   "Soft dice",
+   "Toy train set",
+   "Grand piano",
+   "Balloon art",
+   "Ornamental stantler",
+   "Sleigh"
   ],
   "pokemon": [
    "Pidgey",
@@ -3063,7 +3209,10 @@
    "Flowery table setting",
    "Flower garland",
    "Flower backpack",
-   "Wall plant"
+   "Wall plant",
+   "Torterra Bonsai",
+   "Flower sticker",
+   "Festive wall decoration"
   ],
   "pokemon": [
    "Ivysaur",
@@ -3118,7 +3267,9 @@
    "Bike",
    "Canoe",
    "Tires",
-   "Bottled ship"
+   "Bottled ship",
+   "Log seesaw",
+   "Sleigh"
   ],
   "pokemon": [
    "Charmeleon",
@@ -3326,7 +3477,14 @@
    "Pumpkin lantern tower",
    "Apple pie",
    "Harvest basket",
-   "Dipplin mixing bowl"
+   "Dipplin mixing bowl",
+   "Sweet table",
+   "Sweet seat",
+   "Sweet bed",
+   "Poliwag incense",
+   "Swampert squad rug",
+   "Presents",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Tyrogue",
@@ -3501,7 +3659,10 @@
    "Cofagrigus locker",
    "Trevenant streetlight",
    "Pumpkin lantern",
-   "Pumpkin lantern tower"
+   "Pumpkin lantern tower",
+   "Decorated tree",
+   "Jukebox",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Magnemite",
@@ -3567,7 +3728,8 @@
    "Mareanie",
    "Milcery",
    "Alcremie",
-   "Cresselia"
+   "Cresselia",
+   "Delibird"
   ]
  },
  {
@@ -3625,7 +3787,17 @@
    "Pearl streetlight",
    "Lampion",
    "Trevenant streetlight",
-   "Cooking utensils"
+   "Cooking utensils",
+   "Fitting room",
+   "Squeezy horn",
+   "Poke Toy",
+   "Toy train set",
+   "Log seesaw",
+   "Big photo cutout board",
+   "Partition",
+   "Partition shelves",
+   "Stocking",
+   "Delibird clock"
   ],
   "pokemon": [
    "Onix",
@@ -3668,7 +3840,8 @@
    "Tatsugiri Curly Form",
    "Hydrapple",
    "Fennekin",
-   "Braixen"
+   "Braixen",
+   "Delphox"
   ]
  },
  {
@@ -3752,7 +3925,16 @@
    "Starmie doll",
    "Sand bed",
    "Swim ring",
-   "Big swim ring"
+   "Big swim ring",
+   "Sweet seat",
+   "Sweet sofa",
+   "Sweet bed",
+   "Soft dice",
+   "Paper-chain wall decoration",
+   "Butterfree doll",
+   "Super spectacular balloons",
+   "Stocking",
+   "Sleigh"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -3842,7 +4024,8 @@
    "Model planet",
    "Music box",
    "Blender",
-   "Bubble machine"
+   "Bubble machine",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Drifblim",
@@ -3898,7 +4081,10 @@
    "Eerie statue",
    "Trevenant streetlight",
    "Pumpkin lantern",
-   "Pumpkin lantern tower"
+   "Pumpkin lantern tower",
+   "Slowpoke sticker",
+   "Meowth sticker",
+   "Gengar sticker"
   ],
   "pokemon": [
    "Drifloon",
@@ -4041,7 +4227,8 @@
    "Gyarados fountain",
    "Primarina statue",
    "Stone sign",
-   "Eerie statue"
+   "Eerie statue",
+   "Torterra Bonsai"
   ],
   "pokemon": [
    "Onix",
@@ -4233,7 +4420,13 @@
    "Gyarados fountain",
    "Bubble machine",
    "Cursola light",
-   "Ghost smoke projector"
+   "Ghost smoke projector",
+   "Fitting room",
+   "Magic box",
+   "Smoke machine",
+   "Poliwag incense",
+   "Delibird clock",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Parasect",
@@ -4298,7 +4491,8 @@
    "Malamar",
    "Bruxish",
    "Braixen",
-   "Cresselia"
+   "Cresselia",
+   "Delphox"
   ]
  },
  {
@@ -4349,7 +4543,26 @@
    "Café sign",
    "Restaurant sign",
    "Gift shop sign",
-   "Eerie statue"
+   "Eerie statue",
+   "Butterfree doll",
+   "Heart sticker",
+   "Star sticker",
+   "Sparkle sticker",
+   "Flower sticker",
+   "Exclamation mark sticker",
+   "Question mark sticker",
+   "Porygon sticker",
+   "Psyduck sticker",
+   "Slowpoke sticker",
+   "Meowth sticker",
+   "Drifloon sticker",
+   "Pikachu sticker",
+   "Gengar sticker",
+   "Hyper Beam sticker",
+   "Presents",
+   "Delibird clock",
+   "Ornamental stantler",
+   "Countdown fireworks launcher"
   ],
   "pokemon": [
    "Arcanine",
@@ -4485,7 +4698,20 @@
    "Eerie statue",
    "Trevenant streetlight",
    "Pumpkin lantern",
-   "Pumpkin lantern tower"
+   "Pumpkin lantern tower",
+   "Huge wall monitor",
+   "Tall wall monitor",
+   "Retro television",
+   "Dippy Cramorant",
+   "Butterfree doll",
+   "Super spectacular balloons",
+   "Big photo cutout board",
+   "Delibird clock",
+   "Festive wall decoration",
+   "Ornamental stantler",
+   "Sleigh",
+   "Festive awning",
+   "Decorated tree"
   ],
   "pokemon": [
    "Pidgey",
@@ -4593,7 +4819,12 @@
    "Fun balloons",
    "Eerie statue",
    "Dipplin mixing bowl",
-   "Cooking utensils"
+   "Cooking utensils",
+   "Balloon art",
+   "Dippy Cramorant",
+   "Log seesaw",
+   "Presents",
+   "Stocking"
   ],
   "pokemon": [
    "Koffing",
@@ -4690,7 +4921,11 @@
    "Music box",
    "Harp",
    "Standing frame",
-   "Cooking utensils"
+   "Cooking utensils",
+   "Wall-mounted shelf",
+   "Log seesaw",
+   "Partition",
+   "Partition shelves"
   ],
   "pokemon": [
    "Charmander",
@@ -4751,7 +4986,9 @@
    "Turtwig",
    "Grotle",
    "Fennekin",
-   "Braixen"
+   "Braixen",
+   "Torterra",
+   "Delphox"
   ]
  }
 ]

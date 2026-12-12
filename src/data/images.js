@@ -121,3 +121,41 @@ const ilesParCle = indexer(modulesIles)
 
 /** URL de l'icône d'une ressource d'Île Rêve, ou null. */
 export const urlSpriteIle = (cle) => (cle && ilesParCle.get(cle)) || null
+
+/*
+ * Les icônes des 18 types, celles de Pokémon Écarlate et Violet que Serebii montre sur ses
+ * fiches Pokopia (pokedex-sv/type/icon/<type>.png), nommées d'après nos clés (`electrik`).
+ */
+const modulesTypes = import.meta.glob('./sprites/types/*.webp', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+})
+const typesParCle = indexer(modulesTypes)
+
+/** URL de l'icône d'un type, d'après sa clé (`feu`, `tenebres`…), ou null. */
+export const urlIconeType = (cle) => (cle && typesParCle.get(cle)) || null
+
+/*
+ * Les visuels des événements (captures et annonces), nommés `<slug>-<n>.webp` : le slug de
+ * evenements.json sans ses apostrophes, puis le rang — le 1 sert de bannière.
+ */
+const modulesEvenements = import.meta.glob('./sprites/evenements/*.webp', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+})
+const imagesParEvenement = new Map()
+for (const [chemin, url] of Object.entries(modulesEvenements)) {
+  const m = cleDepuisChemin(chemin).match(/^(.*)-(\d+)$/)
+  if (!m) continue
+  if (!imagesParEvenement.has(m[1])) imagesParEvenement.set(m[1], [])
+  imagesParEvenement.get(m[1]).push({ rang: Number(m[2]), url })
+}
+
+/** Les visuels d'un événement, d'après son slug, bannière en tête ; [] s'il n'en a pas. */
+export const imagesEvenement = (slug) =>
+  (imagesParEvenement.get((slug || '').replace(/[^a-z0-9-]/g, '')) || [])
+    .slice()
+    .sort((a, b) => a.rang - b.rang)
+    .map((i) => i.url)

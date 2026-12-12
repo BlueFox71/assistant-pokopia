@@ -10,13 +10,13 @@ import './FilAriane.css'
 /** Les vues de premier niveau : leur adresse et leur nom dans le fil. */
 const VUES = {
   habitat: 'Habitat',
-  villes: 'Villes',
   preferences: 'Préférences',
   objets: 'Objets',
   methodes: 'Méthodes',
   recettes: 'Recettes',
   'iles-de-reve': 'Îles',
   pokedex: 'Pokédex',
+  evenements: 'Événements',
   construction: 'Construction',
   inspirations: 'Inspirations',
 }
@@ -53,9 +53,10 @@ function etapes(pathname, params, { habitats, nomsVilles }) {
     if (sim) fil.push({ libelle: sim.libelle, to: `/construction?sim=${sim.cle}` })
   }
 
-  if (vue === 'villes') {
+  // Le Pokédex filtré sur une ville : la ville en dernière étape, comme l'était la page Villes.
+  if (vue === 'pokedex' && !detail) {
     const ville = params.get('ville')
-    if (cleVilleValide(ville)) fil.push({ libelle: nomVille(nomsVilles, ville), to: `/villes?ville=${ville}` })
+    if (cleVilleValide(ville)) fil.push({ libelle: nomVille(nomsVilles, ville) })
   }
 
   if (vue === 'habitat') {

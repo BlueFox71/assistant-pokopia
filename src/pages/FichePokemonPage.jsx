@@ -3,15 +3,19 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Image, Modal, Select } from 'antd'
 import { ZoomInOutlined } from '@ant-design/icons'
 import BoutonPlans from '../components/BoutonPlans'
+import { BulleAliments, ListeAliments, MarqueGout } from '../components/Gout'
+import { MarqueSousLEau } from '../components/SousLEau'
+import { PastilleType } from '../components/PastilleType'
 import { BesoinsGrands, MarqueTaille } from '../components/Taille'
 import { ICONE_HABITAT, ICONE_VILLE, IconeNuage, IconeSpecialite } from '../components/Icones'
 import { VignetteObjet, VignettePokemon } from '../components/Vignette'
 import { urlSpriteObjet, urlSpritePokemon } from '../data/images'
 import {
-  FR_TYPE,
+  alimentsDe,
   comparerParNumero,
   frObjet,
   frPokemon,
+  goutDe,
   habitatDe,
   ileNuageUniquement,
   logeable,
@@ -35,6 +39,7 @@ import {
   vignetteHabitat,
 } from '../data/habitatsJeu'
 import { estGrand } from '../data/tailles'
+import { vaSousLEau } from '../data/sousLEau'
 import { FR_SOURCE_VILLE, VILLES, habitatsDeVille } from '../data/villes'
 import { habitatDuPokemon, useHabitats } from '../utils/habitatsStorage'
 import {
@@ -222,12 +227,30 @@ export default function FichePokemonPage() {
                     const I = ICONE_HABITAT[pokemonParNom.get(nom).habitat]
                     return I ? <I /> : null
                   })()}
-                  habitat {habitatDe(nom).toLowerCase()}
+                  environnement {habitatDe(nom).toLowerCase()}
                 </span>
+              </>
+            )}
+            {/* Le goût dit quoi lui donner à manger ; ses aliments sont dans l'infobulle et,
+                en entier, dans le bloc plus bas. */}
+            {goutDe(nom) && (
+              <>
+                {' · '}
+                <BulleAliments nom={nom}>
+                  <MarqueGout nom={nom} />
+                </BulleAliments>
               </>
             )}
             {' · '}
             <MarqueTaille nom={nom} />
+            {/* Seulement s'il plonge : « ne va pas sous l'eau » sur trois fiches sur quatre
+                ne dirait rien. */}
+            {vaSousLEau(nom) && (
+              <>
+                {' · '}
+                <MarqueSousLEau nom={nom} />
+              </>
+            )}
             {' · '}
             {/* Bouldeneu n'habite aucune ville : à sa place, l'Île-Nuage. */}
             {nuage ? (
@@ -237,7 +260,7 @@ export default function FichePokemonPage() {
               </span>
             ) : (
               <Link
-                to={`/villes?ville=${maVille}`}
+                to={`/pokedex?grouper=ville&ville=${maVille}`}
                 className={'marque-ville ville-' + maVille}
                 title="Voir tous les Pokémon de cette ville"
               >
@@ -258,13 +281,7 @@ export default function FichePokemonPage() {
                 <>
                   <span className="fiche-tags-intitule">Type</span>
                   {types.map((t) => (
-                    <span
-                      key={t}
-                      className="pastille"
-                      style={{ '--teinte': `var(--t-${t})`, '--teinte-fond': `var(--t-${t}-fond)` }}
-                    >
-                      {FR_TYPE[t] || t}
-                    </span>
+                    <PastilleType key={t} type={t} />
                   ))}
                 </>
               )}
@@ -330,8 +347,8 @@ export default function FichePokemonPage() {
       </header>
 
       {/* Réattribuer depuis la fiche : c'est ici qu'on se rend compte qu'un Pokémon n'est
-          pas dans la bonne ville — en lisant ses voisins de goût — et la page Villes
-          demandait d'y retourner pour le déplacer. */}
+          pas dans la bonne ville — en lisant ses voisins de goût — et le Pokédex demandait d'y
+          retourner pour le déplacer. */}
       <Modal
         title="Changer de ville"
         open={dialogueVille}
@@ -432,6 +449,20 @@ export default function FichePokemonPage() {
         </div>
       </section>
 
+      {/* L'autre moitié du confort, à côté des objets qu'on pose : ce qu'on lui sert. */}
+      {alimentsDe(nom).length > 0 && (
+        <section className="fiche-bloc">
+          <h2 className="etiquette">Ses aliments préférés</h2>
+          <p className="fiche-note">
+            {frPokemon(nom)} a le goût {goutDe(nom).toLowerCase()} : les aliments de ce goût
+            font monter son confort plus vite.
+          </p>
+          <div className="fiche-aliments">
+            <ListeAliments nom={nom} />
+          </div>
+        </section>
+      )}
+
       <section className="fiche-bloc">
         <h2 className="etiquette">
           Les {Math.min(APERCU, objets.length)} objets les plus utiles sur {objets.length}
@@ -468,7 +499,7 @@ export default function FichePokemonPage() {
           </h2>
           <p className="fiche-note">
             Nombre de préférences en commun avec {frPokemon(nom)}, parmi les Pokémon de sa
-            ville — un bon colocataire en partage beaucoup, et le même habitat.
+            ville — un bon colocataire en partage beaucoup, et le même environnement.
           </p>
           {memeVille.length ? (
             <div className="chips">
@@ -484,7 +515,7 @@ export default function FichePokemonPage() {
                   />
                   <span className="voisin-score">
                     {v.communes} préf. en commun
-                    {habitatDe(v.nom) === habitatDe(nom) ? ' · même habitat' : ''}
+                    {habitatDe(v.nom) === habitatDe(nom) ? ' · même environnement' : ''}
                   </span>
                 </div>
               ))}
@@ -498,13 +529,13 @@ export default function FichePokemonPage() {
       )}
 
       {/* Second choix, mais pas hors sujet : c'est là qu'on regarde quand la ville ne donne
-          personne, quitte à déplacer le Pokémon depuis la vue Villes. */}
+          personne, quitte à déplacer le Pokémon depuis le Pokédex groupé par ville. */}
       {ailleurs.length > 0 && (
         <section className="fiche-bloc">
           <h2 className="etiquette">Ailleurs sur l’île</h2>
           <p className="fiche-note">
             Les goûts les plus proches hors de {nomVille(nomsVilles, maVille)}. Il faudrait{' '}
-            <Link to={`/villes?ville=${maVille}`}>les réattribuer à cette ville</Link> pour les
+            <Link to="/pokedex?grouper=ville">les réattribuer à cette ville</Link> pour les
             faire cohabiter.
           </p>
           <div className="chips">
@@ -522,7 +553,7 @@ export default function FichePokemonPage() {
                 />
                 <span className="voisin-score">
                   {v.communes} préf. en commun
-                  {habitatDe(v.nom) === habitatDe(nom) ? ' · même habitat' : ''}
+                  {habitatDe(v.nom) === habitatDe(nom) ? ' · même environnement' : ''}
                 </span>
               </div>
             ))}

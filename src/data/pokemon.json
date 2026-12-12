@@ -87,6 +87,9 @@
   "specialites": [
    "Arrosage",
    "Nettoyage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -149,6 +152,10 @@
   "specialites": [
    "Fertilisation",
    "Broyage"
+  ],
+  "types": [
+   "plante",
+   "dragon"
   ]
  },
  {
@@ -161,6 +168,10 @@
   "gout": "sour",
   "specialites": [
    "Fertilisation"
+  ],
+  "types": [
+   "plante",
+   "dragon"
   ]
  },
  {
@@ -334,6 +345,10 @@
   "gout": "bitter",
   "specialites": [
    "Recherche"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -493,6 +508,9 @@
   "specialites": [
    "Animation",
    "Troc"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -506,6 +524,10 @@
   "specialites": [
    "Rangement",
    "Téléportation"
+  ],
+  "types": [
+   "eau",
+   "psy"
   ]
  },
  {
@@ -519,6 +541,9 @@
   "specialites": [
    "Coupe de bois",
    "Troc"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -612,6 +637,10 @@
   "gout": "spicy",
   "specialites": [
    "Coupe de bois"
+  ],
+  "types": [
+   "eau",
+   "tenebres"
   ]
  },
  {
@@ -783,6 +812,9 @@
   "gout": "sweet",
   "specialites": [
    "Coupe de bois"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -795,6 +827,10 @@
   "gout": "dry",
   "specialites": [
    "Électrification"
+  ],
+  "types": [
+   "eau",
+   "electrik"
   ]
  },
  {
@@ -903,6 +939,10 @@
   "specialites": [
    "Nettoyage",
    "Désordre"
+  ],
+  "types": [
+   "eau",
+   "glace"
   ]
  },
  {
@@ -981,6 +1021,9 @@
   "gout": "bitter",
   "specialites": [
    "Construction"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -993,6 +1036,10 @@
   "gout": "sweet",
   "specialites": [
    "Fertilisation"
+  ],
+  "types": [
+   "eau",
+   "roche"
   ]
  },
  {
@@ -1070,6 +1117,10 @@
   "specialites": [
    "Construction",
    "Broyage"
+  ],
+  "types": [
+   "eau",
+   "tenebres"
   ]
  },
  {
@@ -1116,6 +1167,9 @@
   "specialites": [
    "Coupe de bois",
    "Broyage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -1232,6 +1286,22 @@
   ]
  },
  {
+  "en": "Delibird",
+  "fr": "Cadoizo",
+  "numero": "015",
+  "habitat": "Cool",
+  "sprite": "225",
+  "types": [
+   "glace",
+   "vol"
+  ],
+  "dex": "evenement",
+  "gout": "sour",
+  "specialites": [
+   "Stockage"
+  ]
+ },
+ {
   "en": "Delphox",
   "fr": "Goupelin",
   "numero": "017",
@@ -1240,7 +1310,13 @@
    "feu",
    "psy"
   ],
-  "dex": "declic"
+  "dex": "declic",
+  "habitat": "Warm",
+  "gout": "bitter",
+  "specialites": [
+   "Combustion",
+   "Rangement"
+  ]
  },
  {
   "en": "Dhelmise",
@@ -1253,6 +1329,10 @@
   "specialites": [
    "Fertilisation",
    "Désordre"
+  ],
+  "types": [
+   "spectre",
+   "plante"
   ]
  },
  {
@@ -1281,6 +1361,10 @@
   "specialites": [
    "Fertilisation",
    "Recyclage"
+  ],
+  "types": [
+   "plante",
+   "dragon"
   ]
  },
  {
@@ -1408,6 +1492,10 @@
   "specialites": [
    "Broyage",
    "Aplanissement"
+  ],
+  "types": [
+   "eau",
+   "roche"
   ]
  },
  {
@@ -1703,6 +1791,10 @@
   "specialites": [
    "Fertilisation",
    "Téléportation"
+  ],
+  "types": [
+   "plante",
+   "psy"
   ]
  },
  {
@@ -1765,6 +1857,9 @@
   "gout": "sweet",
   "specialites": [
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -1793,6 +1888,9 @@
   "specialites": [
    "Coupe de bois",
    "Broyage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -1820,6 +1918,9 @@
   "gout": "sour",
   "specialites": [
    "Animation"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -1849,6 +1950,10 @@
   "specialites": [
    "Fertilisation",
    "Vol"
+  ],
+  "types": [
+   "plante",
+   "dragon"
   ]
  },
  {
@@ -1877,6 +1982,9 @@
   "specialites": [
    "Troc",
    "Construction"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -1937,6 +2045,10 @@
   "specialites": [
    "Recherche",
    "Combustion"
+  ],
+  "types": [
+   "eau",
+   "spectre"
   ]
  },
  {
@@ -1950,6 +2062,10 @@
   "specialites": [
    "Recherche",
    "Combustion"
+  ],
+  "types": [
+   "eau",
+   "spectre"
   ]
  },
  {
@@ -2060,6 +2176,10 @@
   "specialites": [
    "Arrosage",
    "Troc"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -2073,6 +2193,10 @@
   "specialites": [
    "Arrosage",
    "Troc"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -2277,6 +2401,10 @@
   "specialites": [
    "Recyclage",
    "Coupe de bois"
+  ],
+  "types": [
+   "insecte",
+   "eau"
   ]
  },
  {
@@ -2321,6 +2449,10 @@
   "specialites": [
    "Animation",
    "Rangement"
+  ],
+  "types": [
+   "spectre",
+   "plante"
   ]
  },
  {
@@ -2331,7 +2463,13 @@
   "types": [
    "fee"
   ],
-  "dex": "declic"
+  "dex": "declic",
+  "habitat": "Bright",
+  "gout": "spicy",
+  "specialites": [
+   "Recherche",
+   "Broyage"
+  ]
  },
  {
   "en": "Graveler",
@@ -2673,6 +2811,10 @@
   "gout": "sweet",
   "specialites": [
    "Fertilisation"
+  ],
+  "types": [
+   "plante",
+   "vol"
   ]
  },
  {
@@ -2685,6 +2827,9 @@
   "gout": "sweet",
   "specialites": [
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -2698,6 +2843,10 @@
   "specialites": [
    "Troc",
    "Recyclage"
+  ],
+  "types": [
+   "plante",
+   "dragon"
   ]
  },
  {
@@ -2742,6 +2891,10 @@
   "specialites": [
    "Rangement",
    "Téléportation"
+  ],
+  "types": [
+   "tenebres",
+   "psy"
   ]
  },
  {
@@ -2771,6 +2924,10 @@
   "specialites": [
    "Recherche",
    "Combustion"
+  ],
+  "types": [
+   "eau",
+   "spectre"
   ]
  },
  {
@@ -2784,6 +2941,10 @@
   "specialites": [
    "Recherche",
    "Combustion"
+  ],
+  "types": [
+   "eau",
+   "spectre"
   ]
  },
  {
@@ -2812,7 +2973,11 @@
   "specialites": [
    "Désordre"
   ],
-  "gout": "sweet"
+  "gout": "sweet",
+  "types": [
+   "acier",
+   "psy"
+  ]
  },
  {
   "en": "Jolteon",
@@ -2840,6 +3005,10 @@
   "specialites": [
    "Fertilisation",
    "Désordre"
+  ],
+  "types": [
+   "plante",
+   "vol"
   ]
  },
  {
@@ -2885,6 +3054,10 @@
   "specialites": [
    "Arrosage",
    "Désordre"
+  ],
+  "types": [
+   "eau",
+   "dragon"
   ]
  },
  {
@@ -2988,6 +3161,10 @@
   "specialites": [
    "Électrification",
    "Arrosage"
+  ],
+  "types": [
+   "eau",
+   "electrik"
   ]
  },
  {
@@ -3177,6 +3354,9 @@
   "specialites": [
    "Animation",
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -3189,6 +3369,9 @@
   "gout": "sweet",
   "specialites": [
    "Animation"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -3374,6 +3557,10 @@
   "specialites": [
    "Rangement",
    "Téléportation"
+  ],
+  "types": [
+   "tenebres",
+   "psy"
   ]
  },
  {
@@ -3387,6 +3574,9 @@
   "specialites": [
    "Troc",
    "Animation"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -3399,6 +3589,10 @@
   "gout": "bitter",
   "specialites": [
    "Recyclage"
+  ],
+  "types": [
+   "poison",
+   "eau"
   ]
  },
  {
@@ -3460,6 +3654,10 @@
   "specialites": [
    "Arrosage",
    "Construction"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -3615,6 +3813,9 @@
   "specialites": [
    "Arrosage",
    "Animation"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -3736,7 +3937,10 @@
   "specialites": [
    "Gloutonnerie"
   ],
-  "gout": "spicy"
+  "gout": "spicy",
+  "types": [
+   "normal"
+  ]
  },
  {
   "en": "Mr. Mime",
@@ -3765,6 +3969,9 @@
   "gout": "dry",
   "specialites": [
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4082,6 +4289,9 @@
   "gout": "sour",
   "specialites": [
    "Troc"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4175,6 +4385,9 @@
   "gout": "bitter",
   "specialites": [
    "Électrification"
+  ],
+  "types": [
+   "electrik"
   ]
  },
  {
@@ -4297,6 +4510,9 @@
   "specialites": [
    "Animation",
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4355,6 +4571,10 @@
   "specialites": [
    "Animation",
    "Nettoyage"
+  ],
+  "types": [
+   "eau",
+   "fee"
   ]
  },
  {
@@ -4383,7 +4603,10 @@
   "specialites": [
    "Expertise"
   ],
-  "gout": "dry"
+  "gout": "dry",
+  "types": [
+   "plante"
+  ]
  },
  {
   "en": "Psyduck",
@@ -4410,6 +4633,10 @@
   "gout": "sweet",
   "specialites": [
    "Animation"
+  ],
+  "types": [
+   "spectre",
+   "plante"
   ]
  },
  {
@@ -4594,7 +4821,11 @@
   "specialites": [
    "Recherche"
   ],
-  "gout": "sour"
+  "gout": "sour",
+  "types": [
+   "tenebres",
+   "spectre"
+  ]
  },
  {
   "en": "Scizor",
@@ -4654,6 +4885,9 @@
   "specialites": [
    "Arrosage",
    "Désordre"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4699,6 +4933,10 @@
   "specialites": [
    "Broyage",
    "Nettoyage"
+  ],
+  "types": [
+   "eau",
+   "tenebres"
   ]
  },
  {
@@ -4712,6 +4950,9 @@
   "specialites": [
    "Nettoyage",
    "Désordre"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4724,6 +4965,9 @@
   "gout": "sour",
   "specialites": [
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4736,6 +4980,9 @@
   "gout": "dry",
   "specialites": [
    "Arrosage"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -4764,6 +5011,10 @@
   "gout": "dry",
   "specialites": [
    "Fertilisation"
+  ],
+  "types": [
+   "plante",
+   "vol"
   ]
  },
  {
@@ -4982,6 +5233,10 @@
   "specialites": [
    "Téléportation",
    "Rangement"
+  ],
+  "types": [
+   "eau",
+   "psy"
   ]
  },
  {
@@ -4994,6 +5249,9 @@
   "gout": "bitter",
   "specialites": [
    "Téléportation"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -5023,6 +5281,10 @@
   "gout": "bitter",
   "specialites": [
    "DJ"
+  ],
+  "types": [
+   "electrik",
+   "normal"
   ]
  },
  {
@@ -5036,6 +5298,10 @@
   "specialites": [
    "Électrification",
    "Aplanissement"
+  ],
+  "types": [
+   "sol",
+   "electrik"
   ]
  },
  {
@@ -5110,6 +5376,10 @@
   "specialites": [
    "Construction",
    "Aplanissement"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -5168,6 +5438,10 @@
   "gout": "sour",
   "specialites": [
    "Troc"
+  ],
+  "types": [
+   "dragon",
+   "eau"
   ]
  },
  {
@@ -5180,6 +5454,10 @@
   "gout": "sweet",
   "specialites": [
    "Troc"
+  ],
+  "types": [
+   "dragon",
+   "eau"
   ]
  },
  {
@@ -5192,6 +5470,10 @@
   "gout": "spicy",
   "specialites": [
    "Troc"
+  ],
+  "types": [
+   "dragon",
+   "eau"
   ]
  },
  {
@@ -5296,7 +5578,13 @@
    "plante",
    "sol"
   ],
-  "dex": "declic"
+  "dex": "declic",
+  "habitat": "Humid",
+  "gout": "dry",
+  "specialites": [
+   "Fertilisation",
+   "Aplanissement"
+  ]
  },
  {
   "en": "Totodile",
@@ -5308,6 +5596,9 @@
   "gout": "spicy",
   "specialites": [
    "Coupe de bois"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -5321,6 +5612,10 @@
   "specialites": [
    "Recyclage",
    "Construction"
+  ],
+  "types": [
+   "poison",
+   "eau"
   ]
  },
  {
@@ -5367,6 +5662,10 @@
   "specialites": [
    "Électrification",
    "Animation"
+  ],
+  "types": [
+   "electrik",
+   "poison"
   ]
  },
  {
@@ -5537,6 +5836,10 @@
   "specialites": [
    "Rangement",
    "Téléportation"
+  ],
+  "types": [
+   "eau",
+   "psy"
   ]
  },
  {
@@ -5826,6 +6129,10 @@
   "specialites": [
    "Recherche",
    "Aplanissement"
+  ],
+  "types": [
+   "eau",
+   "sol"
   ]
  },
  {
@@ -5854,6 +6161,9 @@
   "gout": "dry",
   "specialites": [
    "Aplanissement"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {
@@ -5866,6 +6176,10 @@
   "gout": "bitter",
   "specialites": [
    "Recyclage"
+  ],
+  "types": [
+   "insecte",
+   "eau"
   ]
  },
  {
@@ -5896,6 +6210,9 @@
   "specialites": [
    "Aplanissement",
    "Recherche"
+  ],
+  "types": [
+   "eau"
   ]
  },
  {

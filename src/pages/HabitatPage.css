@@ -55,7 +55,7 @@
 /* ---- les habitats rangés par ville ---- */
 
 /* Même dessin que les sections de la page Villes, redéclaré ici : leur feuille n'est pas
-   chargée sur cet onglet (cf. la note des bascules dans VillesPage.css). */
+   chargée sur cet onglet (les bascules sont redéclarées localement pour la même raison). */
 .groupe-ville { margin: 0 0 30px; padding: 14px 0 0; border-top: 2px solid var(--teinte); }
 /* Les enclos mixtes n'ont pas de ville, donc pas de teinte : le liseré reste neutre. */
 .groupe-ville.melees { --teinte: var(--line-strong); }
@@ -360,20 +360,6 @@
   text-transform: uppercase;
 }
 
-/* Les aliments du goût, dans l'infobulle d'un colocataire : deux colonnes, pour qu'une
-   douzaine d'entrées ne fasse pas une bulle plus haute que la fiche. */
-.bulle-large { max-width: 380px; }
-.bulle-aliments ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2px 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.bulle-aliments li { display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 1.3; }
-.bulle-aliments img { flex: 0 0 auto; width: 22px; height: 22px; object-fit: contain; }
-
 /* ---- lot minimal ---- */
 /* Liseré d'accent, comme les objets : c'est une réponse, pas un filtre de plus. */
 .lot-minimal {
@@ -456,7 +442,7 @@
 .bandeau-ambiance .marque-habitat svg { font-size: 12px; }
 
 /* Le générateur d'habitat ouvert depuis la fiche (cf. ConstructionPage.css). */
-.dialogue-generateur .note-source { font-size: 12.5px; color: var(--ink-3); margin: 18px 0 0; max-width: 88ch; }
+.dialogue-generateur .note-source { font-size: 12.5px; color: var(--ink-3); margin: 18px 0 0; }
 .pied-generateur { display: flex; gap: 14px; justify-content: flex-end; align-items: center; margin: 0; }
 
 /* Les dimensions enregistrées au générateur, sous son bouton : un clic le rouvre. Elles

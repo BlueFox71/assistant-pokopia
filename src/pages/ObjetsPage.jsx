@@ -1,4 +1,4 @@
-import { Fragment, useDeferredValue, useMemo, useState } from 'react'
+import { useDeferredValue, useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Input, Segmented, Select } from 'antd'
 import { ICONE_CATEGORIE, IconeCadre } from '../components/Icones'
@@ -13,7 +13,7 @@ import {
   prefParSlug,
   prefsParObjet,
 } from '../data'
-import { DEBUTS_GROUPE, FR_TYPE_OBJET, TYPES_OBJET, estMural } from '../data/categories'
+import { FR_TYPE_OBJET, GROUPE_TYPE_OBJET, TYPES_OBJET, estMural } from '../data/categories'
 import {
   FR_PERSONNALISATION,
   nbPersonnalisables,
@@ -323,7 +323,12 @@ export default function ObjetsPage() {
               })),
             ]}
           />
-          <Segmented options={TRIS} value={tri} onChange={setTri} size="large" />
+          <span className="tri-groupe">
+            <span className="tri-libelle" id="tri-objets">
+              Trié par
+            </span>
+            <Segmented options={TRIS} value={tri} onChange={setTri} size="large" aria-labelledby="tri-objets" />
+          </span>
           <span className="statut">{liste.length} objets</span>
         </div>
       </div>
@@ -338,27 +343,27 @@ export default function ObjetsPage() {
           >
             Tous les types <b>{murSeul ? nbMuraux : objets.length + FABRIQUES.length}</b>
           </button>
-          {/* Quatre groupes séparés d'un trait : les meubles, ce qui se collectionne, ce qui
-              sert à fabriquer, ce qui sert à construire (cf. TYPES_OBJET). */}
+          {/* Une couleur par groupe de types — meubles, collection, fabrication, construction
+              (cf. GROUPE_TYPE_OBJET) : elle tient lieu de séparateur entre les groupes. */}
           {TYPES_OBJET.map((t) => {
             const IconeCat = ICONE_CATEGORIE[t]
             return (
-              <Fragment key={t}>
-                {DEBUTS_GROUPE.has(t) && <span className="separateur-bascules" aria-hidden="true" />}
-                <button
-                  type="button"
-                  className="bascule teintee"
-                  style={{ '--teinte': `var(--c-${t})`, '--teinte-fond': `var(--c-${t}-fond)` }}
-                  aria-pressed={type === t}
-                  onClick={() => setType(type === t ? null : t)}
-                >
-                  <IconeCat />
-                  {FR_TYPE_OBJET[t]} <b>{parType[t] || 0}</b>
-                </button>
-              </Fragment>
+              <button
+                key={t}
+                type="button"
+                className="bascule teintee"
+                style={{
+                  '--teinte': `var(--g-${GROUPE_TYPE_OBJET[t]})`,
+                  '--teinte-fond': `var(--g-${GROUPE_TYPE_OBJET[t]}-fond)`,
+                }}
+                aria-pressed={type === t}
+                onClick={() => setType(type === t ? null : t)}
+              >
+                <IconeCat />
+                {FR_TYPE_OBJET[t]} <b>{parType[t] || 0}</b>
+              </button>
             )
           })}
-          <span className="separateur-bascules" aria-hidden="true" />
           <button
             type="button"
             className="bascule"

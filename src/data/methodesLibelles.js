@@ -26,6 +26,17 @@ const FR_AUTRE = {
   'after first getting paint': 'Après la première peinture',
   'appraise a lost relic': 'Faire estimer une Relique',
   'find a fossil for the first time': 'Trouver un premier fossile',
+  // Des lieux : l'île de la peluche Cupcanaille, le bassin du DLC 1.
+  'sweet dream island': 'Île Rêve de friandises',
+  'bubbly basin': 'Fonds Bulleux',
+  'bubbly basin depths': 'Profondeurs des Fonds Bulleux',
+  "bubbly basin - bill's house in north": 'Fonds Bulleux, maison de Léo au nord',
+  'in the shop': 'Boutique',
+  'in hidden room found with neo dowsing machine after completing pokédex':
+    'Pièce cachée, Pokédex complété',
+  'after befriending articuno, zapdos & moltres': 'Amitié avec Artikodin, Électhor et Sulfura',
+  'after befriending raikou, entei & suicune': 'Amitié avec Raikou, Entei et Suicune',
+  'befriend jirachi': 'Amitié avec Jirachi',
 }
 
 /** Le libellé d'une source. `nomVille(cle)` donne le nom affiché d'une ville. */
@@ -43,6 +54,9 @@ export function libelleSource(s, nomVille) {
       return `${s.zone === 'fonds-bulleux' ? 'Pokédex du bassin' : 'Pokédex'} : ${s.niveau} enregistrés`
     case 'autre': {
       if (s.zone && /\(Item\)/i.test(s.texte)) return `Trouvée à ${nomVille(s.zone)}`
+      // Le Pokédex de Déclic Déco (DLC 2), « Dazzling » chez Serebii : 20 entrées, des paliers de 5.
+      const declic = /^Obtain (\d+) Pokémon in Pokédex \(Dazzling\)$/i.exec(s.texte)
+      if (declic) return `Pokédex Déclic : ${declic[1]} enregistrés`
       return FR_AUTRE[s.texte.toLowerCase()] || s.texte
     }
     case 'remous':

@@ -1,14 +1,14 @@
 import { Fragment, useCallback, useDeferredValue, useMemo, useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import { Checkbox, Input, Modal, Popconfirm, Segmented, Select, Slider, Tooltip } from 'antd'
+import { Checkbox, Input, Modal, Popconfirm, Segmented, Select, Slider } from 'antd'
 import Aide from '../components/Aide'
 import GenerateurHabitat from '../components/GenerateurHabitat'
 import BoutonPlans from '../components/BoutonPlans'
 import PlanDeVille from '../components/PlanDeVille'
 import CarteHabitat from '../components/CarteHabitat'
+import { BulleAliments, MarqueGout } from '../components/Gout'
 import {
   ICONE_CATEGORIE,
-  ICONE_GOUT,
   ICONE_HABITAT,
   ICONE_VILLE,
   IconeCadre,
@@ -17,20 +17,17 @@ import {
 import ProgressionVilles from '../components/ProgressionVilles'
 import { BesoinsGrands, MarqueTaille } from '../components/Taille'
 import { VignetteObjet, VignettePokemon } from '../components/Vignette'
-import { urlSpriteAliment, urlSpritePokemon } from '../data/images'
+import { urlSpritePokemon } from '../data/images'
 import {
   FR_CATEGORIE,
   MAX_COLOCATAIRES,
-  alimentsDe,
   amateursDe,
   comparerParNumero,
   compatibilite,
   compatibiliteAvec,
   completerLot,
-  frAliment,
   frObjet,
   frPokemon,
-  goutBrutDe,
   goutDe,
   habitatDe,
   logeable,
@@ -846,7 +843,7 @@ function SelecteurPokemon({
             .map(([cle, noms]) => `${nomVille(nomsVilles, cle)} (${noms.map(frPokemon).join(', ')})`)
             .join(', ')}
           . Un enclos se pose dans une seule ville : il faudra y déplacer les autres, depuis
-          leur fiche ou la page Villes.
+          leur fiche ou le Pokédex groupé par ville.
         </p>
       )}
 
@@ -996,8 +993,8 @@ function SelecteurPokemon({
                 <strong>{frPokemon(suggestion.nom)}</strong>
                 <span className="suggestion-raison">
                   {suggestion.memeHabitat
-                    ? `même habitat idéal (${habitatDe(suggestion.nom).toLowerCase()})`
-                    : `habitat ${habitatDe(suggestion.nom).toLowerCase() || 'inconnu'}`}
+                    ? `même environnement (${habitatDe(suggestion.nom).toLowerCase()})`
+                    : `environnement ${habitatDe(suggestion.nom).toLowerCase() || 'inconnu'}`}
                   {` · ${suggestion.score} % de compatibilité`}
                   {` · ${nomVille(nomsVilles, cleVilleDe(attributions, suggestion.nom))}`}
                   {suggestion.memeVille ? ' (même ville)' : ''}
@@ -1275,7 +1272,7 @@ function VueHabitat({
                       {/* Le goût préféré décide des aliments à offrir : c'est l'autre moitié
                           du confort, à côté des objets qu'on pose. Les aliments eux-mêmes
                           sont dans l'infobulle de la fiche. */}
-                      {goutDe(nom) && <MarqueGout nom={nom} />}
+                      {goutDe(nom) && <MarqueGout nom={nom} className="colocataire-gout" />}
                       {/* Un grand Pokémon change la maison : porte, passages, lit. */}
                       <MarqueTaille nom={nom} className="colocataire-taille" />
                       {specialitesDe(nom).length > 0 && (
@@ -1628,12 +1625,17 @@ function VueHabitat({
               />
               <span className="reglage-taille-maxi" aria-hidden="true" />
             </div>
-            <Segmented
-              options={TRIS_OBJETS}
-              value={triObjets}
-              onChange={setTriObjets}
-              aria-label="Trier les objets"
-            />
+            <span className="tri-groupe">
+              <span className="tri-libelle" id="tri-objets-habitat">
+                Trié par
+              </span>
+              <Segmented
+                options={TRIS_OBJETS}
+                value={triObjets}
+                onChange={setTriObjets}
+                aria-labelledby="tri-objets-habitat"
+              />
+            </span>
           </div>
         </div>
         <p className="confort">
@@ -1672,7 +1674,6 @@ function VueHabitat({
 
 /* ========================================================= petits blocs */
 
-/** Le goût préféré d'un colocataire, sur le gabarit des marques d'habitat et de ville. */
 /**
  * L'ambiance que réclame un colocataire (humide, sombre…), au-dessus de son goût : les deux
  * disent ce qu'il faut à l'enclos, l'un par le décor, l'autre par l'assiette.
@@ -1683,10 +1684,10 @@ function MarqueHabitat({ nom }) {
   return (
     <span
       className={'colocataire-habitat marque-habitat hab-' + cle}
-      title="Habitat idéal : l’ambiance que l’enclos doit offrir pour que ce Pokémon s’y plaise"
+      title="Environnement idéal : l’ambiance que l’enclos doit offrir pour que ce Pokémon s’y plaise"
     >
       {IconeH && <IconeH />}
-      habitat {habitatDe(nom).toLowerCase()}
+      environnement {habitatDe(nom).toLowerCase()}
     </span>
   )
 }
@@ -1736,52 +1737,6 @@ function BandeauAmbiance({ groupe }) {
       ))}{' '}
       — un même enclos n’en offre qu’une.
     </p>
-  )
-}
-
-function MarqueGout({ nom }) {
-  const cle = goutBrutDe(nom)
-  const IconeG = ICONE_GOUT[cle]
-  return (
-    <span className={'colocataire-gout marque-gout gout-' + cle} title="Goût préféré : les aliments de ce goût font monter son confort plus vite">
-      {IconeG && <IconeG />}
-      goût {goutDe(nom).toLowerCase()}
-    </span>
-  )
-}
-
-/**
- * Au survol d'un colocataire, les aliments de son goût : la réponse à « que lui donner ? ».
- * Dans la fiche elle-même, une douzaine d'images chargeait trop une ligne qui n'en demande
- * qu'une ; l'infobulle les nomme en plus. Sans goût connu, pas d'infobulle du tout.
- */
-function BulleAliments({ nom, children }) {
-  const liste = alimentsDe(nom)
-  if (!liste.length) return children
-  return (
-    <Tooltip
-      title={
-        <div className="bulle-aliments">
-          <span className="bulle-tete">
-            <strong>À offrir à {frPokemon(nom)}</strong>
-            <span className="bulle-en">aliments au goût {goutDe(nom).toLowerCase()}</span>
-          </span>
-          <ul>
-            {liste.map((aliment) => (
-              <li key={aliment.en}>
-                <img src={urlSpriteAliment(aliment.sprite)} alt="" width="22" height="22" />
-                {frAliment(aliment)}
-              </li>
-            ))}
-          </ul>
-        </div>
-      }
-      mouseEnterDelay={0.25}
-      placement="bottom"
-      classNames={{ root: 'bulle-objet bulle-large' }}
-    >
-      {children}
-    </Tooltip>
   )
 }
 

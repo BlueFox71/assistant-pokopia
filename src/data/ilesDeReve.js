@@ -98,8 +98,7 @@ export const PELUCHES = [
   {
     cle: 'papilusion',
     objet: 'Butterfree doll',
-    // Nom de notre fait : aucune source française ne nomme encore cette île (déc. 2026).
-    ile: 'Île Rêve de Papilusion',
+    ile: 'Île Rêve de friandises',
     dlc: true,
     legendaire: 'Cresselia',
     ressources: [

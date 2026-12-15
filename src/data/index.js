@@ -18,6 +18,7 @@ import pokemonBruts from './pokemon.json'
 import alimentsBruts from './aliments.json'
 import evenementsBruts from './evenements.json'
 import evenementsTextes from './evenements-textes.json'
+import evenementsAnnonces from './evenements-annonces.json'
 
 /** Nombre maximum de colocataires d'un même habitat. */
 export const MAX_COLOCATAIRES = 4
@@ -108,10 +109,15 @@ export const objets = [
  */
 // Chaque événement reçoit sa description et ses conditions (evenements-textes.json, écrit à
 // la main) : l'importeur Serebii réécrit evenements.json, pas ces textes.
-export const evenements = evenementsBruts.evenements.map((e) => ({
-  ...e,
-  ...evenementsTextes.evenements[e.slug],
-}))
+// S'y ajoutent les événements à venir que Serebii ne liste pas encore
+// (evenements-annonces.json) : sans dates ni objets, marqués `prochainement`.
+export const evenements = [
+  ...evenementsBruts.evenements.map((e) => ({
+    ...e,
+    ...evenementsTextes.evenements[e.slug],
+  })),
+  ...evenementsAnnonces.evenements.filter((a) => !evenementsBruts.evenements.some((e) => e.slug === a.slug)),
+]
 /** nom anglais d'objet -> l'événement qui l'a introduit. */
 export const evenementParObjet = new Map(
   evenements.flatMap((e) => e.objets.map((nom) => [nom, e])),

@@ -1,0 +1,26 @@
+{
+ "_lisezMoi": "Tailles relevées en jeu par nos soins, pour les Pokémon que le planificateur pokopia-planner ne classe pas encore (DLC récent…). Même valeurs que tailles.json : `grand` (2×2) ou `normal` (1 case). Elles priment sur tailles.json ; scripts/importer-tailles.mjs ne touche pas à ce fichier, mais signale tout désaccord avec la source.",
+ "tailles": {
+  "Alcremie": "normal",
+  "Braixen": "normal",
+  "Butterfree": "grand",
+  "Caterpie": "normal",
+  "Cresselia": "grand",
+  "Delcatty": "grand",
+  "Delibird": "normal",
+  "Delphox": "grand",
+  "Dodrio": "grand",
+  "Doduo": "normal",
+  "Fennekin": "normal",
+  "Granbull": "grand",
+  "Grotle": "grand",
+  "Lilligant": "normal",
+  "Metapod": "normal",
+  "Milcery": "normal",
+  "Petilil": "normal",
+  "Skitty": "normal",
+  "Snubbull": "normal",
+  "Torterra": "grand",
+  "Turtwig": "normal"
+ }
+}

@@ -3,7 +3,11 @@
  * Pokémon occupe 2×2 cases. Il lui faut une porte de 2 cases de large, des passages de
  * 2 cases jusqu'à son lit, un grand lit, et il ne loge pas dans une chambre.
  */
-import fichier from './tailles.json'
+import importees from './tailles.json'
+import complement from './tailles-complement.json'
+
+/** Les tailles importées, complétées (et corrigées) par nos relevés en jeu. */
+const fichier = { tailles: { ...importees.tailles, ...complement.tailles } }
 
 /** Les tailles, avec leur libellé ; `inconnue` : pas encore relevée. */
 export const TAILLES = [

@@ -2,6 +2,7 @@ import { Fragment, useEffect, useLayoutEffect, useRef } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Image, Tooltip } from 'antd'
 import { CloseOutlined } from '@ant-design/icons'
+import { IconeEtoile } from '../components/Icones'
 import { VignetteObjet, VignettePokemon } from '../components/Vignette'
 import { evenements, frObjet, frPokemon, pokemon, spriteObjet, spritePokemon } from '../data'
 import { imagesEvenement, urlSpriteObjet, urlSpritePokemon } from '../data/images'
@@ -37,6 +38,7 @@ function periodesAffichees(periodes) {
  * janvier 2027 » quand il déborde, « Avril 2026 · septembre 2026 » quand il revient.
  */
 function libelleMois(periodes) {
+  if (!periodes.length) return 'Prochainement'
   const mois = []
   for (const p of periodes) {
     const debut = MOIS.format(date(p.debut))
@@ -55,14 +57,30 @@ function libelleDates(p) {
   return `du ${debut} au ${premier(JOUR_AN.format(date(p.fin)))}`
 }
 
-/** En cours, à venir ou terminé, d'après la date du jour et toutes les périodes. */
+/**
+ * En cours, à venir ou terminé, d'après la date du jour et toutes les périodes ;
+ * « prochainement » quand l'événement est attendu sans date annoncée.
+ */
 function statut(periodes, aujourdhui) {
+  if (!periodes.length) return 'prochainement'
   if (periodes.some((p) => p.debut <= aujourdhui && aujourdhui <= p.fin)) return 'en-cours'
   if (periodes.some((p) => p.debut > aujourdhui)) return 'a-venir'
   return 'termine'
 }
 
-const FR_STATUT = { 'en-cours': 'En cours', 'a-venir': 'À venir', termine: 'Terminé' }
+const FR_STATUT = { 'en-cours': 'En cours', 'a-venir': 'À venir', termine: 'Terminé', prochainement: 'Prochainement' }
+
+/** « Du 11 décembre au 10 janvier 2027 », ou, sans dates annoncées, quand on l'attend. */
+const libelleDatesEvenement = (e) =>
+  e.periodes.length
+    ? majuscule(periodesAffichees(e.periodes).map(libelleDates).join(', puis '))
+    : `Dates non annoncées${e.attendu ? ` — attendu ${e.attendu}` : ''}`
+
+/** Le sprite du Pokémon d'un événement, ou null s'il n'est pas encore dans notre Pokédex. */
+const spriteVedette = (e) => {
+  const nom = e.nouveaux?.[0] || enParFr.get(e.pokemon)
+  return nom ? urlSpritePokemon(spritePokemon(nom)) : null
+}
 
 const JOUR_MS = 86_400_000
 const MOIS_COURT = new Intl.DateTimeFormat('fr-FR', { month: 'short', timeZone: 'UTC' })
@@ -189,13 +207,15 @@ function BulleEvenement({ e, etat }) {
       </span>
       <p className="bulle-evenement-dates">
         <span className={'evenement-statut ' + etat}>{FR_STATUT[etat]}</span>
-        {majuscule(periodesAffichees(e.periodes).map(libelleDates).join(', puis '))}
+        {libelleDatesEvenement(e)}
       </p>
 
       <p className="bulle-evenement-titre">
         {nouveaux.length
           ? `${nouveaux.length > 1 ? `${nouveaux.length} Pokémon` : 'Pokémon'} à rencontrer`
-          : 'Pokémon à l’honneur — aucun nouveau Pokémon'}
+          : e.prochainement
+            ? `Pokémon à l’honneur : ${e.pokemon}`
+            : 'Pokémon à l’honneur — aucun nouveau Pokémon'}
       </p>
       <ul className="liste-aliments">
         {(nouveaux.length ? nouveaux : [enParFr.get(e.pokemon)].filter(Boolean)).map((nom) => (
@@ -209,7 +229,9 @@ function BulleEvenement({ e, etat }) {
       <p className="bulle-evenement-titre">
         {e.objets.length
           ? `${e.objets.length} objet${e.objets.length > 1 ? 's' : ''} événementiel${e.objets.length > 1 ? 's' : ''}`
-          : 'Aucun objet événementiel relevé'}
+          : e.prochainement
+            ? 'Objets pas encore connus'
+            : 'Aucun objet événementiel relevé'}
       </p>
       {e.objets.length > 0 && (
         <ul className="liste-aliments">
@@ -252,15 +274,26 @@ function DetailEvenement({ e, etat }) {
         </Image.PreviewGroup>
       )}
 
-      <p className="evenement-mois">{libelleMois(periodesAffichees(e.periodes))}</p>
+      {/* Sans dates, la pastille « Prochainement » plus bas suffit. */}
+      {e.periodes.length > 0 && (
+        <p className="evenement-mois">{libelleMois(periodesAffichees(e.periodes))}</p>
+      )}
       <h2 className="detail-titre">{e.fr || e.en}</h2>
       {e.fr && <p className="detail-en">{e.en}</p>}
       <p className="detail-dates">
         <span className={'evenement-statut ' + etat}>{FR_STATUT[etat]}</span>
-        {majuscule(periodesAffichees(e.periodes).map(libelleDates).join(', puis '))}
+        {libelleDatesEvenement(e)}
       </p>
 
       {e.description && <p className="detail-description">{e.description}</p>}
+      {e.source && (
+        <p className="detail-note">
+          Source :{' '}
+          <a href={e.source} target="_blank" rel="noreferrer">
+            {new URL(e.source).hostname.replace(/^www\./, '')}
+          </a>
+        </p>
+      )}
       {e.conditions?.length > 0 && (
         <section className="detail-bloc">
           <h3 className="etiquette">Pour participer</h3>
@@ -287,7 +320,10 @@ function DetailEvenement({ e, etat }) {
             />
           ))}
         </div>
-        {!nouveaux.length && (
+        {!nouveaux.length && !vedette && e.prochainement && (
+          <p className="detail-note">{e.pokemon} n’est pas encore dans le Pokédex de l’appli.</p>
+        )}
+        {!nouveaux.length && !e.prochainement && (
           <p className="detail-note">Cet événement ne fait arriver aucun nouveau Pokémon.</p>
         )}
       </section>
@@ -311,8 +347,9 @@ function DetailEvenement({ e, etat }) {
           </div>
         ) : (
           <p className="detail-note">
-            Aucun nouvel objet relevé
-            {etat === 'termine' ? '.' : ' — la liste peut encore s’allonger.'}
+            {e.prochainement
+              ? 'Pas encore connus : ils seront ajoutés quand l’événement sera annoncé.'
+              : `Aucun nouvel objet relevé${etat === 'termine' ? '.' : ' — la liste peut encore s’allonger.'}`}
           </p>
         )}
       </section>
@@ -332,7 +369,10 @@ export default function EvenementsPage() {
   // La date du jour à l'heure locale, au format des données : `2026-12-12`.
   const aujourdhui = new Date().toLocaleDateString('sv-SE')
   const nbObjets = evenements.reduce((n, e) => n + e.objets.length, 0)
-  const chronologiques = [...evenements].sort((a, b) => a.debut.localeCompare(b.debut))
+  // Ceux qui n'ont pas encore de dates ferment la marche.
+  const chronologiques = [...evenements].sort((a, b) =>
+    !a.debut || !b.debut ? !a.debut - !b.debut : a.debut.localeCompare(b.debut),
+  )
   const ouvert = evenements.find((e) => e.slug === params.get('e')) || null
   const ouvrir = (slug) => setParams(slug ? { e: slug } : {})
 
@@ -384,8 +424,8 @@ export default function EvenementsPage() {
         <ol className="evenements">
           {chronologiques.map((e) => {
             const etat = statut(e.periodes, aujourdhui)
-            const image = imagesEvenement(e.slug)[0]
-            const vedette = e.nouveaux?.[0] || enParFr.get(e.pokemon)
+            const image = imagesEvenement(e.slug)[0] || spriteVedette(e)
+            const banniere = !!imagesEvenement(e.slug)[0]
             return (
               <Tooltip
                 key={e.slug}
@@ -401,13 +441,10 @@ export default function EvenementsPage() {
                     aria-pressed={ouvert?.slug === e.slug}
                     onClick={() => ouvrir(ouvert?.slug === e.slug ? null : e.slug)}
                   >
-                    <span className={'evenement-image' + (image ? '' : ' sans-image')}>
-                      {/* Sans image, le Pokémon de l'événement en tient lieu. */}
-                      <img
-                        src={image || urlSpritePokemon(spritePokemon(vedette))}
-                        alt=""
-                        loading="lazy"
-                      />
+                    <span className={'evenement-image' + (banniere ? '' : ' sans-image')}>
+                      {/* Sans image, le Pokémon de l'événement en tient lieu ; sans sprite
+                          (pas encore dans notre Pokédex), une étoile. */}
+                      {image ? <img src={image} alt="" loading="lazy" /> : <IconeEtoile className="evenement-etoile" />}
                     </span>
                     <span className="evenement-legende">
                       <span className="evenement-mois">{libelleMois(periodesAffichees(e.periodes))}</span>

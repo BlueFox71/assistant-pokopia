@@ -1,5 +1,5 @@
 {
- "_lisezMoi": "Taille des Pokémon : `grand` occupe 2×2 cases (porte double, passages de 2 cases, grand lit, pas de chambre), `normal` 1 case. Un `?` marque un classement incertain ; un Pokémon absent est à vérifier. D'après le planificateur communautaire pokopia-planner (tests de joueurs) — aucune source officielle. Produit par scripts/importer-tailles.mjs — ne pas éditer à la main.",
+ "_lisezMoi": "Taille des Pokémon : `grand` occupe 2×2 cases (porte double, passages de 2 cases, grand lit, pas de chambre), `normal` 1 case. Un `?` marque un classement incertain ; un Pokémon absent est à vérifier. D'après le planificateur communautaire pokopia-planner (tests de joueurs) — aucune source officielle. Produit par scripts/importer-tailles.mjs — ne pas éditer à la main : les relevés en jeu vont dans tailles-complement.json.",
  "_source": "https://raw.githubusercontent.com/adamspecial/pokopia-planner/main/data.json",
  "tailles": {
   "Abra": "normal",

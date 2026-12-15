@@ -1,0 +1,20 @@
+{
+ "_lisezMoi": "Les événements à venir que Serebii ne liste pas encore : trouvés dans les fichiers du jeu ou annoncés sans date. Même forme que evenements.json, avec `prochainement: true`, `periodes` vide tant que les dates ne sont pas officielles, et `attendu` pour dire quand on l'attend. Leurs objets ne sont pas relevés : `objets` reste vide. Écrit à la main ; l'importeur Serebii n'y touche pas. Dès que l'événement apparaît dans evenements.json (dates et objets officiels), supprimer son entrée ici et reporter sa description dans evenements-textes.json.",
+ "evenements": [
+  {
+   "slug": "saint-valentin-sucroquin",
+   "en": "Valentine's Day event (not announced yet)",
+   "fr": "La Saint-Valentin de Sucroquin",
+   "pokemon": "Sucroquin",
+   "nouveaux": [],
+   "periodes": [],
+   "objets": [],
+   "absents": [],
+   "prochainement": true,
+   "attendu": "vers la Saint-Valentin, mi-février 2027 (hypothèse)",
+   "description": "Pas encore annoncé : cet événement a été trouvé dans les fichiers de la mise à jour 3.0.0. Sucroquin demande d'offrir des Fleurs sublimes (n'importe quelle couleur, elles poussent sur l'Île Rêve de la plaine) à vos Pokémon, qui donnent en retour des Chococœurs décorés. Sucroquin les échange contre 10 meubles de café. Les dates viennent des serveurs de Nintendo : elles ne seront connues qu'à l'annonce.",
+   "conditions": [],
+   "source": "https://www.pokeos.com/fr/news/2097"
+  }
+ ]
+}

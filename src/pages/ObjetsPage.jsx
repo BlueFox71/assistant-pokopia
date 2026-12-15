@@ -316,7 +316,8 @@ export default function ObjetsPage() {
                 value: TOUS_EVENEMENTS,
                 label: `Tous les événements (${evenementParObjet.size})`,
               },
-              ...evenements.map((e) => ({
+              // Un événement attendu, sans dates ni objets, n'a rien à filtrer.
+              ...evenements.filter((e) => !e.prochainement).map((e) => ({
                 value: e.slug,
                 label: `${libelleEvenement(e)} (${e.objets.length})`,
                 disabled: !e.objets.length,

@@ -81,6 +81,8 @@
 /* Le liseré dit l'état d'un coup d'œil : vert en cours, bleu à venir, gris terminé. */
 .evenement.en-cours { border-bottom-color: var(--second); }
 .evenement.a-venir { border-bottom-color: var(--accent-ink); }
+/* Attendu sans date annoncée : liseré en pointillé, l'événement n'est pas encore sûr. */
+.evenement.prochainement { border-bottom-style: dashed; border-bottom-color: var(--accent-ink); }
 .evenement:hover { border-color: var(--accent-ink); }
 
 /* Toute la vignette est un bouton : il ouvre le volet de détail. */
@@ -110,6 +112,7 @@
 }
 .evenement-image.sans-image { display: grid; place-items: center; background: var(--second-soft); }
 .evenement-image.sans-image img { width: 45%; height: 80%; object-fit: contain; }
+.evenement-etoile { width: 34%; height: 60%; color: var(--second); opacity: .55; }
 
 .evenement-legende { display: block; padding: 9px 12px 11px; }
 .evenement-mois {
@@ -151,6 +154,7 @@
 /* Dans le volet, le fond est celui de la page : les teintes de statut reprennent les siennes. */
 .detail-dates .evenement-statut.en-cours { color: var(--second); }
 .detail-dates .evenement-statut.a-venir { color: var(--accent-ink); }
+.detail-dates .evenement-statut.prochainement { color: var(--accent-ink); }
 
 /* ---- la bulle ---- */
 .bulle-evenement { min-width: 280px; }
@@ -174,11 +178,12 @@
   text-transform: uppercase;
   opacity: .85;
 }
-.evenement-statut.en-cours, .evenement-statut.a-venir { opacity: 1; }
+.evenement-statut.en-cours, .evenement-statut.a-venir, .evenement-statut.prochainement { opacity: 1; }
 /* La bulle est sombre dans les deux thèmes : des teintes qui suivent son `--lum` plutôt
    que le vert et le bleu de la page, trop foncés en thème clair. */
 .evenement-statut.en-cours { color: var(--t-plante); }
 .evenement-statut.a-venir { color: var(--t-eau); }
+.evenement-statut.prochainement { color: var(--t-eau); border-style: dashed; }
 
 /* La description, puis les conditions pour participer. */
 .detail-description { margin: 0 0 14px; line-height: 1.55; color: var(--ink-2); }

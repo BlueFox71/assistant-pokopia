@@ -19,6 +19,7 @@ réseau, sur le web comme en version bureau.
 | **Méthodes** (`/methodes`) | Les 882 méthodes de fabrication du jeu, à **cocher** quand on les connaît : un compteur (« 212 / 882 connues ») et le filtre **À trouver** disent ce qu'il reste, et chaque ligne dit **où l'obtenir** — la boutique du PC de telle ville à tel niveau, son offre du jour, les remous scintillants, un palier du Pokédex, l'histoire, l'Expansion Pass. Filtrée sur la boutique d'une ville, la liste se range par niveau. La fiche d'un objet porte la même case. Coches gardées dans `pokopia:methodes`, avec export / import. |
 | **Pokédex** (`/pokedex`) | Les 366 Pokémon, filtrables par habitat, **type** et **spécialité**, triables par numéro, nom ou nombre de préférences. Chaque fiche donne ses préférences, ses objets les plus utiles et les Pokémon aux **goûts les plus proches dans sa ville** — le bon réflexe avant de composer un enclos. |
 | **Construction** (`/construction`) | Des simulations pour préparer un chantier. La première, le **générateur de formes**, dessine bloc par bloc sur une grille un cercle, une ellipse, un carré, un rectangle, un losange ou une étoile (de 3 à 12 branches) — contour fin, contour continu (étanche) ou plein, épaisseur réglable — avec le **nombre de blocs** à prévoir et le détail rangée par rangée. Les réglages sont dans l'URL (`?sim=formes&forme=cercle&l=21&mode=fin`) ; un ancien lien sans `sim` est redirigé vers le bon générateur. Le **générateur d'habitat** (`?sim=habitat`) dit si une maison de largeur × longueur donnée sera reconnue par le jeu — intérieur de 2 × 2 à 9 × 10, d'après Game8 et Serebii —, avec la surface (entière et hors bordure — sans la rangée qui longe les murs), l'emprise, les blocs de mur, et le tableau de toutes les tailles acceptées. Le **générateur d'escalier** (`?sim=escalier`) trace de profil un escalier d'un dénivelé donné — profondeur de marche, palier, plein ou marches seules — avec sa longueur au sol et le nombre de blocs ; il suppose un bloc de haut par marche, faute de source sur ce que le personnage franchit. Le **plan personnalisé** (`?sim=plan`) est une grille carrée de 4 à 64 de côté, à remplir à la main — case par case ou en ligne avec un pinceau de 1 à 5 cases, ou en carré (contour ou plein), pour poser ou effacer —, avec le compte des blocs, un historique (Ctrl+Z), et deux boutons pour pivoter le plan d'un quart de tour, habitats compris. L'outil **Dupliquer** copie une forme d'un clic (ou une zone au rectangle), habitats compris, puis la colle autant de fois que voulu — pivotable, et à la gomme pour effacer cette forme. L'outil **Habitat** remplit un enclos existant, ou en dessine un d'un geste (murs et habitat d'un coup), et marque son intérieur comme maison s'il respecte les règles — fermé, rectangulaire, de 2 × 2 à 9 × 10 —, dit pourquoi sinon, et signale un habitat dont on a cassé le mur depuis. Le plan en cours est gardé à chaque tracé (`pokopia:plan`) ; on peut aussi **enregistrer des plans nommés** pour les rouvrir plus tard (`pokopia:plans`), et les exporter ou importer en JSON comme les habitats. |
+| **Tendances** (`/tendances`) | Les séances photo de Starmilly (DLC Déclic Déco). On choisit le **thème** donné en jeu — Charisme, Beauté, Mignon, Intelligence, Robustesse — et trois colonnes côte à côte, chacune avec son défilement, disent ce qui rapporte une étoile : les **accessoires** à faire porter, les **objets** à poser sur la scène, les **papiers peints** du sol. Une recherche filtre les trois à la fois ; un objet ou un papier peint connu mène à sa fiche. Thème et recherche sont dans l'URL (`?theme=cute&q=lit`). La tendance de la semaine est tirée au hasard pour chaque joueur : il n'y a pas de calendrier à montrer. |
 
 L'index et le catalogue acceptent `?q=` comme point d'entrée (`/preferences?q=lampe`,
 `/objets?q=lit`), ce dont se sert l'accueil ; le catalogue accepte en plus
@@ -447,6 +448,28 @@ node scripts/importer-serebii-methodes.mjs --ecrire   # écrit le JSON et télé
 Les PNG téléchargés se convertissent en webp de 72 px, centrés sur fond transparent, avant
 d'être commités ; le script dit combien il en reste.
 
+### Les tendances
+
+`scripts/importer-serebii-tendances.mjs` lit les cinq pages `trend/<thème>.shtml` de Serebii
+et n'en garde que trois sections : accessoires, objets, papiers peints. Chaque image y porte
+son nom en `alt`, ce qui apparie nom et vignette sans dépendre de la mise en page. Chaque
+entrée est rattachée, dans l'ordre, à un objet du catalogue, à une méthode sans objet
+(papiers peints surtout), sinon reste « hors catalogue » : les accessoires et le décor naturel
+(rochers, haies, herbes hautes). Celles-ci prennent leur nom français chez Pokékalos — qui ne
+liste que le nom de base des variantes : « (bleu) », « (extérieur) » sont alors traduits par
+nous et marqués d'un astérisque — et leur vignette chez Serebii, convertie par **ffmpeg** en
+webp de 72 px dans `sprites/tendances/`. Une dizaine de noms n'ont aucun relevé et restent
+en anglais.
+
+Les listes valent pour l'objet **sans peinture ni motif** : repeint, il peut entrer dans un
+thème de plus, jamais en sortir. Cadres, autocollants, expressions, peintures et motifs sont
+publiés par Serebii mais pas encore repris.
+
+```sh
+node scripts/importer-serebii-tendances.mjs            # télécharge, compare, n'écrit rien
+node scripts/importer-serebii-tendances.mjs --ecrire   # écrit tendances.json et les vignettes manquantes
+```
+
 ### Le lot minimal
 
 Un objet posé dans l'enclos compte pour chaque colocataire qui l'apprécie : une préférence
@@ -508,7 +531,9 @@ catégorie restait en violet foncé sur le fond sombre de la bulle.
 L'illustration de l'accueil (`src/assets/accueil-pokopia.webp`) est un visuel du jeu,
 recadré sur les personnages et converti en WebP. Elle est **embarquée**, pas liée : le CSP
 de la coquille Tauri n'autorise que `img-src 'self' data: blob:`, donc une URL distante
-n'afficherait rien dans l'exe — et l'application ne fait aucune requête réseau.
+n'afficherait rien dans l'exe — et l'application ne fait aucune requête réseau. Il en va de
+même pour l'illustration de Starmilly sur la page Tendances (`src/assets/starmilly.webp`,
+l'artwork officiel repris de Pokékalos, qui présente la page et annonce le thème choisi).
 
 Une frise de **60 Pokémon** tirés au sort traverse l'accueil sous l'en-tête, vers la gauche
 (`components/BandeDefilante.jsx`) — il y en avait une seconde en pied de page, qui
@@ -568,6 +593,8 @@ npm run desktop:build  # exe autonome (--no-bundle)
 | `methodes.json` | 882 méthodes de fabrication : nom anglais, nom français, famille, objet du catalogue, sources, ingrédients (cf. « Les méthodes ») |
 | `sprites/aliments/` | 48 vignettes WebP de 72 px |
 | `sprites/methodes/` | 464 vignettes WebP de 72 px, pour les méthodes sans objet au catalogue |
+| `tendances.json` | les 5 thèmes de tendance et, pour chacun, accessoires, objets et papiers peints (cf. « Les tendances ») |
+| `sprites/tendances/` | 186 vignettes WebP de 72 px : accessoires et décor absents du catalogue |
 | `sprites/specialites/`, `sprites/villes/` | les icônes du jeu : 32 spécialités, 6 villes (cf. « Les icônes du jeu ») |
 
 Ils sont **extraits** de l'artifact d'origine (« Pokopia — Index des préférences ») par

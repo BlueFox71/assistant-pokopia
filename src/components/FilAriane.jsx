@@ -19,6 +19,7 @@ const VUES = {
   evenements: 'Événements',
   construction: 'Construction',
   inspirations: 'Inspirations',
+  tendances: 'Tendances',
 }
 
 /**

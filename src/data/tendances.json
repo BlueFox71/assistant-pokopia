@@ -1,0 +1,10353 @@
+{
+ "_lisezMoi": "Ce qui fait gagner chacun des cinq thèmes de tendance (DLC Déclic Déco), sans peinture ni motif. Produit par scripts/importer-serebii-tendances.mjs : ne pas éditer à la main. `type` dit où trouver l'entrée : « objet » au catalogue, « methode » dans methodes.json, « autre » nulle part ailleurs (accessoires, décor naturel), avec alors son nom français relevé chez Pokékalos et sa vignette dans sprites/tendances/.",
+ "_source": "https://www.serebii.net/pokemonpokopia/trends.shtml ; noms français : https://www.pokekalos.fr/jeux/switch2/pokopia/objets.html",
+ "themes": [
+  {
+   "cle": "cool",
+   "en": "Cool",
+   "fr": "Charisme",
+   "accessoires": [
+    {
+     "type": "autre",
+     "en": "Familiar hat 2",
+     "fr": "Casquette nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat2"
+    },
+    {
+     "type": "autre",
+     "en": "Red hat",
+     "fr": "Casquette de légende",
+     "frReleve": true,
+     "sprite": "redhat"
+    },
+    {
+     "type": "autre",
+     "en": "Helmet with headlamp",
+     "fr": "Casque avec lampe",
+     "frReleve": true,
+     "sprite": "helmetwithheadlamp"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket hat",
+     "fr": "Chapeau de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrockethat"
+    },
+    {
+     "type": "autre",
+     "en": "Sightseer hat",
+     "fr": "Chapeau de touriste",
+     "frReleve": true,
+     "sprite": "sightseerhat"
+    },
+    {
+     "type": "autre",
+     "en": "Decorative vacation glasses",
+     "fr": "Lunettes de plage décoratives",
+     "frReleve": true,
+     "sprite": "decorativevacationglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Top hat",
+     "fr": "Chapeau haut de forme",
+     "frReleve": true,
+     "sprite": "tophat"
+    },
+    {
+     "type": "autre",
+     "en": "Striped top hat",
+     "fr": "Chapeau haut de forme à rayures",
+     "frReleve": true,
+     "sprite": "stripedtophat"
+    },
+    {
+     "type": "autre",
+     "en": "Chef's special hat",
+     "fr": "Toque fétiche de la cheffe",
+     "frReleve": true,
+     "sprite": "chefsspecialhat"
+    },
+    {
+     "type": "autre",
+     "en": "Crown",
+     "fr": "Couronne",
+     "frReleve": true,
+     "sprite": "crown"
+    },
+    {
+     "type": "autre",
+     "en": "Golden crown",
+     "fr": "Couronne en or",
+     "frReleve": true,
+     "sprite": "goldencrown"
+    },
+    {
+     "type": "autre",
+     "en": "Tauros headband",
+     "fr": "Serre-tête Tauros",
+     "frReleve": true,
+     "sprite": "taurosheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Fake glasses",
+     "fr": "Lunettes sans verres",
+     "frReleve": true,
+     "sprite": "fakeglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Sunglasses",
+     "fr": "Lunettes de soleil",
+     "frReleve": true,
+     "sprite": "sunglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Party glasses",
+     "fr": "Lunettes festives",
+     "frReleve": true,
+     "sprite": "partyglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious mask",
+     "fr": "Masque mystérieux",
+     "frReleve": true,
+     "sprite": "mysteriousmask"
+    },
+    {
+     "type": "autre",
+     "en": "Snorkel mask",
+     "fr": "Masque avec tuba",
+     "frReleve": true,
+     "sprite": "snorkelmask"
+    },
+    {
+     "type": "autre",
+     "en": "Necktie",
+     "fr": "Cravate",
+     "frReleve": true,
+     "sprite": "necktie"
+    },
+    {
+     "type": "autre",
+     "en": "Striped necktie",
+     "fr": "Cravate à rayures",
+     "frReleve": true,
+     "sprite": "stripednecktie"
+    },
+    {
+     "type": "autre",
+     "en": "Bow tie",
+     "fr": "Nœud papillon",
+     "frReleve": true,
+     "sprite": "bowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Dotted bow tie",
+     "fr": "Nœud papillon à pois",
+     "frReleve": true,
+     "sprite": "dottedbowtie"
+    },
+    {
+     "type": "autre",
+     "en": "ID card with lanyard",
+     "fr": "Badge d'identification avec lanière",
+     "frReleve": true,
+     "sprite": "idcardwithlanyard"
+    },
+    {
+     "type": "autre",
+     "en": "Medal",
+     "fr": "Médaille",
+     "frReleve": true,
+     "sprite": "medal"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket bag",
+     "fr": "Sac de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrocketbag"
+    },
+    {
+     "type": "autre",
+     "en": "Substitute-doll bag",
+     "fr": "Sac Clonage",
+     "frReleve": true,
+     "sprite": "substitute-dollbag"
+    },
+    {
+     "type": "autre",
+     "en": "Squirtle bag",
+     "fr": "Sac Carapuce",
+     "frReleve": true,
+     "sprite": "squirtlebag"
+    },
+    {
+     "type": "autre",
+     "en": "Healing wings",
+     "fr": "Ailes apaisantes",
+     "frReleve": true,
+     "sprite": "healingwings"
+    },
+    {
+     "type": "autre",
+     "en": "Black wings",
+     "fr": "Ailes noires",
+     "frReleve": true,
+     "sprite": "blackwings"
+    }
+   ],
+   "objets": [
+    {
+     "type": "objet",
+     "en": "Office cabinet"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming fridge"
+    },
+    {
+     "type": "objet",
+     "en": "Berry case"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chest"
+    },
+    {
+     "type": "objet",
+     "en": "Office locker"
+    },
+    {
+     "type": "objet",
+     "en": "Antique closet"
+    },
+    {
+     "type": "objet",
+     "en": "Office shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Polygonal Shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Side table"
+    },
+    {
+     "type": "objet",
+     "en": "Exhibition stand"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious pedestal"
+    },
+    {
+     "type": "objet",
+     "en": "Iron stand"
+    },
+    {
+     "type": "objet",
+     "en": "Antique table"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial desk"
+    },
+    {
+     "type": "objet",
+     "en": "Iron table"
+    },
+    {
+     "type": "objet",
+     "en": "Office desk"
+    },
+    {
+     "type": "objet",
+     "en": "Iron rack"
+    },
+    {
+     "type": "objet",
+     "en": "Stone table"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury table"
+    },
+    {
+     "type": "objet",
+     "en": "Office table"
+    },
+    {
+     "type": "objet",
+     "en": "Avalugg Table"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial chair"
+    },
+    {
+     "type": "objet",
+     "en": "Iron chair"
+    },
+    {
+     "type": "objet",
+     "en": "Chic chair"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy chair"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chair"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury chair"
+    },
+    {
+     "type": "objet",
+     "en": "Office chair"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming chair"
+    },
+    {
+     "type": "objet",
+     "en": "Chic sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Antique sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Iron bench"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial bench"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Iron bed"
+    },
+    {
+     "type": "objet",
+     "en": "Deck chair"
+    },
+    {
+     "type": "objet",
+     "en": "Resort hammock"
+    },
+    {
+     "type": "objet",
+     "en": "Antique bed"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial bed"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury bed"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming bed"
+    },
+    {
+     "type": "objet",
+     "en": "Antique dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Pizza"
+    },
+    {
+     "type": "objet",
+     "en": "Fried potatoes"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy pen"
+    },
+    {
+     "type": "objet",
+     "en": "Papers"
+    },
+    {
+     "type": "objet",
+     "en": "Stone fireplace"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking stove"
+    },
+    {
+     "type": "objet",
+     "en": "Printer"
+    },
+    {
+     "type": "objet",
+     "en": "Tablet"
+    },
+    {
+     "type": "objet",
+     "en": "Cell phone"
+    },
+    {
+     "type": "objet",
+     "en": "Laptop"
+    },
+    {
+     "type": "objet",
+     "en": "Computer"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming PC"
+    },
+    {
+     "type": "objet",
+     "en": "Wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Arcade machine"
+    },
+    {
+     "type": "objet",
+     "en": "Game Boy system"
+    },
+    {
+     "type": "objet",
+     "en": "Crystal ball"
+    },
+    {
+     "type": "objet",
+     "en": "Microscope"
+    },
+    {
+     "type": "objet",
+     "en": "Science experiment"
+    },
+    {
+     "type": "objet",
+     "en": "Jumbled cords"
+    },
+    {
+     "type": "objet",
+     "en": "CD player"
+    },
+    {
+     "type": "objet",
+     "en": "Standing mic"
+    },
+    {
+     "type": "objet",
+     "en": "Cool electric guitar"
+    },
+    {
+     "type": "objet",
+     "en": "Cool bass guitar"
+    },
+    {
+     "type": "objet",
+     "en": "Audio mixer"
+    },
+    {
+     "type": "objet",
+     "en": "Speaker"
+    },
+    {
+     "type": "objet",
+     "en": "Gold Teeth"
+    },
+    {
+     "type": "objet",
+     "en": "Big Nugget"
+    },
+    {
+     "type": "objet",
+     "en": "Punching game"
+    },
+    {
+     "type": "objet",
+     "en": "Whiteboard"
+    },
+    {
+     "type": "objet",
+     "en": "Control unit"
+    },
+    {
+     "type": "objet",
+     "en": "Auspicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Malicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Clear Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Tidal Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Ship's Wheel"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious statue"
+    },
+    {
+     "type": "objet",
+     "en": "Fiery Magby statue"
+    },
+    {
+     "type": "objet",
+     "en": "Gym emblem statue"
+    },
+    {
+     "type": "objet",
+     "en": "Spacesuit"
+    },
+    {
+     "type": "objet",
+     "en": "Model space shuttle"
+    },
+    {
+     "type": "objet",
+     "en": "Spaceship"
+    },
+    {
+     "type": "objet",
+     "en": "Antique clock"
+    },
+    {
+     "type": "objet",
+     "en": "Berry wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Hanging scroll"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling fan"
+    },
+    {
+     "type": "objet",
+     "en": "Arcanine doll"
+    },
+    {
+     "type": "objet",
+     "en": "Dragonite doll"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby papers"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby tablet"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby cell phone"
+    },
+    {
+     "type": "objet",
+     "en": "Campfire"
+    },
+    {
+     "type": "objet",
+     "en": "Torch"
+    },
+    {
+     "type": "objet",
+     "en": "Slender candle"
+    },
+    {
+     "type": "objet",
+     "en": "Wall torch"
+    },
+    {
+     "type": "objet",
+     "en": "Firepit"
+    },
+    {
+     "type": "objet",
+     "en": "Bonfire"
+    },
+    {
+     "type": "objet",
+     "en": "Punching bag"
+    },
+    {
+     "type": "objet",
+     "en": "Vending machine"
+    },
+    {
+     "type": "objet",
+     "en": "Bike"
+    },
+    {
+     "type": "methode",
+     "en": "Perch"
+    },
+    {
+     "type": "objet",
+     "en": "Weather vane"
+    },
+    {
+     "type": "objet",
+     "en": "Gravestone"
+    },
+    {
+     "type": "objet",
+     "en": "Cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Small stage"
+    },
+    {
+     "type": "objet",
+     "en": "Fishing rod"
+    },
+    {
+     "type": "objet",
+     "en": "Signpost"
+    },
+    {
+     "type": "objet",
+     "en": "Information board"
+    },
+    {
+     "type": "objet",
+     "en": "Raichu sign"
+    },
+    {
+     "type": "objet",
+     "en": "Garbage bin"
+    },
+    {
+     "type": "objet",
+     "en": "Recycling bin"
+    },
+    {
+     "type": "objet",
+     "en": "Excavation tools"
+    },
+    {
+     "type": "objet",
+     "en": "Metal drum"
+    },
+    {
+     "type": "objet",
+     "en": "Construction supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Iron pipes"
+    },
+    {
+     "type": "objet",
+     "en": "Wheelbarrow"
+    },
+    {
+     "type": "methode",
+     "en": "Workbench"
+    },
+    {
+     "type": "objet",
+     "en": "Cutting board"
+    },
+    {
+     "type": "methode",
+     "en": "Frying pan"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish frying pan"
+    },
+    {
+     "type": "methode",
+     "en": "Cooking pot"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish cooking pot"
+    },
+    {
+     "type": "methode",
+     "en": "Bread oven"
+    },
+    {
+     "type": "objet",
+     "en": "Smelting furnace"
+    },
+    {
+     "type": "objet",
+     "en": "Metallic smelting furnace"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete mixer"
+    },
+    {
+     "type": "methode",
+     "en": "Railway track"
+    },
+    {
+     "type": "methode",
+     "en": "Crossing gate"
+    },
+    {
+     "type": "methode",
+     "en": "Handcar"
+    },
+    {
+     "type": "methode",
+     "en": "Lift platform"
+    },
+    {
+     "type": "objet",
+     "en": "Sprinkler"
+    },
+    {
+     "type": "methode",
+     "en": "Mini floodgate"
+    },
+    {
+     "type": "objet",
+     "en": "Wireless power-transmitter switch"
+    },
+    {
+     "type": "objet",
+     "en": "Wireless power transmitter"
+    },
+    {
+     "type": "objet",
+     "en": "Mini generator"
+    },
+    {
+     "type": "objet",
+     "en": "Floor switch"
+    },
+    {
+     "type": "objet",
+     "en": "Wall switch"
+    },
+    {
+     "type": "objet",
+     "en": "Card reader"
+    },
+    {
+     "type": "objet",
+     "en": "Laser sensor"
+    },
+    {
+     "type": "objet",
+     "en": "Harbor streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Chic streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Double streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Desk light"
+    },
+    {
+     "type": "objet",
+     "en": "Model planet"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Mirror ball"
+    },
+    {
+     "type": "objet",
+     "en": "Fluorescent light"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming light"
+    },
+    {
+     "type": "objet",
+     "en": "Surface light"
+    },
+    {
+     "type": "objet",
+     "en": "Spotlight"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chandelier"
+    },
+    {
+     "type": "autre",
+     "en": "Large boulder",
+     "fr": "Grosse pierre",
+     "frReleve": true,
+     "sprite": "largeboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Mossy boulder",
+     "fr": "Rocher moussu",
+     "frReleve": true,
+     "sprite": "mossyboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Molten rock",
+     "fr": "Rocher ardent",
+     "frReleve": true,
+     "sprite": "moltenrock"
+    },
+    {
+     "type": "autre",
+     "en": "Cooled molten rock",
+     "fr": "Rocher ardent refroidi",
+     "frReleve": true,
+     "sprite": "cooledmoltenrock"
+    },
+    {
+     "type": "autre",
+     "en": "Stalagmites",
+     "fr": "Stalagmites",
+     "frReleve": true,
+     "sprite": "stalagmites"
+    },
+    {
+     "type": "autre",
+     "en": "Stalactites",
+     "fr": "Stalactites",
+     "frReleve": true,
+     "sprite": "stalactites"
+    },
+    {
+     "type": "objet",
+     "en": "Strength rock"
+    },
+    {
+     "type": "autre",
+     "en": "Charizard rug",
+     "fr": "Tapis Dracaufeu",
+     "frReleve": true,
+     "sprite": "charizardrug"
+    },
+    {
+     "type": "methode",
+     "en": "Moonlight poster"
+    },
+    {
+     "type": "methode",
+     "en": "Golden poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ninja poster"
+    },
+    {
+     "type": "objet",
+     "en": "Town map"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket Wall Hanging"
+    },
+    {
+     "type": "objet",
+     "en": "Skull Fossil"
+    },
+    {
+     "type": "objet",
+     "en": "Armor Fossil"
+    },
+    {
+     "type": "objet",
+     "en": "Jaw Fossil"
+    },
+    {
+     "type": "objet",
+     "en": "Sail Fossil"
+    },
+    {
+     "type": "objet",
+     "en": "Wing Fossil (head)"
+    },
+    {
+     "type": "objet",
+     "en": "Wing Fossil (right wing)"
+    },
+    {
+     "type": "objet",
+     "en": "Wing Fossil (left wing)"
+    },
+    {
+     "type": "objet",
+     "en": "Wing fossil (body)"
+    },
+    {
+     "type": "objet",
+     "en": "Wing Fossil (tail)"
+    },
+    {
+     "type": "objet",
+     "en": "Headbutt Fossil (head)"
+    },
+    {
+     "type": "objet",
+     "en": "Headbutt Fossil (body)"
+    },
+    {
+     "type": "objet",
+     "en": "Headbutt Fossil (tail)"
+    },
+    {
+     "type": "objet",
+     "en": "Shield Fossil (Head)"
+    },
+    {
+     "type": "objet",
+     "en": "Shield Fossil (body)"
+    },
+    {
+     "type": "objet",
+     "en": "Shield Fossil (tail)"
+    },
+    {
+     "type": "objet",
+     "en": "Despot Fossil (head)"
+    },
+    {
+     "type": "objet",
+     "en": "Despot Fossil (body)"
+    },
+    {
+     "type": "objet",
+     "en": "Despot Fossil (legs)"
+    },
+    {
+     "type": "objet",
+     "en": "Despot Fossil (tail)"
+    },
+    {
+     "type": "objet",
+     "en": "Tundra Fossil (head)"
+    },
+    {
+     "type": "objet",
+     "en": "Tundra Fossil (body)"
+    },
+    {
+     "type": "objet",
+     "en": "Tundra Fossil (tail)"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate A",
+     "fr": "Tablette mystérieuse (A)",
+     "frReleve": true,
+     "sprite": "mysteriousslatea"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate B",
+     "fr": "Tablette mystérieuse (B)",
+     "frReleve": true,
+     "sprite": "mysteriousslateb"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate C",
+     "fr": "Tablette mystérieuse (C)",
+     "frReleve": true,
+     "sprite": "mysteriousslatec"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate D",
+     "fr": "Tablette mystérieuse (D)",
+     "frReleve": true,
+     "sprite": "mysteriousslated"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate E",
+     "fr": "Tablette mystérieuse (E)",
+     "frReleve": true,
+     "sprite": "mysteriousslatee"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate F",
+     "fr": "Tablette mystérieuse (F)",
+     "frReleve": true,
+     "sprite": "mysteriousslatef"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate G",
+     "fr": "Tablette mystérieuse (G)",
+     "frReleve": true,
+     "sprite": "mysteriousslateg"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate H",
+     "fr": "Tablette mystérieuse (H)",
+     "frReleve": true,
+     "sprite": "mysteriousslateh"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate I",
+     "fr": "Tablette mystérieuse (I)",
+     "frReleve": true,
+     "sprite": "mysteriousslatei"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate J",
+     "fr": "Tablette mystérieuse (J)",
+     "frReleve": true,
+     "sprite": "mysteriousslatej"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate K",
+     "fr": "Tablette mystérieuse (K)",
+     "frReleve": true,
+     "sprite": "mysteriousslatek"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate L",
+     "fr": "Tablette mystérieuse (L)",
+     "frReleve": true,
+     "sprite": "mysteriousslatel"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate M",
+     "fr": "Tablette mystérieuse (M)",
+     "frReleve": true,
+     "sprite": "mysteriousslatem"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate N",
+     "fr": "Tablette mystérieuse (N)",
+     "frReleve": true,
+     "sprite": "mysteriousslaten"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate O",
+     "fr": "Tablette mystérieuse (O)",
+     "frReleve": true,
+     "sprite": "mysteriousslateo"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate P",
+     "fr": "Tablette mystérieuse (P)",
+     "frReleve": true,
+     "sprite": "mysteriousslatep"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Q",
+     "fr": "Tablette mystérieuse (Q)",
+     "frReleve": true,
+     "sprite": "mysteriousslateq"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate R",
+     "fr": "Tablette mystérieuse (R)",
+     "frReleve": true,
+     "sprite": "mysteriousslater"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate S",
+     "fr": "Tablette mystérieuse (S)",
+     "frReleve": true,
+     "sprite": "mysteriousslates"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate T",
+     "fr": "Tablette mystérieuse (T)",
+     "frReleve": true,
+     "sprite": "mysteriousslatet"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate U",
+     "fr": "Tablette mystérieuse (U)",
+     "frReleve": true,
+     "sprite": "mysteriousslateu"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate V",
+     "fr": "Tablette mystérieuse (V)",
+     "frReleve": true,
+     "sprite": "mysteriousslatev"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate W",
+     "fr": "Tablette mystérieuse (W)",
+     "frReleve": true,
+     "sprite": "mysteriousslatew"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate X",
+     "fr": "Tablette mystérieuse (X)",
+     "frReleve": true,
+     "sprite": "mysteriousslatex"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Y",
+     "fr": "Tablette mystérieuse (Y)",
+     "frReleve": true,
+     "sprite": "mysteriousslatey"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Z",
+     "fr": "Tablette mystérieuse (Z)",
+     "frReleve": true,
+     "sprite": "mysteriousslatez"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate",
+     "fr": "Tablette mystérieuse (!?)",
+     "frReleve": true,
+     "sprite": "mysteriousslate"
+    },
+    {
+     "type": "objet",
+     "en": "Stone steps"
+    },
+    {
+     "type": "objet",
+     "en": "Iron steps"
+    },
+    {
+     "type": "objet",
+     "en": "Iron ladder"
+    },
+    {
+     "type": "objet",
+     "en": "Wire"
+    },
+    {
+     "type": "objet",
+     "en": "Metal chain"
+    },
+    {
+     "type": "methode",
+     "en": "Pulley"
+    },
+    {
+     "type": "methode",
+     "en": "Simple door"
+    },
+    {
+     "type": "methode",
+     "en": "Boat door"
+    },
+    {
+     "type": "objet",
+     "en": "Modern door"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish door"
+    },
+    {
+     "type": "methode",
+     "en": "Brainy door"
+    },
+    {
+     "type": "objet",
+     "en": "Iron door"
+    },
+    {
+     "type": "methode",
+     "en": "Automatic doors"
+    },
+    {
+     "type": "methode",
+     "en": "Shutter"
+    },
+    {
+     "type": "objet",
+     "en": "Iron gate"
+    },
+    {
+     "type": "objet",
+     "en": "Window pane"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (upper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (middle)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Magikarp decoration"
+    },
+    {
+     "type": "methode",
+     "en": "Iron enclosure"
+    },
+    {
+     "type": "methode",
+     "en": "Boat railing"
+    },
+    {
+     "type": "methode",
+     "en": "Harbor pole"
+    },
+    {
+     "type": "methode",
+     "en": "Arched barrier"
+    },
+    {
+     "type": "autre",
+     "en": "Arched barrier (leaf pattern)",
+     "fr": "Borne arquée (feuilles)",
+     "frReleve": true,
+     "sprite": "archedbarrier(leafpattern)"
+    },
+    {
+     "type": "methode",
+     "en": "Grate fencing"
+    },
+    {
+     "type": "methode",
+     "en": "Grate flooring"
+    },
+    {
+     "type": "objet",
+     "en": "Iron-scaffold plank"
+    },
+    {
+     "type": "objet",
+     "en": "Iron scaffold"
+    },
+    {
+     "type": "methode",
+     "en": "Arch bridge"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pillar"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Water pillar quarter"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (downward curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical cross)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (upward curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (upward T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (downward T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal cross)"
+    },
+    {
+     "type": "objet",
+     "en": "Jump rope trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Red crystal cluster"
+    },
+    {
+     "type": "objet",
+     "en": "Camping chair"
+    },
+    {
+     "type": "objet",
+     "en": "Sleeping bag"
+    },
+    {
+     "type": "objet",
+     "en": "Digital camera"
+    },
+    {
+     "type": "objet",
+     "en": "Jewel wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Adventure kit"
+    },
+    {
+     "type": "objet",
+     "en": "Map and compass"
+    },
+    {
+     "type": "objet",
+     "en": "Treasure"
+    },
+    {
+     "type": "objet",
+     "en": "Camping cooking pot"
+    },
+    {
+     "type": "objet",
+     "en": "Oil lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Telescope"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Hide-and-sneak trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Portal pod"
+    },
+    {
+     "type": "objet",
+     "en": "Safe"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Poké Ball"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (sloped)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron support"
+    },
+    {
+     "type": "objet",
+     "en": "Big treasure chest"
+    },
+    {
+     "type": "objet",
+     "en": "Shop display case"
+    },
+    {
+     "type": "objet",
+     "en": "Bottled ship"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkling jewelry"
+    },
+    {
+     "type": "objet",
+     "en": "Harp"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Great Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Heal Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Quick Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Dive Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Net Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Lure Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Toolbox"
+    },
+    {
+     "type": "objet",
+     "en": "Servers"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted tools"
+    },
+    {
+     "type": "objet",
+     "en": "Running shoes"
+    },
+    {
+     "type": "objet",
+     "en": "Gyarados fountain"
+    },
+    {
+     "type": "objet",
+     "en": "Slim information board"
+    },
+    {
+     "type": "objet",
+     "en": "Cycle shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Supermarket sign"
+    },
+    {
+     "type": "objet",
+     "en": "Café sign"
+    },
+    {
+     "type": "objet",
+     "en": "Restaurant sign"
+    },
+    {
+     "type": "objet",
+     "en": "Gift shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Chain lamp"
+    },
+    {
+     "type": "methode",
+     "en": "Sleek steps"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine door"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean door"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine window"
+    },
+    {
+     "type": "methode",
+     "en": "Hatch"
+    },
+    {
+     "type": "methode",
+     "en": "Iron frame"
+    },
+    {
+     "type": "methode",
+     "en": "Arched fencing"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Swampert squad rug"
+    },
+    {
+     "type": "methode",
+     "en": "Battle poster"
+    },
+    {
+     "type": "methode",
+     "en": "Thunder Wave poster"
+    },
+    {
+     "type": "methode",
+     "en": "Security poster"
+    },
+    {
+     "type": "methode",
+     "en": "Fighting poster"
+    },
+    {
+     "type": "methode",
+     "en": "Raging sea poster"
+    },
+    {
+     "type": "methode",
+     "en": "Roaring flame poster"
+    },
+    {
+     "type": "methode",
+     "en": "Bike poster"
+    },
+    {
+     "type": "objet",
+     "en": "Cooler"
+    },
+    {
+     "type": "objet",
+     "en": "Huge table"
+    },
+    {
+     "type": "objet",
+     "en": "Eerie statue"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Accessory display"
+    },
+    {
+     "type": "objet",
+     "en": "Torterra Bonsai"
+    },
+    {
+     "type": "objet",
+     "en": "Wall photo display"
+    },
+    {
+     "type": "objet",
+     "en": "Huge wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Tall wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Toy train set"
+    },
+    {
+     "type": "objet",
+     "en": "Grand piano"
+    },
+    {
+     "type": "objet",
+     "en": "Balloon art"
+    },
+    {
+     "type": "objet",
+     "en": "Magic box"
+    },
+    {
+     "type": "objet",
+     "en": "Smoke machine"
+    },
+    {
+     "type": "objet",
+     "en": "School handbag"
+    },
+    {
+     "type": "objet",
+     "en": "Log seesaw"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (lamp)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (pole)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (tripod)"
+    },
+    {
+     "type": "objet",
+     "en": "Star sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkle sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Porygon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Psyduck sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Slowpoke sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Meowth sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Gengar sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Hyper Beam sticker"
+    }
+   ],
+   "papiersPeints": [
+    {
+     "type": "objet",
+     "en": "Stone tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Arched tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Starry-sky wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Woven carpeting (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Patterned aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Warning wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Crystal wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Iron-plate flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Lined-stone flooring (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cube light (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Dark marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cobblestone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Striped wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cyber flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron plating (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hexagonal flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Scrap cube (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vertical-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Horizontal-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gingham print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Tartan print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Argyle print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Marble (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Houndstooth print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Swirl print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Zig-zag print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cushy wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stone pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Ornate wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stately flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Digital wall (wallpaper)"
+    },
+    {
+     "type": "autre",
+     "en": "Overlapping waves print (wallpaper)",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "overlappingwavesprint(wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Squiggly print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Chic anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon pop print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Liepard print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket print (wallpaper)"
+    }
+   ]
+  },
+  {
+   "cle": "beautiful",
+   "en": "Beautiful",
+   "fr": "Beauté",
+   "accessoires": [
+    {
+     "type": "autre",
+     "en": "Familiar hat 1",
+     "fr": "Chapeau nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat1"
+    },
+    {
+     "type": "autre",
+     "en": "Sightseer hat",
+     "fr": "Chapeau de touriste",
+     "frReleve": true,
+     "sprite": "sightseerhat"
+    },
+    {
+     "type": "autre",
+     "en": "Decorative vacation glasses",
+     "fr": "Lunettes de plage décoratives",
+     "frReleve": true,
+     "sprite": "decorativevacationglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Pokémon Center hat",
+     "fr": "Chapeau du Centre Pokémon",
+     "frReleve": true,
+     "sprite": "pokemoncenterhat"
+    },
+    {
+     "type": "autre",
+     "en": "Top hat",
+     "fr": "Chapeau haut de forme",
+     "frReleve": true,
+     "sprite": "tophat"
+    },
+    {
+     "type": "autre",
+     "en": "Striped top hat",
+     "fr": "Chapeau haut de forme à rayures",
+     "frReleve": true,
+     "sprite": "stripedtophat"
+    },
+    {
+     "type": "autre",
+     "en": "Crown",
+     "fr": "Couronne",
+     "frReleve": true,
+     "sprite": "crown"
+    },
+    {
+     "type": "autre",
+     "en": "Golden crown",
+     "fr": "Couronne en or",
+     "frReleve": true,
+     "sprite": "goldencrown"
+    },
+    {
+     "type": "autre",
+     "en": "Bonnet",
+     "fr": "Coiffe",
+     "frReleve": true,
+     "sprite": "bonnet"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered Bonnet",
+     "fr": "Coiffe en vichy",
+     "frReleve": true,
+     "sprite": "checkeredbonnet"
+    },
+    {
+     "type": "autre",
+     "en": "Vulpix headband",
+     "fr": "Serre-tête Goupix",
+     "frReleve": true,
+     "sprite": "vulpixheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Alolan Vulpix headband",
+     "fr": "Serre-tête Goupix d'Alola",
+     "frReleve": true,
+     "sprite": "alolanvulpixheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Tiara",
+     "fr": "Diadème",
+     "frReleve": true,
+     "sprite": "tiara"
+    },
+    {
+     "type": "autre",
+     "en": "Golden tiara",
+     "fr": "Diadème en or",
+     "frReleve": true,
+     "sprite": "goldentiara"
+    },
+    {
+     "type": "autre",
+     "en": "Crescent headpiece",
+     "fr": "Anneau flottant",
+     "frReleve": true,
+     "sprite": "crescentheadpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Flower crown",
+     "fr": "Couronne de fleurs",
+     "frReleve": true,
+     "sprite": "flowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Orange flower crown",
+     "fr": "Couronne de fleurs orange",
+     "frReleve": true,
+     "sprite": "orangeflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Red flower crown",
+     "fr": "Couronne de fleurs rouge",
+     "frReleve": true,
+     "sprite": "redflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Blue flower crown",
+     "fr": "Couronne de fleurs bleue",
+     "frReleve": true,
+     "sprite": "blueflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Purple flower crown",
+     "fr": "Couronne de fleurs violette",
+     "frReleve": true,
+     "sprite": "purpleflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Mossflower",
+     "fr": "Couvre-chef mousse et fleur",
+     "frReleve": true,
+     "sprite": "mossflower"
+    },
+    {
+     "type": "autre",
+     "en": "Dolloped-Up hairpiece",
+     "fr": "Extensions de fashionista",
+     "frReleve": true,
+     "sprite": "dolloped-uphairpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Ribbon",
+     "fr": "Ruban",
+     "frReleve": true,
+     "sprite": "ribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered ribbon",
+     "fr": "Ruban en vichy",
+     "frReleve": true,
+     "sprite": "checkeredribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Striped ribbon",
+     "fr": "Ruban à rayures",
+     "frReleve": true,
+     "sprite": "stripedribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Sylveon ribbon",
+     "fr": "Ruban Nymphali",
+     "frReleve": true,
+     "sprite": "sylveonribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Party glasses",
+     "fr": "Lunettes festives",
+     "frReleve": true,
+     "sprite": "partyglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious mask",
+     "fr": "Masque mystérieux",
+     "frReleve": true,
+     "sprite": "mysteriousmask"
+    },
+    {
+     "type": "autre",
+     "en": "Necktie",
+     "fr": "Cravate",
+     "frReleve": true,
+     "sprite": "necktie"
+    },
+    {
+     "type": "autre",
+     "en": "Striped necktie",
+     "fr": "Cravate à rayures",
+     "frReleve": true,
+     "sprite": "stripednecktie"
+    },
+    {
+     "type": "autre",
+     "en": "Bow tie",
+     "fr": "Nœud papillon",
+     "frReleve": true,
+     "sprite": "bowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Dotted bow tie",
+     "fr": "Nœud papillon à pois",
+     "frReleve": true,
+     "sprite": "dottedbowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Jabot",
+     "fr": "Jabot",
+     "frReleve": true,
+     "sprite": "jabot"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered jabot",
+     "fr": "Jabot en vichy",
+     "frReleve": true,
+     "sprite": "checkeredjabot"
+    },
+    {
+     "type": "autre",
+     "en": "Poke Ball bib",
+     "fr": "Bavette Poké Ball",
+     "frReleve": true,
+     "sprite": "pokeballbib"
+    },
+    {
+     "type": "autre",
+     "en": "Medal",
+     "fr": "Médaille",
+     "frReleve": true,
+     "sprite": "medal"
+    },
+    {
+     "type": "autre",
+     "en": "Gimmighoul wallet",
+     "fr": "Porte-monnaie Mordudor",
+     "frReleve": true,
+     "sprite": "gimmighoulwallet"
+    },
+    {
+     "type": "autre",
+     "en": "Healing wings",
+     "fr": "Ailes apaisantes",
+     "frReleve": true,
+     "sprite": "healingwings"
+    },
+    {
+     "type": "autre",
+     "en": "Black wings",
+     "fr": "Ailes noires",
+     "frReleve": true,
+     "sprite": "blackwings"
+    }
+   ],
+   "objets": [
+    {
+     "type": "objet",
+     "en": "Gaming fridge"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chest"
+    },
+    {
+     "type": "objet",
+     "en": "Antique closet"
+    },
+    {
+     "type": "objet",
+     "en": "Side table"
+    },
+    {
+     "type": "objet",
+     "en": "Garden table"
+    },
+    {
+     "type": "objet",
+     "en": "Kitchen table"
+    },
+    {
+     "type": "objet",
+     "en": "Push cart"
+    },
+    {
+     "type": "objet",
+     "en": "Exhibition stand"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious pedestal"
+    },
+    {
+     "type": "objet",
+     "en": "Antique table"
+    },
+    {
+     "type": "objet",
+     "en": "Cute table"
+    },
+    {
+     "type": "objet",
+     "en": "Resort table"
+    },
+    {
+     "type": "objet",
+     "en": "Chic table"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury table"
+    },
+    {
+     "type": "objet",
+     "en": "Avalugg Table"
+    },
+    {
+     "type": "objet",
+     "en": "Resort stool"
+    },
+    {
+     "type": "objet",
+     "en": "Waterproof seat"
+    },
+    {
+     "type": "objet",
+     "en": "Resort chair"
+    },
+    {
+     "type": "objet",
+     "en": "Chic chair"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy chair"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chair"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury chair"
+    },
+    {
+     "type": "objet",
+     "en": "Garden chair"
+    },
+    {
+     "type": "objet",
+     "en": "Cute chair"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming chair"
+    },
+    {
+     "type": "objet",
+     "en": "Resort sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Chic sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Garden bench"
+    },
+    {
+     "type": "objet",
+     "en": "Cute sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Resort bed"
+    },
+    {
+     "type": "objet",
+     "en": "Resort hammock"
+    },
+    {
+     "type": "objet",
+     "en": "Guest-room bed"
+    },
+    {
+     "type": "objet",
+     "en": "Antique bed"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury bed"
+    },
+    {
+     "type": "objet",
+     "en": "Cute bed"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming bed"
+    },
+    {
+     "type": "objet",
+     "en": "Wall mirror"
+    },
+    {
+     "type": "objet",
+     "en": "Large mirror"
+    },
+    {
+     "type": "objet",
+     "en": "Antique dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Cute dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Wiggly mirror"
+    },
+    {
+     "type": "methode",
+     "en": "Plate"
+    },
+    {
+     "type": "methode",
+     "en": "Party platter"
+    },
+    {
+     "type": "objet",
+     "en": "Mug"
+    },
+    {
+     "type": "objet",
+     "en": "Tea set"
+    },
+    {
+     "type": "objet",
+     "en": "Table setting"
+    },
+    {
+     "type": "objet",
+     "en": "Soda float"
+    },
+    {
+     "type": "objet",
+     "en": "Afternoon tea set"
+    },
+    {
+     "type": "objet",
+     "en": "Chocolate cookies"
+    },
+    {
+     "type": "objet",
+     "en": "Sandwiches"
+    },
+    {
+     "type": "objet",
+     "en": "Shaved ice"
+    },
+    {
+     "type": "objet",
+     "en": "Ribbon cake"
+    },
+    {
+     "type": "objet",
+     "en": "Small vase"
+    },
+    {
+     "type": "objet",
+     "en": "Leafy plant"
+    },
+    {
+     "type": "objet",
+     "en": "Pitcher-plant pot"
+    },
+    {
+     "type": "objet",
+     "en": "Extravagant flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Tall potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Flat-leaf plant"
+    },
+    {
+     "type": "objet",
+     "en": "Twisted potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Munna bank"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy pen"
+    },
+    {
+     "type": "objet",
+     "en": "Photo frame"
+    },
+    {
+     "type": "objet",
+     "en": "Wall photo frame"
+    },
+    {
+     "type": "objet",
+     "en": "Mini bookcase"
+    },
+    {
+     "type": "objet",
+     "en": "Bookcase"
+    },
+    {
+     "type": "objet",
+     "en": "Stone fireplace"
+    },
+    {
+     "type": "objet",
+     "en": "Dining cabinet"
+    },
+    {
+     "type": "objet",
+     "en": "Modern sink"
+    },
+    {
+     "type": "objet",
+     "en": "Washing machine"
+    },
+    {
+     "type": "objet",
+     "en": "Toilet"
+    },
+    {
+     "type": "objet",
+     "en": "Sink"
+    },
+    {
+     "type": "objet",
+     "en": "Towel rack"
+    },
+    {
+     "type": "objet",
+     "en": "Bathtime set"
+    },
+    {
+     "type": "objet",
+     "en": "Cleaning supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Shower"
+    },
+    {
+     "type": "objet",
+     "en": "Bathtub"
+    },
+    {
+     "type": "objet",
+     "en": "Bouncy blue bathtub"
+    },
+    {
+     "type": "objet",
+     "en": "Humidifier"
+    },
+    {
+     "type": "objet",
+     "en": "Funky diffuser"
+    },
+    {
+     "type": "objet",
+     "en": "Crystal ball"
+    },
+    {
+     "type": "objet",
+     "en": "Gold Teeth"
+    },
+    {
+     "type": "objet",
+     "en": "Big Nugget"
+    },
+    {
+     "type": "objet",
+     "en": "Balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Auspicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Malicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Clear Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Tidal Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious statue"
+    },
+    {
+     "type": "objet",
+     "en": "Fiery Magby statue"
+    },
+    {
+     "type": "objet",
+     "en": "Model space shuttle"
+    },
+    {
+     "type": "objet",
+     "en": "Wreath"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative storage shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative plant shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Antique clock"
+    },
+    {
+     "type": "objet",
+     "en": "Vine wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Berry wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling fan"
+    },
+    {
+     "type": "objet",
+     "en": "Castform weather charm"
+    },
+    {
+     "type": "objet",
+     "en": "Campfire"
+    },
+    {
+     "type": "objet",
+     "en": "Torch"
+    },
+    {
+     "type": "objet",
+     "en": "Slender candle"
+    },
+    {
+     "type": "objet",
+     "en": "Eerie candle"
+    },
+    {
+     "type": "objet",
+     "en": "Wall torch"
+    },
+    {
+     "type": "objet",
+     "en": "Firepit"
+    },
+    {
+     "type": "objet",
+     "en": "Bonfire"
+    },
+    {
+     "type": "objet",
+     "en": "Vending machine"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Chansey plant"
+    },
+    {
+     "type": "objet",
+     "en": "Garden ornament"
+    },
+    {
+     "type": "objet",
+     "en": "Garden flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Weather vane"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (landscape)"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (portrait)"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (still life)"
+    },
+    {
+     "type": "objet",
+     "en": "Bell"
+    },
+    {
+     "type": "methode",
+     "en": "Hot-spring spout"
+    },
+    {
+     "type": "objet",
+     "en": "Water basin"
+    },
+    {
+     "type": "objet",
+     "en": "Horsea fountain"
+    },
+    {
+     "type": "objet",
+     "en": "Raichu sign"
+    },
+    {
+     "type": "autre",
+     "en": "Heat Rock",
+     "fr": "Pierre chaude",
+     "frReleve": true,
+     "sprite": "heatrock"
+    },
+    {
+     "type": "autre",
+     "en": "Icy Rock",
+     "fr": "Pierre froide",
+     "frReleve": true,
+     "sprite": "icyrock"
+    },
+    {
+     "type": "autre",
+     "en": "Smooth Rock",
+     "fr": "Pierre sèche",
+     "frReleve": true,
+     "sprite": "smoothrock"
+    },
+    {
+     "type": "autre",
+     "en": "Damp Rock",
+     "fr": "Pierre humide",
+     "frReleve": true,
+     "sprite": "damprock"
+    },
+    {
+     "type": "objet",
+     "en": "Frame"
+    },
+    {
+     "type": "objet",
+     "en": "Cutting board"
+    },
+    {
+     "type": "objet",
+     "en": "Sprinkler"
+    },
+    {
+     "type": "objet",
+     "en": "Mushroom streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Town streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Harbor streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Chic streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Double streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Mushroom lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Plain lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Desk light"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball light"
+    },
+    {
+     "type": "objet",
+     "en": "Berry table lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Cute lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Model planet"
+    },
+    {
+     "type": "objet",
+     "en": "Red meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Orange meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Yellow meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Green meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Blue meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Indigo meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Violet meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Garden light"
+    },
+    {
+     "type": "objet",
+     "en": "Lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Seedot Lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Mirror ball"
+    },
+    {
+     "type": "objet",
+     "en": "Wall light"
+    },
+    {
+     "type": "objet",
+     "en": "Shell lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Fluorescent light"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming light"
+    },
+    {
+     "type": "objet",
+     "en": "Resort light"
+    },
+    {
+     "type": "objet",
+     "en": "String lights"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Berry hanging lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Surface light"
+    },
+    {
+     "type": "objet",
+     "en": "Spotlight"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chandelier"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (low do)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Re)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Mi)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Fa)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Sol)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (La)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Ti)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (High do)"
+    },
+    {
+     "type": "autre",
+     "en": "Tall grass",
+     "fr": "Herbe verte",
+     "frReleve": true,
+     "sprite": "tallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Yellow tall grass",
+     "fr": "Herbe jaune",
+     "frReleve": true,
+     "sprite": "yellowtallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Red tall grass",
+     "fr": "Herbe rouge",
+     "frReleve": true,
+     "sprite": "redtallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Pink tall grass",
+     "fr": "Herbe rose",
+     "frReleve": true,
+     "sprite": "pinktallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Green shoots",
+     "fr": "Pousses vertes",
+     "frReleve": true,
+     "sprite": "greenshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Yellow-green shoots",
+     "fr": "Pousses vert-jaune",
+     "frReleve": true,
+     "sprite": "yellow-greenshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Verdant shoots",
+     "fr": "Pousses vert profond",
+     "frReleve": true,
+     "sprite": "verdantshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Blue-green shoots",
+     "fr": "Pousses bleu-vert",
+     "frReleve": true,
+     "sprite": "blue-greenshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Duckweed",
+     "fr": "Lentilles d'eau",
+     "frReleve": true,
+     "sprite": "duckweed"
+    },
+    {
+     "type": "autre",
+     "en": "Flowering Duckweed",
+     "fr": "Fleurs de lentille d'eau",
+     "frReleve": true,
+     "sprite": "floweringduckweed"
+    },
+    {
+     "type": "autre",
+     "en": "Dense vines",
+     "fr": "Lierre enroulé",
+     "frReleve": true,
+     "sprite": "densevines"
+    },
+    {
+     "type": "autre",
+     "en": "Moss",
+     "fr": "Mousse",
+     "frReleve": true,
+     "sprite": "moss"
+    },
+    {
+     "type": "autre",
+     "en": "Fern",
+     "fr": "Fougère",
+     "frReleve": true,
+     "sprite": "fern"
+    },
+    {
+     "type": "objet",
+     "en": "Leppa tree"
+    },
+    {
+     "type": "autre",
+     "en": "Large palm tree",
+     "fr": "Grand palmier",
+     "frReleve": true,
+     "sprite": "largepalmtree"
+    },
+    {
+     "type": "autre",
+     "en": "Pointy tree",
+     "fr": "Arbre pointu",
+     "frReleve": true,
+     "sprite": "pointytree"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge",
+     "fr": "Buisson charmant",
+     "frReleve": true,
+     "sprite": "adorablehedge"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge",
+     "fr": "Buisson luxuriant",
+     "frReleve": true,
+     "sprite": "healthyhedge"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge",
+     "fr": "Buisson humide",
+     "frReleve": true,
+     "sprite": "damphedge"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge",
+     "fr": "Buisson chic",
+     "frReleve": true,
+     "sprite": "stylishhedge"
+    },
+    {
+     "type": "autre",
+     "en": "Square plant",
+     "fr": "Arbuste carré",
+     "frReleve": true,
+     "sprite": "squareplant"
+    },
+    {
+     "type": "autre",
+     "en": "Mossy boulder",
+     "fr": "Rocher moussu",
+     "frReleve": true,
+     "sprite": "mossyboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Molten rock",
+     "fr": "Rocher ardent",
+     "frReleve": true,
+     "sprite": "moltenrock"
+    },
+    {
+     "type": "autre",
+     "en": "Stalagmites",
+     "fr": "Stalagmites",
+     "frReleve": true,
+     "sprite": "stalagmites"
+    },
+    {
+     "type": "autre",
+     "en": "Stalactites",
+     "fr": "Stalactites",
+     "frReleve": true,
+     "sprite": "stalactites"
+    },
+    {
+     "type": "autre",
+     "en": "Icicle",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "icicle"
+    },
+    {
+     "type": "autre",
+     "en": "Crystal cluster",
+     "fr": "Cristal",
+     "frReleve": true,
+     "sprite": "crystalcluster"
+    },
+    {
+     "type": "methode",
+     "en": "Lace rug"
+    },
+    {
+     "type": "methode",
+     "en": "Balloon Poster"
+    },
+    {
+     "type": "methode",
+     "en": "Moonlight poster"
+    },
+    {
+     "type": "methode",
+     "en": "Dance poster"
+    },
+    {
+     "type": "methode",
+     "en": "Oil painting poster"
+    },
+    {
+     "type": "methode",
+     "en": "Windmill poster"
+    },
+    {
+     "type": "methode",
+     "en": "Townscape poster"
+    },
+    {
+     "type": "methode",
+     "en": "Mountain poster"
+    },
+    {
+     "type": "methode",
+     "en": "Acrylic poster"
+    },
+    {
+     "type": "methode",
+     "en": "Watercolor poster"
+    },
+    {
+     "type": "methode",
+     "en": "Passionate poster"
+    },
+    {
+     "type": "methode",
+     "en": "Growth poster"
+    },
+    {
+     "type": "methode",
+     "en": "Drink poster"
+    },
+    {
+     "type": "methode",
+     "en": "Golden poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean poster"
+    },
+    {
+     "type": "methode",
+     "en": "Meadow poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ninja poster"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate A",
+     "fr": "Tablette mystérieuse (A)",
+     "frReleve": true,
+     "sprite": "mysteriousslatea"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate B",
+     "fr": "Tablette mystérieuse (B)",
+     "frReleve": true,
+     "sprite": "mysteriousslateb"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate C",
+     "fr": "Tablette mystérieuse (C)",
+     "frReleve": true,
+     "sprite": "mysteriousslatec"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate D",
+     "fr": "Tablette mystérieuse (D)",
+     "frReleve": true,
+     "sprite": "mysteriousslated"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate E",
+     "fr": "Tablette mystérieuse (E)",
+     "frReleve": true,
+     "sprite": "mysteriousslatee"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate F",
+     "fr": "Tablette mystérieuse (F)",
+     "frReleve": true,
+     "sprite": "mysteriousslatef"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate G",
+     "fr": "Tablette mystérieuse (G)",
+     "frReleve": true,
+     "sprite": "mysteriousslateg"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate H",
+     "fr": "Tablette mystérieuse (H)",
+     "frReleve": true,
+     "sprite": "mysteriousslateh"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate I",
+     "fr": "Tablette mystérieuse (I)",
+     "frReleve": true,
+     "sprite": "mysteriousslatei"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate J",
+     "fr": "Tablette mystérieuse (J)",
+     "frReleve": true,
+     "sprite": "mysteriousslatej"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate K",
+     "fr": "Tablette mystérieuse (K)",
+     "frReleve": true,
+     "sprite": "mysteriousslatek"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate L",
+     "fr": "Tablette mystérieuse (L)",
+     "frReleve": true,
+     "sprite": "mysteriousslatel"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate M",
+     "fr": "Tablette mystérieuse (M)",
+     "frReleve": true,
+     "sprite": "mysteriousslatem"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate N",
+     "fr": "Tablette mystérieuse (N)",
+     "frReleve": true,
+     "sprite": "mysteriousslaten"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate O",
+     "fr": "Tablette mystérieuse (O)",
+     "frReleve": true,
+     "sprite": "mysteriousslateo"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate P",
+     "fr": "Tablette mystérieuse (P)",
+     "frReleve": true,
+     "sprite": "mysteriousslatep"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Q",
+     "fr": "Tablette mystérieuse (Q)",
+     "frReleve": true,
+     "sprite": "mysteriousslateq"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate R",
+     "fr": "Tablette mystérieuse (R)",
+     "frReleve": true,
+     "sprite": "mysteriousslater"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate S",
+     "fr": "Tablette mystérieuse (S)",
+     "frReleve": true,
+     "sprite": "mysteriousslates"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate T",
+     "fr": "Tablette mystérieuse (T)",
+     "frReleve": true,
+     "sprite": "mysteriousslatet"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate U",
+     "fr": "Tablette mystérieuse (U)",
+     "frReleve": true,
+     "sprite": "mysteriousslateu"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate V",
+     "fr": "Tablette mystérieuse (V)",
+     "frReleve": true,
+     "sprite": "mysteriousslatev"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate W",
+     "fr": "Tablette mystérieuse (W)",
+     "frReleve": true,
+     "sprite": "mysteriousslatew"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate X",
+     "fr": "Tablette mystérieuse (X)",
+     "frReleve": true,
+     "sprite": "mysteriousslatex"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Y",
+     "fr": "Tablette mystérieuse (Y)",
+     "frReleve": true,
+     "sprite": "mysteriousslatey"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Z",
+     "fr": "Tablette mystérieuse (Z)",
+     "frReleve": true,
+     "sprite": "mysteriousslatez"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate",
+     "fr": "Tablette mystérieuse (!?)",
+     "frReleve": true,
+     "sprite": "mysteriousslate"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish steps"
+    },
+    {
+     "type": "methode",
+     "en": "Simple door"
+    },
+    {
+     "type": "methode",
+     "en": "Boat door"
+    },
+    {
+     "type": "objet",
+     "en": "Modern door"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish door"
+    },
+    {
+     "type": "methode",
+     "en": "Brainy door"
+    },
+    {
+     "type": "objet",
+     "en": "Iron door"
+    },
+    {
+     "type": "methode",
+     "en": "Automatic doors"
+    },
+    {
+     "type": "objet",
+     "en": "Iron gate"
+    },
+    {
+     "type": "objet",
+     "en": "Glass window"
+    },
+    {
+     "type": "objet",
+     "en": "Window pane"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (upper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (middle)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Sash window"
+    },
+    {
+     "type": "methode",
+     "en": "Magikarp decoration"
+    },
+    {
+     "type": "methode",
+     "en": "Arch bridge"
+    },
+    {
+     "type": "methode",
+     "en": "Brick border (line)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick border (single)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick border (corner)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Water pillar quarter"
+    },
+    {
+     "type": "autre",
+     "en": "Vine",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "vine"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (white)"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge (blue)",
+     "fr": "Buisson charmant (bleu)",
+     "frReleve": false,
+     "sprite": "adorablehedge(blue)"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge (orange)",
+     "fr": "Buisson charmant (orange)",
+     "frReleve": false,
+     "sprite": "adorablehedge(orange)"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge (purple)",
+     "fr": "Buisson charmant (violet)",
+     "frReleve": false,
+     "sprite": "adorablehedge(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge (red)",
+     "fr": "Buisson charmant (rouge)",
+     "frReleve": false,
+     "sprite": "adorablehedge(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge (orange)",
+     "fr": "Buisson luxuriant (orange)",
+     "frReleve": false,
+     "sprite": "healthyhedge(orange)"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge (pink)",
+     "fr": "Buisson luxuriant (rose)",
+     "frReleve": false,
+     "sprite": "healthyhedge(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge (purple)",
+     "fr": "Buisson luxuriant (violet)",
+     "frReleve": false,
+     "sprite": "healthyhedge(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge (red)",
+     "fr": "Buisson luxuriant (rouge)",
+     "frReleve": false,
+     "sprite": "healthyhedge(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge (blue)",
+     "fr": "Buisson humide (bleu)",
+     "frReleve": false,
+     "sprite": "damphedge(blue)"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge (pink)",
+     "fr": "Buisson humide (rose)",
+     "frReleve": false,
+     "sprite": "damphedge(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge (red)",
+     "fr": "Buisson humide (rouge)",
+     "frReleve": false,
+     "sprite": "damphedge(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge (white)",
+     "fr": "Buisson humide (blanc)",
+     "frReleve": false,
+     "sprite": "damphedge(white)"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge (blue)",
+     "fr": "Buisson chic (bleu)",
+     "frReleve": false,
+     "sprite": "stylishhedge(blue)"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge (orange)",
+     "fr": "Buisson chic (orange)",
+     "frReleve": false,
+     "sprite": "stylishhedge(orange)"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge (purple)",
+     "fr": "Buisson chic (violet)",
+     "frReleve": false,
+     "sprite": "stylishhedge(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge (white)",
+     "fr": "Buisson chic (blanc)",
+     "frReleve": false,
+     "sprite": "stylishhedge(white)"
+    },
+    {
+     "type": "autre",
+     "en": "Glowing mushrooms (outdoor)",
+     "fr": "Champignons luisants (extérieur)",
+     "frReleve": false,
+     "sprite": "glowingmushrooms(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Seaweed (outdoor)",
+     "fr": "Algues (extérieur)",
+     "frReleve": false,
+     "sprite": "seaweed(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Seashell (outdoor)",
+     "fr": "Coquillage (extérieur)",
+     "frReleve": false,
+     "sprite": "seashell(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Sea glass fragments (outdoor)",
+     "fr": "Fragments de verre de mer (extérieur)",
+     "frReleve": false,
+     "sprite": "seaglassfragments(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Cave mushrooms (outdoor)",
+     "fr": "Champignons des grottes (extérieur)",
+     "frReleve": false,
+     "sprite": "cavemushrooms(outdoor)"
+    },
+    {
+     "type": "objet",
+     "en": "Dandy flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Flower table"
+    },
+    {
+     "type": "objet",
+     "en": "Flower cushion"
+    },
+    {
+     "type": "objet",
+     "en": "Flowery table setting"
+    },
+    {
+     "type": "objet",
+     "en": "Flower garland"
+    },
+    {
+     "type": "objet",
+     "en": "Flower backpack"
+    },
+    {
+     "type": "autre",
+     "en": "Cotton spores (outdoor)",
+     "fr": "Aigrettes (extérieur)",
+     "frReleve": false,
+     "sprite": "cottonspores(outdoor)"
+    },
+    {
+     "type": "objet",
+     "en": "Jump rope trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Red crystal cluster"
+    },
+    {
+     "type": "objet",
+     "en": "Jewel wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Treasure"
+    },
+    {
+     "type": "objet",
+     "en": "Oil lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Star closet"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud table"
+    },
+    {
+     "type": "objet",
+     "en": "Starry-sky bed"
+    },
+    {
+     "type": "objet",
+     "en": "Star-shaped Dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Telescope"
+    },
+    {
+     "type": "objet",
+     "en": "Moon clock"
+    },
+    {
+     "type": "objet",
+     "en": "Star wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Jirachi lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Star mat"
+    },
+    {
+     "type": "objet",
+     "en": "Hide-and-sneak trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Portal pod"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Poké Ball"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (sloped)"
+    },
+    {
+     "type": "methode",
+     "en": "Glass pane"
+    },
+    {
+     "type": "methode",
+     "en": "Glass pane (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Glass pane (sloped)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed shoots",
+     "fr": "Pousses des fonds marins",
+     "frReleve": true,
+     "sprite": "seabedshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Sea moss",
+     "fr": "Mousse marine",
+     "frReleve": true,
+     "sprite": "seamoss"
+    },
+    {
+     "type": "autre",
+     "en": "Lush seaweed",
+     "fr": "Algues hautes",
+     "frReleve": true,
+     "sprite": "lushseaweed"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers",
+     "fr": "Fleurs des fonds marins",
+     "frReleve": true,
+     "sprite": "seabedflowers"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Red)",
+     "fr": "Fleurs des fonds marins (rouge)",
+     "frReleve": false,
+     "sprite": "seabedflowers(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Pink)",
+     "fr": "Fleurs des fonds marins (rose)",
+     "frReleve": false,
+     "sprite": "seabedflowers(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Yellow)",
+     "fr": "Fleurs des fonds marins (jaune)",
+     "frReleve": false,
+     "sprite": "seabedflowers(yellow)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Purple)",
+     "fr": "Fleurs des fonds marins (violet)",
+     "frReleve": false,
+     "sprite": "seabedflowers(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Mossy ocean boulder",
+     "fr": "Rocher moussu marin",
+     "frReleve": true,
+     "sprite": "mossyoceanboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Chimney rocks",
+     "fr": "Cheminées rocheuses",
+     "frReleve": true,
+     "sprite": "chimneyrocks"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral",
+     "fr": "Corail de petite taille",
+     "frReleve": true,
+     "sprite": "smallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Red)",
+     "fr": "Corail de petite taille (rouge)",
+     "frReleve": false,
+     "sprite": "smallcoral(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Green)",
+     "fr": "Corail de petite taille (vert)",
+     "frReleve": false,
+     "sprite": "smallcoral(green)"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral",
+     "fr": "Corail oblong",
+     "frReleve": true,
+     "sprite": "tallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral (Purple)",
+     "fr": "Corail oblong (violet)",
+     "frReleve": false,
+     "sprite": "tallcoral(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Colorful corals",
+     "fr": "Coraux multicolores",
+     "frReleve": true,
+     "sprite": "colorfulcorals"
+    },
+    {
+     "type": "autre",
+     "en": "Twisty waterweed",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "twistywaterweed"
+    },
+    {
+     "type": "objet",
+     "en": "Big treasure chest"
+    },
+    {
+     "type": "objet",
+     "en": "Marine chest"
+    },
+    {
+     "type": "objet",
+     "en": "Marine closet"
+    },
+    {
+     "type": "objet",
+     "en": "Marine table"
+    },
+    {
+     "type": "objet",
+     "en": "Ornate stand"
+    },
+    {
+     "type": "objet",
+     "en": "Ornate table"
+    },
+    {
+     "type": "objet",
+     "en": "Seashell seat"
+    },
+    {
+     "type": "objet",
+     "en": "Marine chair"
+    },
+    {
+     "type": "objet",
+     "en": "Ornate chair"
+    },
+    {
+     "type": "objet",
+     "en": "Marine sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Ornate bed"
+    },
+    {
+     "type": "objet",
+     "en": "Marine dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Teaware set"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative plates"
+    },
+    {
+     "type": "objet",
+     "en": "Shop display case"
+    },
+    {
+     "type": "objet",
+     "en": "Shop fridge"
+    },
+    {
+     "type": "objet",
+     "en": "Ornate decorative shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Bottled ship"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkling jewelry"
+    },
+    {
+     "type": "objet",
+     "en": "Music box"
+    },
+    {
+     "type": "objet",
+     "en": "Harp"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Great Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Heal Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Quick Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Dive Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Net Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Lure Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Servers"
+    },
+    {
+     "type": "objet",
+     "en": "Wall plant"
+    },
+    {
+     "type": "objet",
+     "en": "Chimecho wind chime"
+    },
+    {
+     "type": "methode",
+     "en": "Wavy-pattern planter"
+    },
+    {
+     "type": "objet",
+     "en": "Gyarados fountain"
+    },
+    {
+     "type": "objet",
+     "en": "Primarina statue"
+    },
+    {
+     "type": "objet",
+     "en": "Cycle shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Supermarket sign"
+    },
+    {
+     "type": "objet",
+     "en": "Café sign"
+    },
+    {
+     "type": "objet",
+     "en": "Restaurant sign"
+    },
+    {
+     "type": "objet",
+     "en": "Gift shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble machine"
+    },
+    {
+     "type": "methode",
+     "en": "Wireless power-transmitter post"
+    },
+    {
+     "type": "methode",
+     "en": "Wireless power-transmitter switch post"
+    },
+    {
+     "type": "objet",
+     "en": "Dangling streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Pearl streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Lampion"
+    },
+    {
+     "type": "objet",
+     "en": "Cursola light"
+    },
+    {
+     "type": "objet",
+     "en": "Chain lamp"
+    },
+    {
+     "type": "methode",
+     "en": "Sleek steps"
+    },
+    {
+     "type": "methode",
+     "en": "Ornate door"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean door"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative cloth"
+    },
+    {
+     "type": "methode",
+     "en": "Ornate window"
+    },
+    {
+     "type": "methode",
+     "en": "Seashell fencing"
+    },
+    {
+     "type": "methode",
+     "en": "Ornate partition"
+    },
+    {
+     "type": "methode",
+     "en": "Pathway light (line)"
+    },
+    {
+     "type": "methode",
+     "en": "Pathway light (single)"
+    },
+    {
+     "type": "methode",
+     "en": "Pathway light (corner)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Swampert squad rug"
+    },
+    {
+     "type": "autre",
+     "en": "Ocean pals rug",
+     "fr": "Tapis camarades aquatiques",
+     "frReleve": true,
+     "sprite": "oceanpalsrug"
+    },
+    {
+     "type": "autre",
+     "en": "Wig-Wug rug",
+     "fr": "Tapis famille Taupikeau",
+     "frReleve": true,
+     "sprite": "wig-wugrug"
+    },
+    {
+     "type": "methode",
+     "en": "Thunder Wave poster"
+    },
+    {
+     "type": "methode",
+     "en": "Beach poster"
+    },
+    {
+     "type": "methode",
+     "en": "Surprise poster"
+    },
+    {
+     "type": "methode",
+     "en": "Safari poster"
+    },
+    {
+     "type": "methode",
+     "en": "Sunset poster"
+    },
+    {
+     "type": "methode",
+     "en": "Raging sea poster"
+    },
+    {
+     "type": "methode",
+     "en": "Roaring flame poster"
+    },
+    {
+     "type": "methode",
+     "en": "Bike poster"
+    },
+    {
+     "type": "autre",
+     "en": "Prism scale (outdoors)",
+     "fr": "Bel'Écaille (extérieur)",
+     "frReleve": false,
+     "sprite": "prismscale(outdoors)"
+    },
+    {
+     "type": "objet",
+     "en": "Beach volleyball set"
+    },
+    {
+     "type": "objet",
+     "en": "Floating lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Cofagrigus locker"
+    },
+    {
+     "type": "objet",
+     "en": "Ghost smoke projector"
+    },
+    {
+     "type": "objet",
+     "en": "Trevenant streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Pumpkin lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Pumpkin lantern tower"
+    },
+    {
+     "type": "objet",
+     "en": "Syrupy Apple tree"
+    },
+    {
+     "type": "objet",
+     "en": "Lovely flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Accessory case"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet table"
+    },
+    {
+     "type": "objet",
+     "en": "Accessory display"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet seat"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Futon"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet bed"
+    },
+    {
+     "type": "objet",
+     "en": "Fitting room"
+    },
+    {
+     "type": "objet",
+     "en": "Torterra Bonsai"
+    },
+    {
+     "type": "objet",
+     "en": "Wall photo display"
+    },
+    {
+     "type": "objet",
+     "en": "Shirt stack"
+    },
+    {
+     "type": "objet",
+     "en": "Clothing rack"
+    },
+    {
+     "type": "objet",
+     "en": "Squeezy horn"
+    },
+    {
+     "type": "objet",
+     "en": "Poke Toy"
+    },
+    {
+     "type": "objet",
+     "en": "Grand piano"
+    },
+    {
+     "type": "objet",
+     "en": "Magic box"
+    },
+    {
+     "type": "objet",
+     "en": "Poliwag incense"
+    },
+    {
+     "type": "objet",
+     "en": "Dippy Cramorant"
+    },
+    {
+     "type": "objet",
+     "en": "Butterfree doll"
+    },
+    {
+     "type": "objet",
+     "en": "Super spectacular balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Luminous heart"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet light"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (lamp)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (pole)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (tripod)"
+    },
+    {
+     "type": "objet",
+     "en": "Big curtain (left)"
+    },
+    {
+     "type": "objet",
+     "en": "Big curtain (right)"
+    },
+    {
+     "type": "objet",
+     "en": "Big curtain (rod)"
+    },
+    {
+     "type": "objet",
+     "en": "Star sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkle sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Flower sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Porygon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Psyduck sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Slowpoke sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Meowth sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Gengar sticker"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (pink)",
+     "fr": "Fleurs adorables (rose)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (white)",
+     "fr": "Fleurs adorables (blanc)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(white)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (blue)",
+     "fr": "Fleurs adorables (bleu)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(blue)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (purple)",
+     "fr": "Fleurs adorables (violet)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(purple)"
+    }
+   ],
+   "papiersPeints": [
+    {
+     "type": "objet",
+     "en": "Stone tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fluffy flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Arched tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Mosaic tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Starry-sky wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Woven carpeting (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Patterned aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Crystal wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Modern carpeting (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Iron-plate flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Shop tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Lined-stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Plaster wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cloth wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Square tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Levee (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cube light (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Dark marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Simple flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cobblestone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Broken-tiling wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Painted wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Striped wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cyber flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Rough wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Modern wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron plating (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hexagonal flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Simple square tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Felt mat (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Triangle-design flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Grass flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vertical-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Horizontal-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gingham print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Berry print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Marble (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Bubble print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vine print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Winter print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Leaf print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Flower print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Star print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Dynamic Ditto print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Pokémon Center wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Pop art wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Confectionery wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cushy wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stone pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Guest-room wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stately wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gradient wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Ornate wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Glossy tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vibrant glossy tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stately flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Rectangle tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Digital wall (wallpaper)"
+    },
+    {
+     "type": "autre",
+     "en": "Overlapping waves print (wallpaper)",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "overlappingwavesprint(wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Squiggly print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Chic anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Clustered corals print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful corals print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Pastel heart print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Fairy-tale sky print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon pop print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Sweets print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Square ditto print (wallpaper)"
+    }
+   ]
+  },
+  {
+   "cle": "cute",
+   "en": "Cute",
+   "fr": "Mignon",
+   "accessoires": [
+    {
+     "type": "autre",
+     "en": "Familiar hat 1",
+     "fr": "Chapeau nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat1"
+    },
+    {
+     "type": "autre",
+     "en": "Familiar hat 2",
+     "fr": "Casquette nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat2"
+    },
+    {
+     "type": "autre",
+     "en": "Three-strand hat",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "three-strandhat"
+    },
+    {
+     "type": "autre",
+     "en": "Preschooler hat",
+     "fr": "Chapeau de maternelle",
+     "frReleve": true,
+     "sprite": "preschoolerhat"
+    },
+    {
+     "type": "autre",
+     "en": "Sightseer hat",
+     "fr": "Chapeau de touriste",
+     "frReleve": true,
+     "sprite": "sightseerhat"
+    },
+    {
+     "type": "autre",
+     "en": "Decorative vacation glasses",
+     "fr": "Lunettes de plage décoratives",
+     "frReleve": true,
+     "sprite": "decorativevacationglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Pokémon Center hat",
+     "fr": "Chapeau du Centre Pokémon",
+     "frReleve": true,
+     "sprite": "pokemoncenterhat"
+    },
+    {
+     "type": "autre",
+     "en": "Chef's special hat",
+     "fr": "Toque fétiche de la cheffe",
+     "frReleve": true,
+     "sprite": "chefsspecialhat"
+    },
+    {
+     "type": "autre",
+     "en": "Bonnet",
+     "fr": "Coiffe",
+     "frReleve": true,
+     "sprite": "bonnet"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered Bonnet",
+     "fr": "Coiffe en vichy",
+     "frReleve": true,
+     "sprite": "checkeredbonnet"
+    },
+    {
+     "type": "autre",
+     "en": "Pikachu headband",
+     "fr": "Serre-tête Pikachu",
+     "frReleve": true,
+     "sprite": "pikachuheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Vulpix headband",
+     "fr": "Serre-tête Goupix",
+     "frReleve": true,
+     "sprite": "vulpixheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Alolan Vulpix headband",
+     "fr": "Serre-tête Goupix d'Alola",
+     "frReleve": true,
+     "sprite": "alolanvulpixheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Tiara",
+     "fr": "Diadème",
+     "frReleve": true,
+     "sprite": "tiara"
+    },
+    {
+     "type": "autre",
+     "en": "Golden tiara",
+     "fr": "Diadème en or",
+     "frReleve": true,
+     "sprite": "goldentiara"
+    },
+    {
+     "type": "autre",
+     "en": "Crescent headpiece",
+     "fr": "Anneau flottant",
+     "frReleve": true,
+     "sprite": "crescentheadpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Flower crown",
+     "fr": "Couronne de fleurs",
+     "frReleve": true,
+     "sprite": "flowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Orange flower crown",
+     "fr": "Couronne de fleurs orange",
+     "frReleve": true,
+     "sprite": "orangeflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Red flower crown",
+     "fr": "Couronne de fleurs rouge",
+     "frReleve": true,
+     "sprite": "redflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Blue flower crown",
+     "fr": "Couronne de fleurs bleue",
+     "frReleve": true,
+     "sprite": "blueflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Purple flower crown",
+     "fr": "Couronne de fleurs violette",
+     "frReleve": true,
+     "sprite": "purpleflowercrown"
+    },
+    {
+     "type": "autre",
+     "en": "Head leaf",
+     "fr": "Couvre-chef feuille",
+     "frReleve": true,
+     "sprite": "headleaf"
+    },
+    {
+     "type": "autre",
+     "en": "Mossflower",
+     "fr": "Couvre-chef mousse et fleur",
+     "frReleve": true,
+     "sprite": "mossflower"
+    },
+    {
+     "type": "autre",
+     "en": "Dolloped-Up hairpiece",
+     "fr": "Extensions de fashionista",
+     "frReleve": true,
+     "sprite": "dolloped-uphairpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Ribbon",
+     "fr": "Ruban",
+     "frReleve": true,
+     "sprite": "ribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered ribbon",
+     "fr": "Ruban en vichy",
+     "frReleve": true,
+     "sprite": "checkeredribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Striped ribbon",
+     "fr": "Ruban à rayures",
+     "frReleve": true,
+     "sprite": "stripedribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Sylveon ribbon",
+     "fr": "Ruban Nymphali",
+     "frReleve": true,
+     "sprite": "sylveonribbon"
+    },
+    {
+     "type": "autre",
+     "en": "Fake glasses",
+     "fr": "Lunettes sans verres",
+     "frReleve": true,
+     "sprite": "fakeglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Wobbuffet eye mask",
+     "fr": "Masque Qulbutoké",
+     "frReleve": true,
+     "sprite": "wobbuffeteyemask"
+    },
+    {
+     "type": "autre",
+     "en": "Ditto eye mask",
+     "fr": "Masque Métamorph",
+     "frReleve": true,
+     "sprite": "dittoeyemask"
+    },
+    {
+     "type": "autre",
+     "en": "Bow tie",
+     "fr": "Nœud papillon",
+     "frReleve": true,
+     "sprite": "bowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Dotted bow tie",
+     "fr": "Nœud papillon à pois",
+     "frReleve": true,
+     "sprite": "dottedbowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Jabot",
+     "fr": "Jabot",
+     "frReleve": true,
+     "sprite": "jabot"
+    },
+    {
+     "type": "autre",
+     "en": "Checkered jabot",
+     "fr": "Jabot en vichy",
+     "frReleve": true,
+     "sprite": "checkeredjabot"
+    },
+    {
+     "type": "autre",
+     "en": "Poke Ball bib",
+     "fr": "Bavette Poké Ball",
+     "frReleve": true,
+     "sprite": "pokeballbib"
+    },
+    {
+     "type": "autre",
+     "en": "Ditto bib",
+     "fr": "Bavette Métamorph",
+     "frReleve": true,
+     "sprite": "dittobib"
+    },
+    {
+     "type": "autre",
+     "en": "Gimmighoul wallet",
+     "fr": "Porte-monnaie Mordudor",
+     "frReleve": true,
+     "sprite": "gimmighoulwallet"
+    },
+    {
+     "type": "autre",
+     "en": "Name tag",
+     "fr": "Porte-nom",
+     "frReleve": true,
+     "sprite": "nametag"
+    },
+    {
+     "type": "autre",
+     "en": "Familiar backpack",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "familiarbackpack"
+    },
+    {
+     "type": "autre",
+     "en": "Substitute-doll bag",
+     "fr": "Sac Clonage",
+     "frReleve": true,
+     "sprite": "substitute-dollbag"
+    },
+    {
+     "type": "autre",
+     "en": "Squirtle bag",
+     "fr": "Sac Carapuce",
+     "frReleve": true,
+     "sprite": "squirtlebag"
+    },
+    {
+     "type": "autre",
+     "en": "Trapinch bag",
+     "fr": "Sac Kraknoix",
+     "frReleve": true,
+     "sprite": "trapinchbag"
+    },
+    {
+     "type": "autre",
+     "en": "Healing wings",
+     "fr": "Ailes apaisantes",
+     "frReleve": true,
+     "sprite": "healingwings"
+    },
+    {
+     "type": "autre",
+     "en": "Black wings",
+     "fr": "Ailes noires",
+     "frReleve": true,
+     "sprite": "blackwings"
+    }
+   ],
+   "objets": [
+    {
+     "type": "objet",
+     "en": "Poké Ball Chest"
+    },
+    {
+     "type": "objet",
+     "en": "Berry case"
+    },
+    {
+     "type": "objet",
+     "en": "Polygonal Shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Food counter"
+    },
+    {
+     "type": "objet",
+     "en": "Cute table"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art table"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball table"
+    },
+    {
+     "type": "objet",
+     "en": "Berry table"
+    },
+    {
+     "type": "objet",
+     "en": "Avalugg Table"
+    },
+    {
+     "type": "objet",
+     "en": "Berry chair"
+    },
+    {
+     "type": "objet",
+     "en": "Simple cushion"
+    },
+    {
+     "type": "objet",
+     "en": "Stylish stool"
+    },
+    {
+     "type": "objet",
+     "en": "Public seat"
+    },
+    {
+     "type": "objet",
+     "en": "Soft seat"
+    },
+    {
+     "type": "objet",
+     "en": "Spectator chair"
+    },
+    {
+     "type": "objet",
+     "en": "Cute chair"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art chair"
+    },
+    {
+     "type": "objet",
+     "en": "Cute sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball Sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art bed"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball bed"
+    },
+    {
+     "type": "objet",
+     "en": "Berry bed"
+    },
+    {
+     "type": "objet",
+     "en": "Cute bed"
+    },
+    {
+     "type": "objet",
+     "en": "Naptime bed"
+    },
+    {
+     "type": "objet",
+     "en": "Cute dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Wiggly mirror"
+    },
+    {
+     "type": "methode",
+     "en": "Party platter"
+    },
+    {
+     "type": "objet",
+     "en": "Picnic basket"
+    },
+    {
+     "type": "objet",
+     "en": "Mug"
+    },
+    {
+     "type": "objet",
+     "en": "Soda float"
+    },
+    {
+     "type": "objet",
+     "en": "Afternoon tea set"
+    },
+    {
+     "type": "objet",
+     "en": "Chocolate cookies"
+    },
+    {
+     "type": "objet",
+     "en": "Sandwiches"
+    },
+    {
+     "type": "objet",
+     "en": "Shaved ice"
+    },
+    {
+     "type": "objet",
+     "en": "Ribbon cake"
+    },
+    {
+     "type": "objet",
+     "en": "Berry basket"
+    },
+    {
+     "type": "objet",
+     "en": "Small vase"
+    },
+    {
+     "type": "objet",
+     "en": "Extravagant flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Munna bank"
+    },
+    {
+     "type": "objet",
+     "en": "Corkboard"
+    },
+    {
+     "type": "objet",
+     "en": "Dining cabinet"
+    },
+    {
+     "type": "objet",
+     "en": "Bathtime set"
+    },
+    {
+     "type": "objet",
+     "en": "Cleaning supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Bouncy blue bathtub"
+    },
+    {
+     "type": "objet",
+     "en": "Toy blocks"
+    },
+    {
+     "type": "objet",
+     "en": "Pinwheels"
+    },
+    {
+     "type": "objet",
+     "en": "Knitting supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Funky diffuser"
+    },
+    {
+     "type": "objet",
+     "en": "First aid kit"
+    },
+    {
+     "type": "objet",
+     "en": "Repel"
+    },
+    {
+     "type": "objet",
+     "en": "Balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Boo-in-the-box"
+    },
+    {
+     "type": "objet",
+     "en": "Wobbuffet Wobbler"
+    },
+    {
+     "type": "objet",
+     "en": "Fiery Magby statue"
+    },
+    {
+     "type": "objet",
+     "en": "Wreath"
+    },
+    {
+     "type": "objet",
+     "en": "Berry clock"
+    },
+    {
+     "type": "objet",
+     "en": "Rowlet clock"
+    },
+    {
+     "type": "objet",
+     "en": "Hanging banner"
+    },
+    {
+     "type": "objet",
+     "en": "Party bunting"
+    },
+    {
+     "type": "objet",
+     "en": "Vine wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Berry wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Castform weather charm"
+    },
+    {
+     "type": "objet",
+     "en": "Eevee doll"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu doll"
+    },
+    {
+     "type": "objet",
+     "en": "Clefairy doll"
+    },
+    {
+     "type": "objet",
+     "en": "Ditto doll"
+    },
+    {
+     "type": "objet",
+     "en": "Substitute doll"
+    },
+    {
+     "type": "objet",
+     "en": "Eerie candle"
+    },
+    {
+     "type": "objet",
+     "en": "Sandbox"
+    },
+    {
+     "type": "objet",
+     "en": "Tire toy"
+    },
+    {
+     "type": "objet",
+     "en": "Slide"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Chansey plant"
+    },
+    {
+     "type": "objet",
+     "en": "Garden ornament"
+    },
+    {
+     "type": "methode",
+     "en": "Planter"
+    },
+    {
+     "type": "objet",
+     "en": "Garden flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden birdhouse"
+    },
+    {
+     "type": "objet",
+     "en": "Mailbox"
+    },
+    {
+     "type": "objet",
+     "en": "Weather vane"
+    },
+    {
+     "type": "objet",
+     "en": "Small stage"
+    },
+    {
+     "type": "objet",
+     "en": "Canoe"
+    },
+    {
+     "type": "objet",
+     "en": "Inflatable boat"
+    },
+    {
+     "type": "objet",
+     "en": "Beach parasol"
+    },
+    {
+     "type": "objet",
+     "en": "Horsea fountain"
+    },
+    {
+     "type": "objet",
+     "en": "Raichu sign"
+    },
+    {
+     "type": "objet",
+     "en": "Photo cutout board"
+    },
+    {
+     "type": "objet",
+     "en": "Ditto Flag"
+    },
+    {
+     "type": "objet",
+     "en": "Mushroom streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Harbor streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Mushroom lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball light"
+    },
+    {
+     "type": "objet",
+     "en": "Berry table lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Cute lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Poké Ball lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Red meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Orange meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Yellow meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Green meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Blue meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Indigo meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Violet meteor lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Garden light"
+    },
+    {
+     "type": "objet",
+     "en": "Seedot Lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Wall light"
+    },
+    {
+     "type": "objet",
+     "en": "Shell lamp"
+    },
+    {
+     "type": "objet",
+     "en": "String lights"
+    },
+    {
+     "type": "objet",
+     "en": "Pop art lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Berry hanging lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (low do)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Re)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Mi)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Fa)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Sol)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (La)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (Ti)"
+    },
+    {
+     "type": "objet",
+     "en": "Music mat (High do)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower"
+    },
+    {
+     "type": "autre",
+     "en": "Adorable hedge",
+     "fr": "Buisson charmant",
+     "frReleve": true,
+     "sprite": "adorablehedge"
+    },
+    {
+     "type": "autre",
+     "en": "Healthy hedge",
+     "fr": "Buisson luxuriant",
+     "frReleve": true,
+     "sprite": "healthyhedge"
+    },
+    {
+     "type": "autre",
+     "en": "Damp hedge",
+     "fr": "Buisson humide",
+     "frReleve": true,
+     "sprite": "damphedge"
+    },
+    {
+     "type": "autre",
+     "en": "Stylish hedge",
+     "fr": "Buisson chic",
+     "frReleve": true,
+     "sprite": "stylishhedge"
+    },
+    {
+     "type": "autre",
+     "en": "Square plant",
+     "fr": "Arbuste carré",
+     "frReleve": true,
+     "sprite": "squareplant"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball doormat"
+    },
+    {
+     "type": "methode",
+     "en": "Ditto rug"
+    },
+    {
+     "type": "autre",
+     "en": "Slowpoke rug",
+     "fr": "Tapis Ramoloss",
+     "frReleve": true,
+     "sprite": "slowpokerug"
+    },
+    {
+     "type": "autre",
+     "en": "Charizard rug",
+     "fr": "Tapis Dracaufeu",
+     "frReleve": true,
+     "sprite": "charizardrug"
+    },
+    {
+     "type": "methode",
+     "en": "Lace rug"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball mat"
+    },
+    {
+     "type": "methode",
+     "en": "Balloon Poster"
+    },
+    {
+     "type": "methode",
+     "en": "Dance poster"
+    },
+    {
+     "type": "methode",
+     "en": "Oil painting poster"
+    },
+    {
+     "type": "methode",
+     "en": "Sunny poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ice cream poster"
+    },
+    {
+     "type": "methode",
+     "en": "Windmill poster"
+    },
+    {
+     "type": "methode",
+     "en": "Acrylic poster"
+    },
+    {
+     "type": "methode",
+     "en": "Watercolor poster"
+    },
+    {
+     "type": "methode",
+     "en": "Passionate poster"
+    },
+    {
+     "type": "methode",
+     "en": "Growth poster"
+    },
+    {
+     "type": "methode",
+     "en": "Drink poster"
+    },
+    {
+     "type": "methode",
+     "en": "Food poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean poster"
+    },
+    {
+     "type": "methode",
+     "en": "Meadow poster"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (upper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (middle)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Magikarp decoration"
+    },
+    {
+     "type": "methode",
+     "en": "Glossy awning"
+    },
+    {
+     "type": "methode",
+     "en": "Stone fencing"
+    },
+    {
+     "type": "objet",
+     "en": "Water pillar quarter"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (pink)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (red)"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower (yellow)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (blue)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (orange)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower (white)"
+    },
+    {
+     "type": "objet",
+     "en": "Dandy flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Flower table"
+    },
+    {
+     "type": "objet",
+     "en": "Flowery table setting"
+    },
+    {
+     "type": "objet",
+     "en": "Lunch box"
+    },
+    {
+     "type": "objet",
+     "en": "Hoppip water bottle"
+    },
+    {
+     "type": "objet",
+     "en": "Juice trio"
+    },
+    {
+     "type": "objet",
+     "en": "Flower garland"
+    },
+    {
+     "type": "objet",
+     "en": "Flower backpack"
+    },
+    {
+     "type": "objet",
+     "en": "Picnic blanket"
+    },
+    {
+     "type": "objet",
+     "en": "Inflatable Sudowoodo"
+    },
+    {
+     "type": "objet",
+     "en": "Star closet"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud table"
+    },
+    {
+     "type": "objet",
+     "en": "Starry-sky bed"
+    },
+    {
+     "type": "objet",
+     "en": "Telescope"
+    },
+    {
+     "type": "objet",
+     "en": "Moon clock"
+    },
+    {
+     "type": "objet",
+     "en": "Star wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Jirachi lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Star mat"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Poké Ball"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers",
+     "fr": "Fleurs des fonds marins",
+     "frReleve": true,
+     "sprite": "seabedflowers"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Red)",
+     "fr": "Fleurs des fonds marins (rouge)",
+     "frReleve": false,
+     "sprite": "seabedflowers(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Pink)",
+     "fr": "Fleurs des fonds marins (rose)",
+     "frReleve": false,
+     "sprite": "seabedflowers(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Yellow)",
+     "fr": "Fleurs des fonds marins (jaune)",
+     "frReleve": false,
+     "sprite": "seabedflowers(yellow)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Purple)",
+     "fr": "Fleurs des fonds marins (violet)",
+     "frReleve": false,
+     "sprite": "seabedflowers(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral",
+     "fr": "Corail de petite taille",
+     "frReleve": true,
+     "sprite": "smallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Red)",
+     "fr": "Corail de petite taille (rouge)",
+     "frReleve": false,
+     "sprite": "smallcoral(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Green)",
+     "fr": "Corail de petite taille (vert)",
+     "frReleve": false,
+     "sprite": "smallcoral(green)"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral",
+     "fr": "Corail oblong",
+     "frReleve": true,
+     "sprite": "tallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral (Purple)",
+     "fr": "Corail oblong (violet)",
+     "frReleve": false,
+     "sprite": "tallcoral(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Colorful corals",
+     "fr": "Coraux multicolores",
+     "frReleve": true,
+     "sprite": "colorfulcorals"
+    },
+    {
+     "type": "objet",
+     "en": "Marine chest"
+    },
+    {
+     "type": "objet",
+     "en": "Marine closet"
+    },
+    {
+     "type": "objet",
+     "en": "Marine table"
+    },
+    {
+     "type": "objet",
+     "en": "Seashell seat"
+    },
+    {
+     "type": "objet",
+     "en": "Marine chair"
+    },
+    {
+     "type": "objet",
+     "en": "Marine sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Cushion bed"
+    },
+    {
+     "type": "objet",
+     "en": "Marine dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative plates"
+    },
+    {
+     "type": "objet",
+     "en": "Shop display case"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkling jewelry"
+    },
+    {
+     "type": "objet",
+     "en": "Music box"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Great Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Heal Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Quick Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Dive Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Net Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Lure Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Windup Inkay"
+    },
+    {
+     "type": "objet",
+     "en": "Wall plant"
+    },
+    {
+     "type": "objet",
+     "en": "Chimecho wind chime"
+    },
+    {
+     "type": "objet",
+     "en": "Starmie doll"
+    },
+    {
+     "type": "methode",
+     "en": "Sandpile"
+    },
+    {
+     "type": "objet",
+     "en": "Sand toys"
+    },
+    {
+     "type": "methode",
+     "en": "Wavy-pattern planter"
+    },
+    {
+     "type": "objet",
+     "en": "Primarina statue"
+    },
+    {
+     "type": "objet",
+     "en": "Cycle shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Supermarket sign"
+    },
+    {
+     "type": "objet",
+     "en": "Café sign"
+    },
+    {
+     "type": "objet",
+     "en": "Restaurant sign"
+    },
+    {
+     "type": "objet",
+     "en": "Gift shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Dangling streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Pearl streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Cursola light"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative cloth"
+    },
+    {
+     "type": "methode",
+     "en": "Seashell fencing"
+    },
+    {
+     "type": "objet",
+     "en": "Swampert squad rug"
+    },
+    {
+     "type": "autre",
+     "en": "Ocean pals rug",
+     "fr": "Tapis camarades aquatiques",
+     "frReleve": true,
+     "sprite": "oceanpalsrug"
+    },
+    {
+     "type": "autre",
+     "en": "Wig-Wug rug",
+     "fr": "Tapis famille Taupikeau",
+     "frReleve": true,
+     "sprite": "wig-wugrug"
+    },
+    {
+     "type": "methode",
+     "en": "Battle poster"
+    },
+    {
+     "type": "methode",
+     "en": "Thunder Wave poster"
+    },
+    {
+     "type": "methode",
+     "en": "Beach poster"
+    },
+    {
+     "type": "methode",
+     "en": "Surprise poster"
+    },
+    {
+     "type": "methode",
+     "en": "Security poster"
+    },
+    {
+     "type": "methode",
+     "en": "Safari poster"
+    },
+    {
+     "type": "methode",
+     "en": "Sunset poster"
+    },
+    {
+     "type": "objet",
+     "en": "Sand bed"
+    },
+    {
+     "type": "objet",
+     "en": "Candy bucket"
+    },
+    {
+     "type": "objet",
+     "en": "Fun balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Eerie statue"
+    },
+    {
+     "type": "objet",
+     "en": "Trevenant streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Pumpkin lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Pumpkin lantern tower"
+    },
+    {
+     "type": "objet",
+     "en": "Apple pie"
+    },
+    {
+     "type": "objet",
+     "en": "Harvest basket"
+    },
+    {
+     "type": "objet",
+     "en": "Dipplin mixing bowl"
+    },
+    {
+     "type": "objet",
+     "en": "Kitchen scale"
+    },
+    {
+     "type": "objet",
+     "en": "Appley blender"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking utensils"
+    },
+    {
+     "type": "objet",
+     "en": "Accessory case"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet table"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet seat"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Futon"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet bed"
+    },
+    {
+     "type": "objet",
+     "en": "Fitting room"
+    },
+    {
+     "type": "objet",
+     "en": "Torterra Bonsai"
+    },
+    {
+     "type": "objet",
+     "en": "Shirt stack"
+    },
+    {
+     "type": "objet",
+     "en": "Clothing rack"
+    },
+    {
+     "type": "objet",
+     "en": "Soft dice"
+    },
+    {
+     "type": "objet",
+     "en": "Poke Toy"
+    },
+    {
+     "type": "objet",
+     "en": "Toy train set"
+    },
+    {
+     "type": "objet",
+     "en": "Balloon art"
+    },
+    {
+     "type": "objet",
+     "en": "Magic box"
+    },
+    {
+     "type": "objet",
+     "en": "Poliwag incense"
+    },
+    {
+     "type": "objet",
+     "en": "Dippy Cramorant"
+    },
+    {
+     "type": "objet",
+     "en": "Paper-chain wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "School handbag"
+    },
+    {
+     "type": "objet",
+     "en": "Butterfree doll"
+    },
+    {
+     "type": "objet",
+     "en": "Log seesaw"
+    },
+    {
+     "type": "objet",
+     "en": "Super spectacular balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Big photo cutout board"
+    },
+    {
+     "type": "objet",
+     "en": "Luminous heart"
+    },
+    {
+     "type": "objet",
+     "en": "Sweet light"
+    },
+    {
+     "type": "objet",
+     "en": "Heart sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Star sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Sparkle sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Flower sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Porygon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Psyduck sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Slowpoke sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Meowth sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Drifloon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Gengar sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Special platter"
+    },
+    {
+     "type": "objet",
+     "en": "Decorated tree"
+    },
+    {
+     "type": "objet",
+     "en": "Presents"
+    },
+    {
+     "type": "objet",
+     "en": "Jukebox"
+    },
+    {
+     "type": "objet",
+     "en": "Stocking"
+    },
+    {
+     "type": "objet",
+     "en": "Delibird clock"
+    },
+    {
+     "type": "objet",
+     "en": "Festive wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Ornamental stantler"
+    },
+    {
+     "type": "objet",
+     "en": "Sleigh"
+    },
+    {
+     "type": "objet",
+     "en": "Festive awning"
+    },
+    {
+     "type": "objet",
+     "en": "Snowflake party cooking pot"
+    },
+    {
+     "type": "objet",
+     "en": "Countdown fireworks launcher"
+    },
+    {
+     "type": "autre",
+     "en": "White gift box (outdoor)",
+     "fr": "Boîte cadeau blanche (extérieur)",
+     "frReleve": false,
+     "sprite": "whitegiftbox(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Red gift box (outdoor)",
+     "fr": "Boîte cadeau rouge (extérieur)",
+     "frReleve": false,
+     "sprite": "redgiftbox(outdoor)"
+    }
+   ],
+   "papiersPeints": [
+    {
+     "type": "methode",
+     "en": "Fluffy flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Mosaic tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Modern carpeting (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Shop tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Square tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Broken-tiling wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Modern wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Puffy-tree pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Felt mat (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Triangle-design flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Grass flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Polka-dot Print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vertical-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Horizontal-stripe print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gingham print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Berry print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Bubble print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vine print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Winter print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Leaf print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Flower print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Star print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Curry print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Dynamic Ditto print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Pokémon Center wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Pop art wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Confectionery wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Ditto transform print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Glossy tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vibrant glossy tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "autre",
+     "en": "Overlapping waves print (wallpaper)",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "overlappingwavesprint(wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Clustered corals print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful corals print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fanned-out Ditto print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Pastel heart print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Heart print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Fairy-tale sky print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon pop print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Sweets print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Liepard print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Square ditto print (wallpaper)"
+    }
+   ]
+  },
+  {
+   "cle": "clever",
+   "en": "Clever",
+   "fr": "Intelligence",
+   "accessoires": [
+    {
+     "type": "autre",
+     "en": "Familiar hat 2",
+     "fr": "Casquette nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat2"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket hat",
+     "fr": "Chapeau de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrockethat"
+    },
+    {
+     "type": "autre",
+     "en": "Pokémon Center hat",
+     "fr": "Chapeau du Centre Pokémon",
+     "frReleve": true,
+     "sprite": "pokemoncenterhat"
+    },
+    {
+     "type": "autre",
+     "en": "Top hat",
+     "fr": "Chapeau haut de forme",
+     "frReleve": true,
+     "sprite": "tophat"
+    },
+    {
+     "type": "autre",
+     "en": "Striped top hat",
+     "fr": "Chapeau haut de forme à rayures",
+     "frReleve": true,
+     "sprite": "stripedtophat"
+    },
+    {
+     "type": "autre",
+     "en": "Chef's special hat",
+     "fr": "Toque fétiche de la cheffe",
+     "frReleve": true,
+     "sprite": "chefsspecialhat"
+    },
+    {
+     "type": "autre",
+     "en": "Crown",
+     "fr": "Couronne",
+     "frReleve": true,
+     "sprite": "crown"
+    },
+    {
+     "type": "autre",
+     "en": "Golden crown",
+     "fr": "Couronne en or",
+     "frReleve": true,
+     "sprite": "goldencrown"
+    },
+    {
+     "type": "autre",
+     "en": "Tiara",
+     "fr": "Diadème",
+     "frReleve": true,
+     "sprite": "tiara"
+    },
+    {
+     "type": "autre",
+     "en": "Golden tiara",
+     "fr": "Diadème en or",
+     "frReleve": true,
+     "sprite": "goldentiara"
+    },
+    {
+     "type": "autre",
+     "en": "Head leaf",
+     "fr": "Couvre-chef feuille",
+     "frReleve": true,
+     "sprite": "headleaf"
+    },
+    {
+     "type": "autre",
+     "en": "Professor's headpiece",
+     "fr": "Couvre-chef du Professeur",
+     "frReleve": true,
+     "sprite": "professorsheadpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Dolloped-Up hairpiece",
+     "fr": "Extensions de fashionista",
+     "frReleve": true,
+     "sprite": "dolloped-uphairpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Scientist glasses",
+     "fr": "Lunettes d'Intello",
+     "frReleve": true,
+     "sprite": "scientistglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Goggly specs",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "gogglyspecs"
+    },
+    {
+     "type": "autre",
+     "en": "Fake glasses",
+     "fr": "Lunettes sans verres",
+     "frReleve": true,
+     "sprite": "fakeglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious mask",
+     "fr": "Masque mystérieux",
+     "frReleve": true,
+     "sprite": "mysteriousmask"
+    },
+    {
+     "type": "autre",
+     "en": "Snorkel mask",
+     "fr": "Masque avec tuba",
+     "frReleve": true,
+     "sprite": "snorkelmask"
+    },
+    {
+     "type": "autre",
+     "en": "Necktie",
+     "fr": "Cravate",
+     "frReleve": true,
+     "sprite": "necktie"
+    },
+    {
+     "type": "autre",
+     "en": "Striped necktie",
+     "fr": "Cravate à rayures",
+     "frReleve": true,
+     "sprite": "stripednecktie"
+    },
+    {
+     "type": "autre",
+     "en": "Bow tie",
+     "fr": "Nœud papillon",
+     "frReleve": true,
+     "sprite": "bowtie"
+    },
+    {
+     "type": "autre",
+     "en": "Dotted bow tie",
+     "fr": "Nœud papillon à pois",
+     "frReleve": true,
+     "sprite": "dottedbowtie"
+    },
+    {
+     "type": "autre",
+     "en": "ID card with lanyard",
+     "fr": "Badge d'identification avec lanière",
+     "frReleve": true,
+     "sprite": "idcardwithlanyard"
+    },
+    {
+     "type": "autre",
+     "en": "Medal",
+     "fr": "Médaille",
+     "frReleve": true,
+     "sprite": "medal"
+    },
+    {
+     "type": "autre",
+     "en": "Gimmighoul wallet",
+     "fr": "Porte-monnaie Mordudor",
+     "frReleve": true,
+     "sprite": "gimmighoulwallet"
+    },
+    {
+     "type": "autre",
+     "en": "Name tag",
+     "fr": "Porte-nom",
+     "frReleve": true,
+     "sprite": "nametag"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket bag",
+     "fr": "Sac de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrocketbag"
+    },
+    {
+     "type": "autre",
+     "en": "Substitute-doll bag",
+     "fr": "Sac Clonage",
+     "frReleve": true,
+     "sprite": "substitute-dollbag"
+    }
+   ],
+   "objets": [
+    {
+     "type": "objet",
+     "en": "Storage box"
+    },
+    {
+     "type": "objet",
+     "en": "Wall storage box"
+    },
+    {
+     "type": "objet",
+     "en": "Big storage box"
+    },
+    {
+     "type": "objet",
+     "en": "Office cabinet"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chest"
+    },
+    {
+     "type": "objet",
+     "en": "Office locker"
+    },
+    {
+     "type": "objet",
+     "en": "Antique closet"
+    },
+    {
+     "type": "objet",
+     "en": "Office shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Polygonal Shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Exhibition stand"
+    },
+    {
+     "type": "objet",
+     "en": "Antique table"
+    },
+    {
+     "type": "objet",
+     "en": "Office desk"
+    },
+    {
+     "type": "objet",
+     "en": "Study desk"
+    },
+    {
+     "type": "objet",
+     "en": "Office table"
+    },
+    {
+     "type": "objet",
+     "en": "Plain stool"
+    },
+    {
+     "type": "objet",
+     "en": "Resort stool"
+    },
+    {
+     "type": "objet",
+     "en": "Stylish stool"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial chair"
+    },
+    {
+     "type": "objet",
+     "en": "Iron chair"
+    },
+    {
+     "type": "objet",
+     "en": "Plain chair"
+    },
+    {
+     "type": "objet",
+     "en": "Resort chair"
+    },
+    {
+     "type": "objet",
+     "en": "Chic chair"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy chair"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chair"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury chair"
+    },
+    {
+     "type": "objet",
+     "en": "Folding chair"
+    },
+    {
+     "type": "objet",
+     "en": "Office chair"
+    },
+    {
+     "type": "objet",
+     "en": "Chic sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Antique sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Antique bed"
+    },
+    {
+     "type": "objet",
+     "en": "Antique dresser"
+    },
+    {
+     "type": "methode",
+     "en": "Party platter"
+    },
+    {
+     "type": "objet",
+     "en": "Mug"
+    },
+    {
+     "type": "objet",
+     "en": "Tea set"
+    },
+    {
+     "type": "objet",
+     "en": "Table setting"
+    },
+    {
+     "type": "objet",
+     "en": "Afternoon tea set"
+    },
+    {
+     "type": "objet",
+     "en": "Chocolate cookies"
+    },
+    {
+     "type": "objet",
+     "en": "Leafy plant"
+    },
+    {
+     "type": "objet",
+     "en": "Pitcher-plant pot"
+    },
+    {
+     "type": "objet",
+     "en": "Tall potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Flat-leaf plant"
+    },
+    {
+     "type": "objet",
+     "en": "Twisted potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Munna bank"
+    },
+    {
+     "type": "objet",
+     "en": "Pencil holder"
+    },
+    {
+     "type": "objet",
+     "en": "Fancy pen"
+    },
+    {
+     "type": "objet",
+     "en": "Letter"
+    },
+    {
+     "type": "objet",
+     "en": "Notepad"
+    },
+    {
+     "type": "objet",
+     "en": "Book"
+    },
+    {
+     "type": "objet",
+     "en": "Open Book"
+    },
+    {
+     "type": "autre",
+     "en": "Book pile",
+     "fr": "Livres en désordre",
+     "frReleve": true,
+     "sprite": "bookpile"
+    },
+    {
+     "type": "objet",
+     "en": "Papers"
+    },
+    {
+     "type": "objet",
+     "en": "Newspaper"
+    },
+    {
+     "type": "objet",
+     "en": "Photo frame"
+    },
+    {
+     "type": "objet",
+     "en": "Wall photo frame"
+    },
+    {
+     "type": "objet",
+     "en": "Corkboard"
+    },
+    {
+     "type": "objet",
+     "en": "CD rack"
+    },
+    {
+     "type": "objet",
+     "en": "Magazine rack"
+    },
+    {
+     "type": "objet",
+     "en": "Mini bookcase"
+    },
+    {
+     "type": "objet",
+     "en": "Bookcase"
+    },
+    {
+     "type": "objet",
+     "en": "Stone fireplace"
+    },
+    {
+     "type": "objet",
+     "en": "Modern sink"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking stove"
+    },
+    {
+     "type": "objet",
+     "en": "Microwave oven"
+    },
+    {
+     "type": "objet",
+     "en": "Refrigerator"
+    },
+    {
+     "type": "objet",
+     "en": "Fan"
+    },
+    {
+     "type": "objet",
+     "en": "Air conditioner"
+    },
+    {
+     "type": "objet",
+     "en": "Printer"
+    },
+    {
+     "type": "objet",
+     "en": "Washing machine"
+    },
+    {
+     "type": "objet",
+     "en": "Toilet"
+    },
+    {
+     "type": "objet",
+     "en": "Sink"
+    },
+    {
+     "type": "objet",
+     "en": "Shower"
+    },
+    {
+     "type": "objet",
+     "en": "Tablet"
+    },
+    {
+     "type": "objet",
+     "en": "Cell phone"
+    },
+    {
+     "type": "objet",
+     "en": "Laptop"
+    },
+    {
+     "type": "objet",
+     "en": "Computer"
+    },
+    {
+     "type": "objet",
+     "en": "Gaming PC"
+    },
+    {
+     "type": "objet",
+     "en": "Television"
+    },
+    {
+     "type": "objet",
+     "en": "Wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Arcade machine"
+    },
+    {
+     "type": "objet",
+     "en": "Alarm Clock"
+    },
+    {
+     "type": "objet",
+     "en": "Toy blocks"
+    },
+    {
+     "type": "objet",
+     "en": "Knitting supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Game Boy system"
+    },
+    {
+     "type": "objet",
+     "en": "Humidifier"
+    },
+    {
+     "type": "objet",
+     "en": "Funky diffuser"
+    },
+    {
+     "type": "objet",
+     "en": "First aid kit"
+    },
+    {
+     "type": "objet",
+     "en": "Crystal ball"
+    },
+    {
+     "type": "objet",
+     "en": "Microscope"
+    },
+    {
+     "type": "objet",
+     "en": "Science experiment"
+    },
+    {
+     "type": "objet",
+     "en": "Jumbled cords"
+    },
+    {
+     "type": "objet",
+     "en": "CD player"
+    },
+    {
+     "type": "objet",
+     "en": "Tabletop mic"
+    },
+    {
+     "type": "objet",
+     "en": "Audio mixer"
+    },
+    {
+     "type": "objet",
+     "en": "Gold Teeth"
+    },
+    {
+     "type": "objet",
+     "en": "Repel"
+    },
+    {
+     "type": "objet",
+     "en": "Boo-in-the-box"
+    },
+    {
+     "type": "objet",
+     "en": "Step stool"
+    },
+    {
+     "type": "objet",
+     "en": "Cardboard boxes"
+    },
+    {
+     "type": "objet",
+     "en": "Whiteboard"
+    },
+    {
+     "type": "objet",
+     "en": "Control unit"
+    },
+    {
+     "type": "objet",
+     "en": "Auspicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Malicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Clear Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Tidal Bell"
+    },
+    {
+     "type": "objet",
+     "en": "Fiery Magby statue"
+    },
+    {
+     "type": "objet",
+     "en": "Spacesuit"
+    },
+    {
+     "type": "objet",
+     "en": "Model space shuttle"
+    },
+    {
+     "type": "objet",
+     "en": "Spaceship"
+    },
+    {
+     "type": "objet",
+     "en": "Wall Calendar"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative bookshelf"
+    },
+    {
+     "type": "objet",
+     "en": "Antique clock"
+    },
+    {
+     "type": "objet",
+     "en": "Rowlet clock"
+    },
+    {
+     "type": "objet",
+     "en": "Berry wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Hanging scroll"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling fan"
+    },
+    {
+     "type": "objet",
+     "en": "Substitute doll"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby letter"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby notepad"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby book"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby papers"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby newspaper"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby tablet"
+    },
+    {
+     "type": "objet",
+     "en": "Grubby cell phone"
+    },
+    {
+     "type": "objet",
+     "en": "Sandbox"
+    },
+    {
+     "type": "objet",
+     "en": "Vending machine"
+    },
+    {
+     "type": "methode",
+     "en": "Perch"
+    },
+    {
+     "type": "objet",
+     "en": "Weather vane"
+    },
+    {
+     "type": "objet",
+     "en": "Gravestone"
+    },
+    {
+     "type": "objet",
+     "en": "Blank canvas"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (landscape)"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (portrait)"
+    },
+    {
+     "type": "objet",
+     "en": "Painting (still life)"
+    },
+    {
+     "type": "objet",
+     "en": "Cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Water basin"
+    },
+    {
+     "type": "objet",
+     "en": "Fishing rod"
+    },
+    {
+     "type": "objet",
+     "en": "Arrow sign"
+    },
+    {
+     "type": "objet",
+     "en": "Menu board"
+    },
+    {
+     "type": "objet",
+     "en": "Sign"
+    },
+    {
+     "type": "objet",
+     "en": "Signpost"
+    },
+    {
+     "type": "objet",
+     "en": "Information board"
+    },
+    {
+     "type": "objet",
+     "en": "Garbage bin"
+    },
+    {
+     "type": "objet",
+     "en": "Recycling bin"
+    },
+    {
+     "type": "methode",
+     "en": "Sewer-hole cover"
+    },
+    {
+     "type": "objet",
+     "en": "Fire hydrant"
+    },
+    {
+     "type": "objet",
+     "en": "Large ventilation fan"
+    },
+    {
+     "type": "methode",
+     "en": "Workbench"
+    },
+    {
+     "type": "objet",
+     "en": "Frame"
+    },
+    {
+     "type": "objet",
+     "en": "Cutting board"
+    },
+    {
+     "type": "methode",
+     "en": "Frying pan"
+    },
+    {
+     "type": "methode",
+     "en": "Cooking pot"
+    },
+    {
+     "type": "methode",
+     "en": "Bread oven"
+    },
+    {
+     "type": "objet",
+     "en": "Smelting furnace"
+    },
+    {
+     "type": "objet",
+     "en": "Metallic smelting furnace"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete mixer"
+    },
+    {
+     "type": "methode",
+     "en": "Crossing gate"
+    },
+    {
+     "type": "methode",
+     "en": "Elevator platform"
+    },
+    {
+     "type": "methode",
+     "en": "Lift platform"
+    },
+    {
+     "type": "objet",
+     "en": "Cash register"
+    },
+    {
+     "type": "objet",
+     "en": "Sprinkler"
+    },
+    {
+     "type": "methode",
+     "en": "Mini floodgate"
+    },
+    {
+     "type": "objet",
+     "en": "Utility pole"
+    },
+    {
+     "type": "objet",
+     "en": "Wireless power-transmitter switch"
+    },
+    {
+     "type": "objet",
+     "en": "Wireless power transmitter"
+    },
+    {
+     "type": "objet",
+     "en": "Mini generator"
+    },
+    {
+     "type": "objet",
+     "en": "Floor switch"
+    },
+    {
+     "type": "objet",
+     "en": "Wall switch"
+    },
+    {
+     "type": "objet",
+     "en": "Card reader"
+    },
+    {
+     "type": "objet",
+     "en": "Laser sensor"
+    },
+    {
+     "type": "objet",
+     "en": "Security camera"
+    },
+    {
+     "type": "objet",
+     "en": "Desk light"
+    },
+    {
+     "type": "objet",
+     "en": "Model planet"
+    },
+    {
+     "type": "objet",
+     "en": "Fluorescent light"
+    },
+    {
+     "type": "objet",
+     "en": "Antique chandelier"
+    },
+    {
+     "type": "methode",
+     "en": "Acrylic poster"
+    },
+    {
+     "type": "methode",
+     "en": "Watercolor poster"
+    },
+    {
+     "type": "methode",
+     "en": "Technology poster"
+    },
+    {
+     "type": "methode",
+     "en": "Golden poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ninja poster"
+    },
+    {
+     "type": "objet",
+     "en": "Town map"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket Wall Hanging"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate A",
+     "fr": "Tablette mystérieuse (A)",
+     "frReleve": true,
+     "sprite": "mysteriousslatea"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate B",
+     "fr": "Tablette mystérieuse (B)",
+     "frReleve": true,
+     "sprite": "mysteriousslateb"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate C",
+     "fr": "Tablette mystérieuse (C)",
+     "frReleve": true,
+     "sprite": "mysteriousslatec"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate D",
+     "fr": "Tablette mystérieuse (D)",
+     "frReleve": true,
+     "sprite": "mysteriousslated"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate E",
+     "fr": "Tablette mystérieuse (E)",
+     "frReleve": true,
+     "sprite": "mysteriousslatee"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate F",
+     "fr": "Tablette mystérieuse (F)",
+     "frReleve": true,
+     "sprite": "mysteriousslatef"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate G",
+     "fr": "Tablette mystérieuse (G)",
+     "frReleve": true,
+     "sprite": "mysteriousslateg"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate H",
+     "fr": "Tablette mystérieuse (H)",
+     "frReleve": true,
+     "sprite": "mysteriousslateh"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate I",
+     "fr": "Tablette mystérieuse (I)",
+     "frReleve": true,
+     "sprite": "mysteriousslatei"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate J",
+     "fr": "Tablette mystérieuse (J)",
+     "frReleve": true,
+     "sprite": "mysteriousslatej"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate K",
+     "fr": "Tablette mystérieuse (K)",
+     "frReleve": true,
+     "sprite": "mysteriousslatek"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate L",
+     "fr": "Tablette mystérieuse (L)",
+     "frReleve": true,
+     "sprite": "mysteriousslatel"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate M",
+     "fr": "Tablette mystérieuse (M)",
+     "frReleve": true,
+     "sprite": "mysteriousslatem"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate N",
+     "fr": "Tablette mystérieuse (N)",
+     "frReleve": true,
+     "sprite": "mysteriousslaten"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate O",
+     "fr": "Tablette mystérieuse (O)",
+     "frReleve": true,
+     "sprite": "mysteriousslateo"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate P",
+     "fr": "Tablette mystérieuse (P)",
+     "frReleve": true,
+     "sprite": "mysteriousslatep"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Q",
+     "fr": "Tablette mystérieuse (Q)",
+     "frReleve": true,
+     "sprite": "mysteriousslateq"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate R",
+     "fr": "Tablette mystérieuse (R)",
+     "frReleve": true,
+     "sprite": "mysteriousslater"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate S",
+     "fr": "Tablette mystérieuse (S)",
+     "frReleve": true,
+     "sprite": "mysteriousslates"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate T",
+     "fr": "Tablette mystérieuse (T)",
+     "frReleve": true,
+     "sprite": "mysteriousslatet"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate U",
+     "fr": "Tablette mystérieuse (U)",
+     "frReleve": true,
+     "sprite": "mysteriousslateu"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate V",
+     "fr": "Tablette mystérieuse (V)",
+     "frReleve": true,
+     "sprite": "mysteriousslatev"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate W",
+     "fr": "Tablette mystérieuse (W)",
+     "frReleve": true,
+     "sprite": "mysteriousslatew"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate X",
+     "fr": "Tablette mystérieuse (X)",
+     "frReleve": true,
+     "sprite": "mysteriousslatex"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Y",
+     "fr": "Tablette mystérieuse (Y)",
+     "frReleve": true,
+     "sprite": "mysteriousslatey"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate Z",
+     "fr": "Tablette mystérieuse (Z)",
+     "frReleve": true,
+     "sprite": "mysteriousslatez"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious Slate",
+     "fr": "Tablette mystérieuse (!?)",
+     "frReleve": true,
+     "sprite": "mysteriousslate"
+    },
+    {
+     "type": "methode",
+     "en": "Pulley"
+    },
+    {
+     "type": "methode",
+     "en": "Simple door"
+    },
+    {
+     "type": "objet",
+     "en": "Modern door"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish door"
+    },
+    {
+     "type": "methode",
+     "en": "Brainy door"
+    },
+    {
+     "type": "objet",
+     "en": "Iron door"
+    },
+    {
+     "type": "methode",
+     "en": "Automatic doors"
+    },
+    {
+     "type": "objet",
+     "en": "Window pane"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (upper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (middle)"
+    },
+    {
+     "type": "objet",
+     "en": "Stained-glass window (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Water pillar quarter"
+    },
+    {
+     "type": "autre",
+     "en": "Broken bookcase",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "brokenbookcase"
+    },
+    {
+     "type": "autre",
+     "en": "Seashell (outdoor)",
+     "fr": "Coquillage (extérieur)",
+     "frReleve": false,
+     "sprite": "seashell(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Sea glass fragments (outdoor)",
+     "fr": "Fragments de verre de mer (extérieur)",
+     "frReleve": false,
+     "sprite": "seaglassfragments(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Cave mushrooms (outdoor)",
+     "fr": "Champignons des grottes (extérieur)",
+     "frReleve": false,
+     "sprite": "cavemushrooms(outdoor)"
+    },
+    {
+     "type": "objet",
+     "en": "Jump rope trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Digital camera"
+    },
+    {
+     "type": "objet",
+     "en": "Map and compass"
+    },
+    {
+     "type": "objet",
+     "en": "Telescope"
+    },
+    {
+     "type": "objet",
+     "en": "Moon clock"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Hide-and-sneak trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Portal pod"
+    },
+    {
+     "type": "objet",
+     "en": "Safe"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Poké Ball"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Window pane (sloped)"
+    },
+    {
+     "type": "objet",
+     "en": "Teaware set"
+    },
+    {
+     "type": "objet",
+     "en": "Book stack"
+    },
+    {
+     "type": "objet",
+     "en": "Shop display case"
+    },
+    {
+     "type": "objet",
+     "en": "Shop shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Shop fridge"
+    },
+    {
+     "type": "objet",
+     "en": "Bottled ship"
+    },
+    {
+     "type": "objet",
+     "en": "Metronome"
+    },
+    {
+     "type": "objet",
+     "en": "Music box"
+    },
+    {
+     "type": "objet",
+     "en": "Harp"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Great Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Heal Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Quick Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Dive Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Net Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative Lure Ball"
+    },
+    {
+     "type": "objet",
+     "en": "Windup Inkay"
+    },
+    {
+     "type": "objet",
+     "en": "Toolbox"
+    },
+    {
+     "type": "objet",
+     "en": "Servers"
+    },
+    {
+     "type": "objet",
+     "en": "Decorative shop shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Wall clock"
+    },
+    {
+     "type": "objet",
+     "en": "Wall plant"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted tools"
+    },
+    {
+     "type": "objet",
+     "en": "Party ball"
+    },
+    {
+     "type": "objet",
+     "en": "Arrow sign (left)"
+    },
+    {
+     "type": "objet",
+     "en": "Arrow sign (right)"
+    },
+    {
+     "type": "objet",
+     "en": "Hanging sign"
+    },
+    {
+     "type": "objet",
+     "en": "Stone sign"
+    },
+    {
+     "type": "objet",
+     "en": "Slim information board"
+    },
+    {
+     "type": "objet",
+     "en": "Cycle shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Supermarket sign"
+    },
+    {
+     "type": "objet",
+     "en": "Café sign"
+    },
+    {
+     "type": "objet",
+     "en": "Restaurant sign"
+    },
+    {
+     "type": "objet",
+     "en": "Gift shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Standing frame"
+    },
+    {
+     "type": "objet",
+     "en": "Blender"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble machine"
+    },
+    {
+     "type": "methode",
+     "en": "Wireless power-transmitter post"
+    },
+    {
+     "type": "methode",
+     "en": "Wireless power-transmitter switch post"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine door"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine window"
+    },
+    {
+     "type": "methode",
+     "en": "Hatch"
+    },
+    {
+     "type": "methode",
+     "en": "Iron frame"
+    },
+    {
+     "type": "methode",
+     "en": "Floating logs"
+    },
+    {
+     "type": "methode",
+     "en": "Security poster"
+    },
+    {
+     "type": "objet",
+     "en": "Huge table"
+    },
+    {
+     "type": "objet",
+     "en": "Ghost smoke projector"
+    },
+    {
+     "type": "objet",
+     "en": "Dipplin mixing bowl"
+    },
+    {
+     "type": "objet",
+     "en": "Kitchen scale"
+    },
+    {
+     "type": "objet",
+     "en": "Appley blender"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking utensils"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Accessory display"
+    },
+    {
+     "type": "objet",
+     "en": "Torterra Bonsai"
+    },
+    {
+     "type": "objet",
+     "en": "Shirt stack"
+    },
+    {
+     "type": "objet",
+     "en": "Huge wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Tall wall monitor"
+    },
+    {
+     "type": "objet",
+     "en": "Retro television"
+    },
+    {
+     "type": "objet",
+     "en": "Soft dice"
+    },
+    {
+     "type": "objet",
+     "en": "Toy train set"
+    },
+    {
+     "type": "objet",
+     "en": "Grand piano"
+    },
+    {
+     "type": "objet",
+     "en": "Magic box"
+    },
+    {
+     "type": "objet",
+     "en": "Poliwag incense"
+    },
+    {
+     "type": "objet",
+     "en": "Dippy Cramorant"
+    },
+    {
+     "type": "objet",
+     "en": "School handbag"
+    },
+    {
+     "type": "objet",
+     "en": "Exclamation mark sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Question mark sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Porygon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Psyduck sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Slowpoke sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Meowth sticker"
+    }
+   ],
+   "papiersPeints": [
+    {
+     "type": "methode",
+     "en": "Wooden wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Arched tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Woven carpeting (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Patterned aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Modern carpeting (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Shop tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Diagonal wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Dark marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hardwood flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Painted wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cyber flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hexagonal flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Triangle-design flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Crisscross wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light wooden wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light marble flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Grass flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Tartan print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Marble (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Vine print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Swirl print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Winter print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Leaf print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light antique wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful fish-scale tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Digital wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Chic anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Neon pop print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Square ditto print (wallpaper)"
+    }
+   ]
+  },
+  {
+   "cle": "tough",
+   "en": "Tough",
+   "fr": "Robustesse",
+   "accessoires": [
+    {
+     "type": "autre",
+     "en": "Familiar hat 2",
+     "fr": "Casquette nostalgique",
+     "frReleve": true,
+     "sprite": "familiarhat2"
+    },
+    {
+     "type": "autre",
+     "en": "Red hat",
+     "fr": "Casquette de légende",
+     "frReleve": true,
+     "sprite": "redhat"
+    },
+    {
+     "type": "autre",
+     "en": "Three-strand hat",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "three-strandhat"
+    },
+    {
+     "type": "autre",
+     "en": "Helmet with headlamp",
+     "fr": "Casque avec lampe",
+     "frReleve": true,
+     "sprite": "helmetwithheadlamp"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket hat",
+     "fr": "Chapeau de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrockethat"
+    },
+    {
+     "type": "autre",
+     "en": "Sightseer hat",
+     "fr": "Chapeau de touriste",
+     "frReleve": true,
+     "sprite": "sightseerhat"
+    },
+    {
+     "type": "autre",
+     "en": "Decorative vacation glasses",
+     "fr": "Lunettes de plage décoratives",
+     "frReleve": true,
+     "sprite": "decorativevacationglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Chef's special hat",
+     "fr": "Toque fétiche de la cheffe",
+     "frReleve": true,
+     "sprite": "chefsspecialhat"
+    },
+    {
+     "type": "autre",
+     "en": "Crown",
+     "fr": "Couronne",
+     "frReleve": true,
+     "sprite": "crown"
+    },
+    {
+     "type": "autre",
+     "en": "Golden crown",
+     "fr": "Couronne en or",
+     "frReleve": true,
+     "sprite": "goldencrown"
+    },
+    {
+     "type": "autre",
+     "en": "Tauros headband",
+     "fr": "Serre-tête Tauros",
+     "frReleve": true,
+     "sprite": "taurosheadband"
+    },
+    {
+     "type": "autre",
+     "en": "Head leaf",
+     "fr": "Couvre-chef feuille",
+     "frReleve": true,
+     "sprite": "headleaf"
+    },
+    {
+     "type": "autre",
+     "en": "Head towel",
+     "fr": "Serviette pour la tête",
+     "frReleve": true,
+     "sprite": "headtowel"
+    },
+    {
+     "type": "autre",
+     "en": "Mossflower",
+     "fr": "Couvre-chef mousse et fleur",
+     "frReleve": true,
+     "sprite": "mossflower"
+    },
+    {
+     "type": "autre",
+     "en": "Dolloped-Up hairpiece",
+     "fr": "Extensions de fashionista",
+     "frReleve": true,
+     "sprite": "dolloped-uphairpiece"
+    },
+    {
+     "type": "autre",
+     "en": "Sunglasses",
+     "fr": "Lunettes de soleil",
+     "frReleve": true,
+     "sprite": "sunglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Party glasses",
+     "fr": "Lunettes festives",
+     "frReleve": true,
+     "sprite": "partyglasses"
+    },
+    {
+     "type": "autre",
+     "en": "Mysterious mask",
+     "fr": "Masque mystérieux",
+     "frReleve": true,
+     "sprite": "mysteriousmask"
+    },
+    {
+     "type": "autre",
+     "en": "Ditto eye mask",
+     "fr": "Masque Métamorph",
+     "frReleve": true,
+     "sprite": "dittoeyemask"
+    },
+    {
+     "type": "autre",
+     "en": "Snorkel mask",
+     "fr": "Masque avec tuba",
+     "frReleve": true,
+     "sprite": "snorkelmask"
+    },
+    {
+     "type": "autre",
+     "en": "Ditto bib",
+     "fr": "Bavette Métamorph",
+     "frReleve": true,
+     "sprite": "dittobib"
+    },
+    {
+     "type": "autre",
+     "en": "Medal",
+     "fr": "Médaille",
+     "frReleve": true,
+     "sprite": "medal"
+    },
+    {
+     "type": "autre",
+     "en": "Gimmighoul wallet",
+     "fr": "Porte-monnaie Mordudor",
+     "frReleve": true,
+     "sprite": "gimmighoulwallet"
+    },
+    {
+     "type": "autre",
+     "en": "Familiar backpack",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "familiarbackpack"
+    },
+    {
+     "type": "autre",
+     "en": "Team Rocket bag",
+     "fr": "Sac de la Team Rocket",
+     "frReleve": true,
+     "sprite": "teamrocketbag"
+    },
+    {
+     "type": "autre",
+     "en": "Substitute-doll bag",
+     "fr": "Sac Clonage",
+     "frReleve": true,
+     "sprite": "substitute-dollbag"
+    },
+    {
+     "type": "autre",
+     "en": "Squirtle bag",
+     "fr": "Sac Carapuce",
+     "frReleve": true,
+     "sprite": "squirtlebag"
+    },
+    {
+     "type": "autre",
+     "en": "Trapinch bag",
+     "fr": "Sac Kraknoix",
+     "frReleve": true,
+     "sprite": "trapinchbag"
+    },
+    {
+     "type": "autre",
+     "en": "Healing wings",
+     "fr": "Ailes apaisantes",
+     "frReleve": true,
+     "sprite": "healingwings"
+    },
+    {
+     "type": "autre",
+     "en": "Black wings",
+     "fr": "Ailes noires",
+     "frReleve": true,
+     "sprite": "blackwings"
+    }
+   ],
+   "objets": [
+    {
+     "type": "objet",
+     "en": "Straw table"
+    },
+    {
+     "type": "objet",
+     "en": "Log table"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden table"
+    },
+    {
+     "type": "objet",
+     "en": "Push cart"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious pedestal"
+    },
+    {
+     "type": "objet",
+     "en": "Berry table"
+    },
+    {
+     "type": "objet",
+     "en": "Stone table"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury table"
+    },
+    {
+     "type": "objet",
+     "en": "Avalugg Table"
+    },
+    {
+     "type": "objet",
+     "en": "Straw stool"
+    },
+    {
+     "type": "objet",
+     "en": "Log chair"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden stool"
+    },
+    {
+     "type": "objet",
+     "en": "Spectator chair"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury chair"
+    },
+    {
+     "type": "objet",
+     "en": "Folding chair"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden bench"
+    },
+    {
+     "type": "objet",
+     "en": "Stone bench"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury sofa"
+    },
+    {
+     "type": "objet",
+     "en": "Log Bed"
+    },
+    {
+     "type": "objet",
+     "en": "Straw bed"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden Bed"
+    },
+    {
+     "type": "objet",
+     "en": "Resort hammock"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury bed"
+    },
+    {
+     "type": "objet",
+     "en": "Naptime bed"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury dresser"
+    },
+    {
+     "type": "objet",
+     "en": "Pizza"
+    },
+    {
+     "type": "objet",
+     "en": "Fried potatoes"
+    },
+    {
+     "type": "objet",
+     "en": "Berry basket"
+    },
+    {
+     "type": "objet",
+     "en": "Small vase"
+    },
+    {
+     "type": "objet",
+     "en": "Pitcher-plant pot"
+    },
+    {
+     "type": "objet",
+     "en": "Extravagant flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Tall potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Flat-leaf plant"
+    },
+    {
+     "type": "objet",
+     "en": "Twisted potted plant"
+    },
+    {
+     "type": "objet",
+     "en": "Stone fireplace"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking stove"
+    },
+    {
+     "type": "objet",
+     "en": "Arcade machine"
+    },
+    {
+     "type": "objet",
+     "en": "Big drum"
+    },
+    {
+     "type": "objet",
+     "en": "Cool electric guitar"
+    },
+    {
+     "type": "objet",
+     "en": "Cool bass guitar"
+    },
+    {
+     "type": "objet",
+     "en": "Gold Teeth"
+    },
+    {
+     "type": "objet",
+     "en": "Big Nugget"
+    },
+    {
+     "type": "objet",
+     "en": "Punching game"
+    },
+    {
+     "type": "objet",
+     "en": "Wobbuffet Wobbler"
+    },
+    {
+     "type": "objet",
+     "en": "Step stool"
+    },
+    {
+     "type": "objet",
+     "en": "Cardboard boxes"
+    },
+    {
+     "type": "objet",
+     "en": "Control unit"
+    },
+    {
+     "type": "objet",
+     "en": "Auspicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Malicious Armor"
+    },
+    {
+     "type": "objet",
+     "en": "Ship's Wheel"
+    },
+    {
+     "type": "objet",
+     "en": "Mysterious statue"
+    },
+    {
+     "type": "objet",
+     "en": "Fiery Magby statue"
+    },
+    {
+     "type": "objet",
+     "en": "Gym emblem statue"
+    },
+    {
+     "type": "objet",
+     "en": "Spacesuit"
+    },
+    {
+     "type": "objet",
+     "en": "Model space shuttle"
+    },
+    {
+     "type": "objet",
+     "en": "Spaceship"
+    },
+    {
+     "type": "objet",
+     "en": "Wreath"
+    },
+    {
+     "type": "objet",
+     "en": "Vine wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Berry wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Hanging scroll"
+    },
+    {
+     "type": "objet",
+     "en": "Arcanine doll"
+    },
+    {
+     "type": "objet",
+     "en": "Dragonite doll"
+    },
+    {
+     "type": "objet",
+     "en": "Campfire"
+    },
+    {
+     "type": "objet",
+     "en": "Torch"
+    },
+    {
+     "type": "objet",
+     "en": "Slender candle"
+    },
+    {
+     "type": "objet",
+     "en": "Wall torch"
+    },
+    {
+     "type": "objet",
+     "en": "Firepit"
+    },
+    {
+     "type": "objet",
+     "en": "Bonfire"
+    },
+    {
+     "type": "objet",
+     "en": "Sandbox"
+    },
+    {
+     "type": "objet",
+     "en": "Tire toy"
+    },
+    {
+     "type": "objet",
+     "en": "Concrete pipe"
+    },
+    {
+     "type": "objet",
+     "en": "Punching bag"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Chansey plant"
+    },
+    {
+     "type": "objet",
+     "en": "Bike"
+    },
+    {
+     "type": "methode",
+     "en": "Planter"
+    },
+    {
+     "type": "methode",
+     "en": "Cart"
+    },
+    {
+     "type": "methode",
+     "en": "Perch"
+    },
+    {
+     "type": "objet",
+     "en": "Gravestone"
+    },
+    {
+     "type": "objet",
+     "en": "Cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Water basin"
+    },
+    {
+     "type": "objet",
+     "en": "Canoe"
+    },
+    {
+     "type": "objet",
+     "en": "Fishing rod"
+    },
+    {
+     "type": "objet",
+     "en": "Worn wooden crate"
+    },
+    {
+     "type": "objet",
+     "en": "Wooden crate"
+    },
+    {
+     "type": "objet",
+     "en": "Barrel"
+    },
+    {
+     "type": "objet",
+     "en": "Garbage bags"
+    },
+    {
+     "type": "objet",
+     "en": "Nonburnable garbage (outdoor)"
+    },
+    {
+     "type": "methode",
+     "en": "Traffic cone"
+    },
+    {
+     "type": "methode",
+     "en": "Sewer-hole cover"
+    },
+    {
+     "type": "objet",
+     "en": "Fire hydrant"
+    },
+    {
+     "type": "objet",
+     "en": "Sandbags"
+    },
+    {
+     "type": "objet",
+     "en": "Excavation tools"
+    },
+    {
+     "type": "objet",
+     "en": "Tires"
+    },
+    {
+     "type": "objet",
+     "en": "Metal drum"
+    },
+    {
+     "type": "objet",
+     "en": "Construction supplies"
+    },
+    {
+     "type": "objet",
+     "en": "Iron pipes"
+    },
+    {
+     "type": "objet",
+     "en": "Wheelbarrow"
+    },
+    {
+     "type": "objet",
+     "en": "Large ventilation fan"
+    },
+    {
+     "type": "autre",
+     "en": "Heat Rock",
+     "fr": "Pierre chaude",
+     "frReleve": true,
+     "sprite": "heatrock"
+    },
+    {
+     "type": "autre",
+     "en": "Icy Rock",
+     "fr": "Pierre froide",
+     "frReleve": true,
+     "sprite": "icyrock"
+    },
+    {
+     "type": "autre",
+     "en": "Smooth Rock",
+     "fr": "Pierre sèche",
+     "frReleve": true,
+     "sprite": "smoothrock"
+    },
+    {
+     "type": "autre",
+     "en": "Damp Rock",
+     "fr": "Pierre humide",
+     "frReleve": true,
+     "sprite": "damprock"
+    },
+    {
+     "type": "methode",
+     "en": "Workbench"
+    },
+    {
+     "type": "methode",
+     "en": "Community box"
+    },
+    {
+     "type": "objet",
+     "en": "Cutting board"
+    },
+    {
+     "type": "methode",
+     "en": "Frying pan"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish frying pan"
+    },
+    {
+     "type": "methode",
+     "en": "Cooking pot"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish cooking pot"
+    },
+    {
+     "type": "methode",
+     "en": "Bread oven"
+    },
+    {
+     "type": "objet",
+     "en": "Smelting furnace"
+    },
+    {
+     "type": "objet",
+     "en": "Metallic smelting furnace"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete mixer"
+    },
+    {
+     "type": "methode",
+     "en": "Railway track"
+    },
+    {
+     "type": "methode",
+     "en": "Crossing gate"
+    },
+    {
+     "type": "methode",
+     "en": "Handcar"
+    },
+    {
+     "type": "methode",
+     "en": "Lift platform"
+    },
+    {
+     "type": "methode",
+     "en": "Mini floodgate"
+    },
+    {
+     "type": "objet",
+     "en": "Luxury lamp"
+    },
+    {
+     "type": "objet",
+     "en": "Lantern"
+    },
+    {
+     "type": "autre",
+     "en": "Tall grass",
+     "fr": "Herbe verte",
+     "frReleve": true,
+     "sprite": "tallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Yellow tall grass",
+     "fr": "Herbe jaune",
+     "frReleve": true,
+     "sprite": "yellowtallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Red tall grass",
+     "fr": "Herbe rouge",
+     "frReleve": true,
+     "sprite": "redtallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Pink tall grass",
+     "fr": "Herbe rose",
+     "frReleve": true,
+     "sprite": "pinktallgrass"
+    },
+    {
+     "type": "autre",
+     "en": "Green shoots",
+     "fr": "Pousses vertes",
+     "frReleve": true,
+     "sprite": "greenshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Yellow-green shoots",
+     "fr": "Pousses vert-jaune",
+     "frReleve": true,
+     "sprite": "yellow-greenshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Verdant shoots",
+     "fr": "Pousses vert profond",
+     "frReleve": true,
+     "sprite": "verdantshoots"
+    },
+    {
+     "type": "autre",
+     "en": "Blue-green shoots",
+     "fr": "Pousses bleu-vert",
+     "frReleve": true,
+     "sprite": "blue-greenshoots"
+    },
+    {
+     "type": "objet",
+     "en": "Leppa tree"
+    },
+    {
+     "type": "autre",
+     "en": "Large palm tree",
+     "fr": "Grand palmier",
+     "frReleve": true,
+     "sprite": "largepalmtree"
+    },
+    {
+     "type": "autre",
+     "en": "Pointy tree",
+     "fr": "Arbre pointu",
+     "frReleve": true,
+     "sprite": "pointytree"
+    },
+    {
+     "type": "objet",
+     "en": "Wildflowers"
+    },
+    {
+     "type": "objet",
+     "en": "Seashore flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Mountain flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Skyland flowers"
+    },
+    {
+     "type": "objet",
+     "en": "Beautiful flower"
+    },
+    {
+     "type": "objet",
+     "en": "Cute flower"
+    },
+    {
+     "type": "objet",
+     "en": "Elegant flower"
+    },
+    {
+     "type": "objet",
+     "en": "Robust flower"
+    },
+    {
+     "type": "autre",
+     "en": "Driftwood",
+     "fr": "Bois flotté",
+     "frReleve": true,
+     "sprite": "driftwood"
+    },
+    {
+     "type": "autre",
+     "en": "Large boulder",
+     "fr": "Grosse pierre",
+     "frReleve": true,
+     "sprite": "largeboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Mossy boulder",
+     "fr": "Rocher moussu",
+     "frReleve": true,
+     "sprite": "mossyboulder"
+    },
+    {
+     "type": "autre",
+     "en": "Molten rock",
+     "fr": "Rocher ardent",
+     "frReleve": true,
+     "sprite": "moltenrock"
+    },
+    {
+     "type": "autre",
+     "en": "Cooled molten rock",
+     "fr": "Rocher ardent refroidi",
+     "frReleve": true,
+     "sprite": "cooledmoltenrock"
+    },
+    {
+     "type": "autre",
+     "en": "Stalagmites",
+     "fr": "Stalagmites",
+     "frReleve": true,
+     "sprite": "stalagmites"
+    },
+    {
+     "type": "autre",
+     "en": "Stalactites",
+     "fr": "Stalactites",
+     "frReleve": true,
+     "sprite": "stalactites"
+    },
+    {
+     "type": "autre",
+     "en": "Icicle",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "icicle"
+    },
+    {
+     "type": "objet",
+     "en": "Strength rock"
+    },
+    {
+     "type": "autre",
+     "en": "Charizard rug",
+     "fr": "Tapis Dracaufeu",
+     "frReleve": true,
+     "sprite": "charizardrug"
+    },
+    {
+     "type": "methode",
+     "en": "Moonlight poster"
+    },
+    {
+     "type": "methode",
+     "en": "Mountain poster"
+    },
+    {
+     "type": "methode",
+     "en": "Passionate poster"
+    },
+    {
+     "type": "methode",
+     "en": "Speedy poster"
+    },
+    {
+     "type": "methode",
+     "en": "Growth poster"
+    },
+    {
+     "type": "methode",
+     "en": "Food poster"
+    },
+    {
+     "type": "methode",
+     "en": "Golden poster"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean poster"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket Wall Hanging"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden steps"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish steps"
+    },
+    {
+     "type": "objet",
+     "en": "Stone steps"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete steps"
+    },
+    {
+     "type": "methode",
+     "en": "Brick steps"
+    },
+    {
+     "type": "objet",
+     "en": "Iron steps"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden ladder"
+    },
+    {
+     "type": "objet",
+     "en": "Iron ladder"
+    },
+    {
+     "type": "objet",
+     "en": "Wire"
+    },
+    {
+     "type": "objet",
+     "en": "Metal chain"
+    },
+    {
+     "type": "objet",
+     "en": "Rope"
+    },
+    {
+     "type": "methode",
+     "en": "Pulley"
+    },
+    {
+     "type": "methode",
+     "en": "Shutter"
+    },
+    {
+     "type": "methode",
+     "en": "Magikarp decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Corrugated metal"
+    },
+    {
+     "type": "methode",
+     "en": "Protruding wall"
+    },
+    {
+     "type": "methode",
+     "en": "Curved eave"
+    },
+    {
+     "type": "methode",
+     "en": "Harbor pole"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden siding (panel)"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden siding (corner)"
+    },
+    {
+     "type": "methode",
+     "en": "Grate fencing"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden path"
+    },
+    {
+     "type": "methode",
+     "en": "Stepping stones"
+    },
+    {
+     "type": "methode",
+     "en": "Grate flooring"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete slab"
+    },
+    {
+     "type": "objet",
+     "en": "Iron-scaffold plank"
+    },
+    {
+     "type": "objet",
+     "en": "Iron scaffold"
+    },
+    {
+     "type": "methode",
+     "en": "Arch bridge"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete border (line)"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete border (single)"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete border (corner)"
+    },
+    {
+     "type": "methode",
+     "en": "Sideways log"
+    },
+    {
+     "type": "methode",
+     "en": "Upright log"
+    },
+    {
+     "type": "methode",
+     "en": "Iron beam"
+    },
+    {
+     "type": "methode",
+     "en": "Iron column"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Extravagant pillar (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Round pillar (lower)"
+    },
+    {
+     "type": "methode",
+     "en": "Roof support"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (downward curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical cross)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (vertical)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (upward curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (upward T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (downward T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal curve)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal T)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron pipe (horizontal cross)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone debris"
+    },
+    {
+     "type": "objet",
+     "en": "Metal Debris"
+    },
+    {
+     "type": "autre",
+     "en": "Wood fragments",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "woodfragments"
+    },
+    {
+     "type": "objet",
+     "en": "Stone fragments"
+    },
+    {
+     "type": "autre",
+     "en": "Worn lumber",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "wornlumber"
+    },
+    {
+     "type": "autre",
+     "en": "Sturdy stick (outdoor)",
+     "fr": "Branche robuste (extérieur)",
+     "frReleve": false,
+     "sprite": "sturdystick(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Stone (outdoor)",
+     "fr": "Pierre (extérieur)",
+     "frReleve": false,
+     "sprite": "stone(outdoor)"
+    },
+    {
+     "type": "autre",
+     "en": "Cave mushrooms (outdoor)",
+     "fr": "Champignons des grottes (extérieur)",
+     "frReleve": false,
+     "sprite": "cavemushrooms(outdoor)"
+    },
+    {
+     "type": "objet",
+     "en": "Flower garland"
+    },
+    {
+     "type": "objet",
+     "en": "Flower backpack"
+    },
+    {
+     "type": "objet",
+     "en": "Inflatable Sudowoodo"
+    },
+    {
+     "type": "objet",
+     "en": "Jump rope trophy"
+    },
+    {
+     "type": "objet",
+     "en": "Camping chair"
+    },
+    {
+     "type": "objet",
+     "en": "Sleeping bag"
+    },
+    {
+     "type": "objet",
+     "en": "Adventure kit"
+    },
+    {
+     "type": "objet",
+     "en": "Map and compass"
+    },
+    {
+     "type": "objet",
+     "en": "Treasure"
+    },
+    {
+     "type": "objet",
+     "en": "Oil lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Cloud cannon"
+    },
+    {
+     "type": "objet",
+     "en": "Hide-and-sneak trophy"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers",
+     "fr": "Fleurs des fonds marins",
+     "frReleve": true,
+     "sprite": "seabedflowers"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Red)",
+     "fr": "Fleurs des fonds marins (rouge)",
+     "frReleve": false,
+     "sprite": "seabedflowers(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Pink)",
+     "fr": "Fleurs des fonds marins (rose)",
+     "frReleve": false,
+     "sprite": "seabedflowers(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Yellow)",
+     "fr": "Fleurs des fonds marins (jaune)",
+     "frReleve": false,
+     "sprite": "seabedflowers(yellow)"
+    },
+    {
+     "type": "autre",
+     "en": "Seabed flowers (Purple)",
+     "fr": "Fleurs des fonds marins (violet)",
+     "frReleve": false,
+     "sprite": "seabedflowers(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "White driftwood",
+     "fr": "Bois flotté blanc",
+     "frReleve": true,
+     "sprite": "whitedriftwood"
+    },
+    {
+     "type": "autre",
+     "en": "Chimney rocks",
+     "fr": "Cheminées rocheuses",
+     "frReleve": true,
+     "sprite": "chimneyrocks"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral",
+     "fr": "Corail de petite taille",
+     "frReleve": true,
+     "sprite": "smallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Red)",
+     "fr": "Corail de petite taille (rouge)",
+     "frReleve": false,
+     "sprite": "smallcoral(red)"
+    },
+    {
+     "type": "autre",
+     "en": "Small coral (Green)",
+     "fr": "Corail de petite taille (vert)",
+     "frReleve": false,
+     "sprite": "smallcoral(green)"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral",
+     "fr": "Corail oblong",
+     "frReleve": true,
+     "sprite": "tallcoral"
+    },
+    {
+     "type": "autre",
+     "en": "Tall coral (Purple)",
+     "fr": "Corail oblong (violet)",
+     "frReleve": false,
+     "sprite": "tallcoral(purple)"
+    },
+    {
+     "type": "autre",
+     "en": "Colorful corals",
+     "fr": "Coraux multicolores",
+     "frReleve": true,
+     "sprite": "colorfulcorals"
+    },
+    {
+     "type": "objet",
+     "en": "Bottled ship"
+    },
+    {
+     "type": "objet",
+     "en": "Toolbox"
+    },
+    {
+     "type": "objet",
+     "en": "Wall plant"
+    },
+    {
+     "type": "objet",
+     "en": "Wall-mounted tools"
+    },
+    {
+     "type": "objet",
+     "en": "Running shoes"
+    },
+    {
+     "type": "methode",
+     "en": "Sandpile"
+    },
+    {
+     "type": "objet",
+     "en": "Sand toys"
+    },
+    {
+     "type": "objet",
+     "en": "Gyarados fountain"
+    },
+    {
+     "type": "objet",
+     "en": "Primarina statue"
+    },
+    {
+     "type": "objet",
+     "en": "Stone sign"
+    },
+    {
+     "type": "objet",
+     "en": "Cycle shop sign"
+    },
+    {
+     "type": "objet",
+     "en": "Blender"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine door"
+    },
+    {
+     "type": "methode",
+     "en": "Ocean door"
+    },
+    {
+     "type": "methode",
+     "en": "Submarine window"
+    },
+    {
+     "type": "methode",
+     "en": "Hatch"
+    },
+    {
+     "type": "methode",
+     "en": "Netting"
+    },
+    {
+     "type": "methode",
+     "en": "Floating logs"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (upper)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (middle)"
+    },
+    {
+     "type": "methode",
+     "en": "Twisty pillar (lower)"
+    },
+    {
+     "type": "objet",
+     "en": "Swampert squad rug"
+    },
+    {
+     "type": "methode",
+     "en": "Battle poster"
+    },
+    {
+     "type": "methode",
+     "en": "Security poster"
+    },
+    {
+     "type": "methode",
+     "en": "Sunset poster"
+    },
+    {
+     "type": "methode",
+     "en": "Wild poster"
+    },
+    {
+     "type": "methode",
+     "en": "Fighting poster"
+    },
+    {
+     "type": "methode",
+     "en": "Raging sea poster"
+    },
+    {
+     "type": "methode",
+     "en": "Roaring flame poster"
+    },
+    {
+     "type": "methode",
+     "en": "Bike poster"
+    },
+    {
+     "type": "objet",
+     "en": "Cooler"
+    },
+    {
+     "type": "objet",
+     "en": "Sand bed"
+    },
+    {
+     "type": "objet",
+     "en": "Beach volleyball set"
+    },
+    {
+     "type": "objet",
+     "en": "Cofagrigus locker"
+    },
+    {
+     "type": "objet",
+     "en": "Ghost smoke projector"
+    },
+    {
+     "type": "objet",
+     "en": "Eerie statue"
+    },
+    {
+     "type": "objet",
+     "en": "Trevenant streetlight"
+    },
+    {
+     "type": "objet",
+     "en": "Pumpkin lantern"
+    },
+    {
+     "type": "objet",
+     "en": "Harvest basket"
+    },
+    {
+     "type": "objet",
+     "en": "Dipplin mixing bowl"
+    },
+    {
+     "type": "objet",
+     "en": "Kitchen scale"
+    },
+    {
+     "type": "objet",
+     "en": "Appley blender"
+    },
+    {
+     "type": "objet",
+     "en": "Cooking utensils"
+    },
+    {
+     "type": "objet",
+     "en": "Industrial shelf"
+    },
+    {
+     "type": "objet",
+     "en": "Torterra Bonsai"
+    },
+    {
+     "type": "objet",
+     "en": "Squeezy horn"
+    },
+    {
+     "type": "objet",
+     "en": "Smoke machine"
+    },
+    {
+     "type": "objet",
+     "en": "Log seesaw"
+    },
+    {
+     "type": "objet",
+     "en": "Super spectacular balloons"
+    },
+    {
+     "type": "objet",
+     "en": "Big photo cutout board"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (lamp)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (pole)"
+    },
+    {
+     "type": "objet",
+     "en": "Studio light (tripod)"
+    },
+    {
+     "type": "objet",
+     "en": "Porygon sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Pikachu sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Gengar sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Hyper Beam sticker"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (pink)",
+     "fr": "Fleurs adorables (rose)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(pink)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (white)",
+     "fr": "Fleurs adorables (blanc)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(white)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (blue)",
+     "fr": "Fleurs adorables (bleu)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(blue)"
+    },
+    {
+     "type": "autre",
+     "en": "Lovely flowers (purple)",
+     "fr": "Fleurs adorables (violet)",
+     "frReleve": false,
+     "sprite": "lovelyflowers(purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Decorated tree"
+    },
+    {
+     "type": "objet",
+     "en": "Festive wall decoration"
+    },
+    {
+     "type": "objet",
+     "en": "Ornamental stantler"
+    },
+    {
+     "type": "objet",
+     "en": "Sleigh"
+    },
+    {
+     "type": "objet",
+     "en": "Snowflake party cooking pot"
+    },
+    {
+     "type": "objet",
+     "en": "Countdown fireworks launcher"
+    }
+   ],
+   "papiersPeints": [
+    {
+     "type": "methode",
+     "en": "Wooden wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish gold wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Patterned aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Aged-stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Warning wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Iron-plate flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Concrete wall (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Lined-stone flooring (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Stone brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Diagonal wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Brick flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Levee (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron tiling (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hardwood flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cobblestone wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Hay pile (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Broken-tiling wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Striped wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron plating (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Scrap cube (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Puffy-tree pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Crisscross wooden flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Light wooden wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish bronze wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish iron wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Grass flooring (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Argyle print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Berry print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Poké Ball print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Marble (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Houndstooth print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Swirl print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Zig-zag print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Curry print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Cushy wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stylish brick wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Wooden pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stone pillar (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Ditto transform print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stately wall (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Stately flooring (wallpaper)"
+    },
+    {
+     "type": "autre",
+     "en": "Overlapping waves print (wallpaper)",
+     "fr": null,
+     "frReleve": false,
+     "sprite": "overlappingwavesprint(wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Chic anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Colorful anchor print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Clustered corals print (wallpaper)"
+    },
+    {
+     "type": "methode",
+     "en": "Fanned-out Ditto print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Liepard print (wallpaper)"
+    },
+    {
+     "type": "objet",
+     "en": "Team Rocket print (wallpaper)"
+    }
+   ]
+  }
+ ]
+}

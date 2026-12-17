@@ -9,7 +9,7 @@ import './AppHeader.css'
 const ONGLETS = [
   // Les villes se consultent dans le Pokédex, groupé par ville (cf. PokedexPage).
   { to: '/habitat', libelle: 'Habitat', Icone: IconeMaison },
-  // Objets, Méthodes, Recettes, Préférences et Îles partagent un onglet : le catalogue d'abord, le
+  // Objets, Tendances, Méthodes, Recettes, Préférences et Îles partagent un onglet : le catalogue d'abord, le
   // reste au survol.
   {
     to: '/objets',
@@ -17,6 +17,8 @@ const ONGLETS = [
     Icone: IconeCaisse,
     sousMenu: [
       { cle: '/objets', libelle: 'Objets', to: '/objets' },
+      // Les séances photo du DLC Déclic Déco : quels objets mettre sur la photo pour le thème du moment.
+      { cle: '/tendances', libelle: 'Tendances', to: '/tendances' },
       { cle: '/methodes', libelle: 'Méthodes de fabrication', to: '/methodes' },
       { cle: '/recettes', libelle: 'Recettes', to: '/recettes' },
       { cle: '/preferences', libelle: 'Préférences', to: '/preferences' },

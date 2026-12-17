@@ -23,6 +23,7 @@ const ConstructionPage = lazy(() => import('./pages/ConstructionPage'))
 const InspirationsPage = lazy(() => import('./pages/InspirationsPage'))
 const IlesDeRevePage = lazy(() => import('./pages/IlesDeRevePage'))
 const EvenementsPage = lazy(() => import('./pages/EvenementsPage'))
+const TendancesPage = lazy(() => import('./pages/TendancesPage'))
 
 /**
  * L'ancienne page Villes, fondue dans le Pokédex : ses liens (favoris, fil d'Ariane d'une
@@ -54,6 +55,7 @@ function App() {
             <Route path="objet/:nom" element={<ObjetPage />} />
             <Route path="construction" element={<ConstructionPage />} />
             <Route path="inspirations" element={<InspirationsPage />} />
+            <Route path="tendances" element={<TendancesPage />} />
             <Route path="*" element={<AccueilPage />} />
           </Route>
         </Routes>

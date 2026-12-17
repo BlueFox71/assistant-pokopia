@@ -1,0 +1,185 @@
+/**
+ * Page Tendances : trois colonnes côte à côte, chacune avec son propre défilement, pour
+ * voir d'un coup ce qu'on habille, ce qu'on pose et ce qu'on met au sol. Les colonnes
+ * prennent la hauteur de la fenêtre sous la barre d'outils collante : la page elle-même ne
+ * défile presque plus, seules les listes bougent.
+ *
+ * Les entrées sont des objets : chaque case prend le fond bleu ciel de la charte.
+ */
+
+/* ---- Starmilly, présentatrice de la page ----
+   C'est elle qui donne la tendance en jeu : elle se tient à droite de l'en-tête, entière et
+   opaque, détachée du fond par un halo orchidée, et annonce le thème dans une bulle. Elle
+   déborde vers le haut, à côté du fil d'Ariane, pour ne pas allonger l'en-tête. */
+.tendances-tete { align-items: flex-end; }
+.tendances-hote {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: -56px;
+}
+.tendances-scene {
+  position: relative;
+  flex: none;
+  width: 190px;
+  height: 200px;
+}
+.tendances-halo {
+  position: absolute;
+  inset: 12% 4% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--actif) 45%, transparent), transparent);
+}
+.tendances-starmilly {
+  position: relative;
+  display: block;
+  height: 200px;
+  width: auto;
+  margin: 0 auto;
+  transform-origin: 50% 100%;
+  animation: starmilly-entree .6s ease-out;
+  user-select: none;
+}
+@keyframes starmilly-entree {
+  0% { transform: translateY(10px) rotate(-6deg) scale(.94); }
+  55% { transform: translateY(-4px) rotate(3deg) scale(1.02); }
+  100% { transform: none; }
+}
+
+/* La bulle : pointe vers Starmilly, à sa droite. */
+.tendances-bulle {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 300px;
+  margin: 0 10px 40px 0;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 2px solid var(--actif);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  color: var(--ink-2);
+  animation: bulle-entree .35s ease-out;
+}
+.tendances-bulle strong { font-family: var(--display); font-size: 17px; color: var(--actif-ink); }
+.tendances-bulle::after {
+  content: '';
+  position: absolute;
+  right: -11px;
+  bottom: 18px;
+  width: 18px;
+  height: 18px;
+  background: var(--surface);
+  border-right: 2px solid var(--actif);
+  border-bottom: 2px solid var(--actif);
+  transform: rotate(-45deg);
+}
+@keyframes bulle-entree {
+  from { opacity: 0; transform: translateY(6px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Les confettis, autour d'elle. */
+.confetti {
+  position: absolute;
+  display: block;
+  transform: rotate(var(--angle));
+  animation: confetti-flotte 6s ease-in-out infinite;
+}
+.confetti-rect { width: 8px; height: 12px; border-radius: 2px; }
+.confetti-rond { width: 8px; height: 8px; border-radius: 50%; }
+.confetti-ruban { width: 4px; height: 16px; border-radius: 2px; }
+.confetti-accent { background: var(--accent); }
+.confetti-actif { background: var(--actif); }
+.confetti-second { background: var(--second); }
+.confetti-ambre { background: hsl(42 90% 60%); }
+@keyframes confetti-flotte {
+  0%, 100% { transform: translateY(0) rotate(var(--angle)); }
+  50% { transform: translateY(7px) rotate(calc(var(--angle) + 25deg)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .confetti, .tendances-starmilly, .tendances-bulle { animation: none; }
+}
+
+/* Sur téléphone, plus de place pour déborder : elle se range sous le titre, en plus petit. */
+@media (max-width: 820px) {
+  .tendances-hote { margin-top: 0; }
+  .tendances-scene { width: 130px; height: 140px; }
+  .tendances-starmilly { height: 140px; }
+}
+
+.tendances-colonnes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  padding-block: 16px 8px;
+}
+
+.tendances-colonne {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: calc(100vh - 230px);
+  min-height: 360px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.tendances-colonne-tete {
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.tendances-colonne-tete h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: 17px;
+  color: var(--accent-ink);
+}
+.tendances-colonne-tete p { margin: 4px 0 0; font-size: 12.5px; color: var(--ink-3); }
+.tendances-compte { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--ink-3); }
+
+/* La grille remplit la largeur de sa colonne : autant de cases de 64 px qu'il en tient. */
+.tendances-grille {
+  flex: 1;
+  overflow-y: auto;
+  align-content: start;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+}
+
+.tendances-case {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+a.tendances-case:hover,
+.tendances-case:focus-visible { border-color: var(--accent-ink); }
+.tendances-case img { width: 56px; height: 56px; }
+.tendances-sans-image { width: 56px; height: 56px; }
+
+.tendances-vide { margin: 0; padding: 24px 14px; text-align: center; color: var(--ink-3); font-size: 13px; }
+
+.wrap.note-source { margin: 4px auto 24px; font-size: 12.5px; color: var(--ink-3); }
+
+/* Sous la largeur d'une tablette, trois colonnes de 200 px coupent tous les noms : elles
+   s'empilent, et chacune garde un défilement borné pour que la suivante reste atteignable. */
+@media (max-width: 820px) {
+  .tendances-colonnes { grid-template-columns: 1fr; }
+  .tendances-colonne { height: auto; max-height: 70vh; min-height: 0; }
+}

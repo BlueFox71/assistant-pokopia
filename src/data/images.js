@@ -36,6 +36,14 @@ const modulesMethodes = import.meta.glob('./sprites/methodes/*.webp', {
   eager: true,
 })
 
+/* Ce que les tendances comptent sans qu'on l'ait au catalogue (accessoires, décor naturel),
+   cf. scripts/importer-serebii-tendances.mjs. */
+const modulesTendances = import.meta.glob('./sprites/tendances/*.webp', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+})
+
 /** `./sprites/objets/plainchest.webp` -> `plainchest` */
 const cleDepuisChemin = (chemin) =>
   (chemin.split('/').pop() || '').replace(/\.webp$/i, '')
@@ -50,6 +58,10 @@ const objetsParCle = indexer(modulesObjets)
 const pokemonParCle = indexer(modulesPokemon)
 const alimentsParCle = indexer(modulesAliments)
 const methodesParCle = indexer(modulesMethodes)
+const tendancesParCle = indexer(modulesTendances)
+
+/** URL de la vignette d'une entrée de tendance hors catalogue, ou null. */
+export const urlSpriteTendance = (cle) => (cle && tendancesParCle.get(cle)) || null
 
 /** URL de la vignette d'un objet, ou null si la clé est inconnue. */
 export const urlSpriteObjet = (cle) => (cle && objetsParCle.get(cle)) || null

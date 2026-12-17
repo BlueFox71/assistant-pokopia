@@ -1,10 +1,7 @@
-<!-- version: 1.14 -->
+<!-- version: 1.15 -->
 
 ### Nouveautés
-- **Événements à venir** : la page Événements annonce aussi les événements attendus mais pas encore datés, avec le statut « Prochainement ». Le premier est **la Saint-Valentin de Sucroquin**, trouvée dans les fichiers de la mise à jour 3.0.0 et attendue vers la mi-février 2027. On y offre des Fleurs sublimes à ses Pokémon, qui donnent en échange des Chococœurs décorés, contre lesquels Sucroquin propose 10 meubles de café. Ses objets seront ajoutés quand il sera officiellement annoncé.
-
-### Améliorations
-- **Taille des Pokémon du DLC Déclic Déco** : les 20 nouveaux Pokémon et Cadoizo ont maintenant leur taille, grand (2×2) ou normal, au lieu de « À vérifier ». Sont grands : Boskara, Torterra, Papilusion, Delcatty, Dodrio, Granbull, Goupelin et Cresselia.
+- **Tendances** : une nouvelle page, dans le menu Objets, pour les séances photo de Starmilly du DLC Déclic Déco. Choisissez le thème qu'elle vous a donné (Charisme, Beauté, Mignon, Intelligence ou Robustesse) et la page montre côte à côte tout ce qui rapporte une étoile sur la photo : les **accessoires** à faire porter à vos Pokémon, les **objets** à poser sur la scène et les **papiers peints** pour le sol. Une recherche filtre les trois listes à la fois, le nom de chaque objet s'affiche au survol, et un clic ouvre sa fiche quand elle existe. Les listes valent pour les objets sans peinture ni motif : repeint, un objet peut entrer dans un thème de plus.
 
 ### Corrections
-- **Cadoizo** aime aussi les « Choses à partager » : cette préférence s'ajoute à sa fiche et à ses recommandations d'objets.
+- **Inspirations** : une image ouverte en grand s'affiche de nouveau entièrement à l'écran, au lieu d'être coupée quand elle est très haute.

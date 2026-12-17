@@ -69,7 +69,20 @@
 .inspiration-nom.sans-nom { color: var(--ink-3); font-style: italic; }
 
 /* Le nom, sous l'image agrandie. */
-.inspirations-apercu { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+/* L'enveloppe de l'aperçu (l'image et son nom dessous) prend toute la visionneuse : antd
+   borne l'image en POURCENTAGE de son parent (max-height: 70 %), et un parent sans hauteur
+   rendrait la borne sans effet — une image haute débordait alors de l'écran. */
+.inspirations-apercu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.inspirations-apercu > * { pointer-events: auto; }
 .inspirations-apercu-nom {
   margin: 0;
   padding: 4px 12px;

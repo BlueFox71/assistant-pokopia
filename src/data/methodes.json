@@ -3324,6 +3324,33 @@
    ]
   },
   {
+   "en": "Sweet seat",
+   "fr": "Tabouret gourmandise",
+   "famille": "furniture",
+   "objet": "Sweet seat",
+   "sprite": "sweetseat",
+   "sources": [
+    {
+     "type": "autre",
+     "texte": "Sweet Dream Island"
+    },
+    {
+     "type": "expansion",
+     "texte": "Expansion Pass only"
+    }
+   ],
+   "ingredients": [
+    [
+     "Pokémetal",
+     1
+    ],
+    [
+     "Twine",
+     1
+    ]
+   ]
+  },
+  {
    "en": "Industrial chair",
    "fr": "Tabouret industriel",
    "famille": "furniture",
@@ -18291,6 +18318,10 @@
      "texte": "Daily shop slot"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18312,6 +18343,10 @@
     {
      "type": "autre",
      "texte": "Sweet Dream Island"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples"
     },
     {
      "type": "expansion",
@@ -18337,6 +18372,10 @@
      "texte": "Daily shop slot"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18358,6 +18397,10 @@
     {
      "type": "autre",
      "texte": "Sweet Dream Island"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples"
     },
     {
      "type": "expansion",
@@ -18383,6 +18426,10 @@
      "texte": "Sweet Dream Island"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18404,6 +18451,10 @@
     {
      "type": "autre",
      "texte": "Sweet Dream Island"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples"
     },
     {
      "type": "expansion",
@@ -18429,6 +18480,10 @@
      "texte": "Sweet Dream Island"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18450,6 +18505,10 @@
     {
      "type": "offre-du-jour",
      "texte": "Daily shop slot"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
     },
     {
      "type": "expansion",
@@ -18475,6 +18534,10 @@
      "texte": "Daily shop slot"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18496,6 +18559,10 @@
     {
      "type": "offre-du-jour",
      "texte": "Daily shop slot"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
     },
     {
      "type": "expansion",
@@ -18521,6 +18588,10 @@
      "texte": "Daily shop slot"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18542,6 +18613,10 @@
     {
      "type": "offre-du-jour",
      "texte": "Daily shop slot"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
     },
     {
      "type": "expansion",
@@ -18567,6 +18642,10 @@
      "texte": "Sweet Dream Island"
     },
     {
+     "type": "remous",
+     "texte": "Sparkling ripples"
+    },
+    {
      "type": "expansion",
      "texte": "Expansion Pass only"
     }
@@ -18588,6 +18667,10 @@
     {
      "type": "offre-du-jour",
      "texte": "Daily shop slot"
+    },
+    {
+     "type": "remous",
+     "texte": "Sparkling ripples in water"
     },
     {
      "type": "expansion",

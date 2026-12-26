@@ -1725,6 +1725,30 @@
     {
      "type": "objet",
      "en": "Hyper Beam sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Turntable"
+    },
+    {
+     "type": "objet",
+     "en": "Sampler"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Fire blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Tiny stage"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling spotlight"
     }
    ],
    "papiersPeints": [
@@ -4552,6 +4576,38 @@
      "fr": "Fleurs adorables (violet)",
      "frReleve": false,
      "sprite": "lovelyflowers(purple)"
+    },
+    {
+     "type": "objet",
+     "en": "Turntable"
+    },
+    {
+     "type": "objet",
+     "en": "Sampler"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Fire blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Confetti blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Tiny stage"
+    },
+    {
+     "type": "objet",
+     "en": "Ditto sign"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling spotlight"
     }
    ],
    "papiersPeints": [
@@ -6639,6 +6695,26 @@
      "fr": "Boîte cadeau rouge (extérieur)",
      "frReleve": false,
      "sprite": "redgiftbox(outdoor)"
+    },
+    {
+     "type": "objet",
+     "en": "Ditto balloon"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Fire blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Confetti blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Ditto sign"
     }
    ],
    "papiersPeints": [
@@ -8349,6 +8425,30 @@
     {
      "type": "objet",
      "en": "Meowth sticker"
+    },
+    {
+     "type": "objet",
+     "en": "Turntable"
+    },
+    {
+     "type": "objet",
+     "en": "Sampler"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Fire blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Confetti blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Ceiling spotlight"
     }
    ],
    "papiersPeints": [
@@ -10113,6 +10213,18 @@
     {
      "type": "objet",
      "en": "Countdown fireworks launcher"
+    },
+    {
+     "type": "objet",
+     "en": "Bubble blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Fire blaster"
+    },
+    {
+     "type": "objet",
+     "en": "Confetti blaster"
     }
    ],
    "papiersPeints": [

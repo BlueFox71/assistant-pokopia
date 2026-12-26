@@ -123,7 +123,11 @@
    "White gift box",
    "Red gift box",
    "Presents",
-   "Delibird clock"
+   "Delibird clock",
+   "Turntable",
+   "Sampler",
+   "Tiny stage",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Onix",
@@ -157,7 +161,8 @@
    "Bouncy blue bathtub",
    "Water basin",
    "Cooler",
-   "Shirt stack"
+   "Shirt stack",
+   "Bubble blaster"
   ],
   "pokemon": [
    "Squirtle",
@@ -352,7 +357,13 @@
    "Delibird clock",
    "Festive wall decoration",
    "Sleigh",
-   "Festive awning"
+   "Festive awning",
+   "Turntable",
+   "Sampler",
+   "Ditto balloon",
+   "Fire blaster",
+   "Confetti blaster",
+   "Ditto sign"
   ],
   "pokemon": [
    "Ivysaur",
@@ -440,7 +451,9 @@
    "Team Rocket Wall Hanging",
    "Digital camera",
    "Jump rope trophy",
-   "Hide-and-sneak trophy"
+   "Hide-and-sneak trophy",
+   "Turntable",
+   "Sampler"
   ],
   "pokemon": [
    "Venonat",
@@ -763,7 +776,12 @@
    "Festive wall decoration",
    "Sleigh",
    "Festive awning",
-   "Decorated tree"
+   "Decorated tree",
+   "Ditto balloon",
+   "Bubble blaster",
+   "Fire blaster",
+   "Confetti blaster",
+   "Ditto sign"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -942,7 +960,11 @@
    "Jukebox",
    "Festive wall decoration",
    "Ornamental stantler",
-   "Festive awning"
+   "Festive awning",
+   "Sampler",
+   "Tiny stage",
+   "Ditto sign",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Magnemite",
@@ -1459,7 +1481,9 @@
    "Luminous heart",
    "Sweet light",
    "Decorated tree",
-   "Ornamental stantler"
+   "Ornamental stantler",
+   "Ditto sign",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Pichu",
@@ -1589,7 +1613,8 @@
    "Super spectacular balloons",
    "Big photo cutout board",
    "Jukebox",
-   "Sleigh"
+   "Sleigh",
+   "Tiny stage"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -1780,7 +1805,10 @@
    "Slim information board",
    "Standing frame",
    "Dangling streetlight",
-   "Lampion"
+   "Lampion",
+   "Bubble blaster",
+   "Fire blaster",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Charmander",
@@ -2140,7 +2168,8 @@
    "Torterra Bonsai",
    "Magic box",
    "Smoke machine",
-   "Jukebox"
+   "Jukebox",
+   "Fire blaster"
   ],
   "pokemon": [
    "Charmander",
@@ -2372,7 +2401,9 @@
    "Torterra Bonsai",
    "Poliwag incense",
    "Dippy Cramorant",
-   "Countdown fireworks launcher"
+   "Countdown fireworks launcher",
+   "Bubble blaster",
+   "Ditto sign"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -2806,7 +2837,10 @@
    "Accessory display",
    "Poliwag incense",
    "Countdown fireworks launcher",
-   "Jukebox"
+   "Jukebox",
+   "Bubble blaster",
+   "Tiny stage",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Magnemite",
@@ -2859,7 +2893,8 @@
    "Ceiling fan",
    "Weather vane",
    "Large ventilation fan",
-   "Chimecho wind chime"
+   "Chimecho wind chime",
+   "Ditto balloon"
   ],
   "pokemon": [
    "Charizard",
@@ -2960,7 +2995,9 @@
    "Jukebox",
    "Delibird clock",
    "Countdown fireworks launcher",
-   "Ornamental stantler"
+   "Ornamental stantler",
+   "Turntable",
+   "Sampler"
   ],
   "pokemon": [
    "Bellossom",
@@ -3114,7 +3151,9 @@
    "Grand piano",
    "Balloon art",
    "Ornamental stantler",
-   "Sleigh"
+   "Sleigh",
+   "Confetti blaster",
+   "Tiny stage"
   ],
   "pokemon": [
    "Pidgey",
@@ -3213,7 +3252,9 @@
    "Wall plant",
    "Torterra Bonsai",
    "Flower sticker",
-   "Festive wall decoration"
+   "Festive wall decoration",
+   "Confetti blaster",
+   "Ditto sign"
   ],
   "pokemon": [
    "Ivysaur",
@@ -3485,7 +3526,8 @@
    "Poliwag incense",
    "Swampert squad rug",
    "Presents",
-   "Countdown fireworks launcher"
+   "Countdown fireworks launcher",
+   "Ditto balloon"
   ],
   "pokemon": [
    "Tyrogue",
@@ -3663,7 +3705,9 @@
    "Pumpkin lantern tower",
    "Decorated tree",
    "Jukebox",
-   "Countdown fireworks launcher"
+   "Countdown fireworks launcher",
+   "Tiny stage",
+   "Ceiling spotlight"
   ],
   "pokemon": [
    "Magnemite",
@@ -3798,7 +3842,8 @@
    "Partition",
    "Partition shelves",
    "Stocking",
-   "Delibird clock"
+   "Delibird clock",
+   "Fire blaster"
   ],
   "pokemon": [
    "Onix",
@@ -3935,7 +3980,8 @@
    "Butterfree doll",
    "Super spectacular balloons",
    "Stocking",
-   "Sleigh"
+   "Sleigh",
+   "Ditto balloon"
   ],
   "pokemon": [
    "Bulbasaur",
@@ -4026,7 +4072,8 @@
    "Music box",
    "Blender",
    "Bubble machine",
-   "Countdown fireworks launcher"
+   "Countdown fireworks launcher",
+   "Turntable"
   ],
   "pokemon": [
    "Drifblim",
@@ -4427,7 +4474,12 @@
    "Smoke machine",
    "Poliwag incense",
    "Delibird clock",
-   "Countdown fireworks launcher"
+   "Countdown fireworks launcher",
+   "Turntable",
+   "Sampler",
+   "Bubble blaster",
+   "Fire blaster",
+   "Confetti blaster"
   ],
   "pokemon": [
    "Parasect",
@@ -4825,7 +4877,9 @@
    "Dippy Cramorant",
    "Log seesaw",
    "Presents",
-   "Stocking"
+   "Stocking",
+   "Ditto balloon",
+   "Confetti blaster"
   ],
   "pokemon": [
    "Koffing",

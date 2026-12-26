@@ -126,7 +126,7 @@ const EXCEPTIONS = {
   'strength rock': 'decoration',
   'red crystal cluster': 'decoration',
   'push cart': 'table',
-  // Les cadeaux de Cadoizo (déc. 2026) : ni catégorie de confort ni onglet chez Pokékalos,
+  // Les cadeaux de Cadoizo (déc. 2026) : sans onglet chez Pokékalos,
   // ils tombaient en matière première, et les boîtes cadeaux en commode à cause de « box ».
   // D'après l'onglet que leur donne Serebii (items/<sprite>.shtml) et leurs semblables.
   'white gift box': 'divers', // la monnaie de l'événement, comme les aigrettes
@@ -137,6 +137,11 @@ const EXCEPTIONS = {
   'delibird clock': 'decoration', // comme les autres horloges
   'festive wall decoration': 'decoration',
   jukebox: 'meuble', // un appareil
+  turntable: 'meuble', // les appareils de fête de la partie 2
+  sampler: 'meuble',
+  'bubble blaster': 'meuble', // comme la machine à bulles
+  'fire blaster': 'meuble',
+  'confetti blaster': 'meuble',
   'snowflake party cooking pot': 'utilitaire', // comme les autres marmites
   'party cake': 'divers', // à manger : onglet Nourriture
   sleigh: 'exterieur',
